@@ -1,0 +1,42 @@
+{
+ "baselines/majority": {
+  "n": 1013,
+  "accuracy": 0.777,
+  "policy_valid": 0.956
+ },
+ "baselines/graph_rule": {
+  "n": 1013,
+  "accuracy": 0.757,
+  "policy_valid": 0.996
+ },
+ "gpt-oss_120b/none": {
+  "n": 1013,
+  "accuracy": 0.282,
+  "policy_valid": 0.535
+ },
+ "gpt-oss_120b/text": {
+  "n": 1013,
+  "accuracy": 0.567,
+  "policy_valid": 0.894
+ },
+ "gpt-oss_120b/graph": {
+  "n": 1013,
+  "accuracy": 0.746,
+  "policy_valid": 0.986
+ },
+ "qwen2.5_7b/none": {
+  "n": 1013,
+  "accuracy": 0.224,
+  "policy_valid": 0.439
+ },
+ "qwen2.5_7b/text": {
+  "n": 1013,
+  "accuracy": 0.539,
+  "policy_valid": 0.824
+ },
+ "qwen2.5_7b/graph": {
+  "n": 1013,
+  "accuracy": 0.654,
+  "policy_valid": 0.93
+ }
+}

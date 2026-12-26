@@ -1,0 +1,6 @@
+# CQ6. Which logged STAR replies fall outside the task's procedure, and how often?
+PREFIX cspo: <https://w3id.org/cspolicy/ontology#>
+SELECT ?step (COUNT(?e) AS ?events) WHERE {
+  ?e a cspo:ActionEvent ; cspo:realizesStep ?step .
+  FILTER NOT EXISTS { ?step a cspo:Step }
+} GROUP BY ?step ORDER BY DESC(?events) LIMIT 20

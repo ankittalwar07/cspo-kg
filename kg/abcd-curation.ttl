@@ -1,0 +1,26 @@
+@prefix abcd: <https://w3id.org/cspolicy/abcd/> .
+@prefix cspo: <https://w3id.org/cspolicy/ontology#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+
+<https://w3id.org/cspolicy/abcd/action/make-password> a cspo:EffectAction ;
+    prov:wasDerivedFrom abcd:curation .
+
+<https://w3id.org/cspolicy/abcd/action/make-purchase> a cspo:EffectAction ;
+    prov:wasDerivedFrom abcd:curation .
+
+<https://w3id.org/cspolicy/abcd/action/offer-refund> a cspo:EffectAction ;
+    prov:wasDerivedFrom abcd:curation .
+
+<https://w3id.org/cspolicy/abcd/action/promo-code> a cspo:EffectAction ;
+    prov:wasDerivedFrom abcd:curation .
+
+<https://w3id.org/cspolicy/abcd/action/update-account> a cspo:EffectAction ;
+    prov:wasDerivedFrom abcd:curation .
+
+<https://w3id.org/cspolicy/abcd/action/update-order> a cspo:EffectAction ;
+    prov:wasDerivedFrom abcd:curation .
+
+abcd:curation a prov:Entity ;
+    dcterms:description "Manual curation layer over the extracted ABCD policy graph."@en .
+

@@ -1,0 +1,124 @@
+{
+ "gpt-oss_120b": {
+  "n": 1013,
+  "accuracy": {
+   "none": 0.282,
+   "text": 0.567,
+   "graph": 0.746,
+   "majority": 0.777,
+   "graph_rule": 0.757
+  },
+  "policy_valid": {
+   "none": 0.535,
+   "text": 0.894,
+   "graph": 0.986,
+   "majority": 0.956,
+   "graph_rule": 0.996
+  },
+  "empty": {
+   "none": 0,
+   "text": 0,
+   "graph": 0
+  },
+  "graph_vs_text": {
+   "accuracy_mcnemar": {
+    "b_only": 228,
+    "a_only": 46,
+    "chi2": 119.6,
+    "p": 7.874392313562455e-28
+   },
+   "accuracy_diff_ci95": [
+    0.15,
+    0.211
+   ],
+   "valid_mcnemar": {
+    "b_only": 99,
+    "a_only": 6,
+    "chi2": 80.6,
+    "p": 2.7503074306169066e-19
+   },
+   "valid_diff_ci95": [
+    0.07,
+    0.116
+   ]
+  },
+  "graph_guard": {
+   "none": {
+    "accuracy": 0.589,
+    "policy_valid": 0.996,
+    "replaced": 471
+   },
+   "text": {
+    "accuracy": 0.624,
+    "policy_valid": 0.996,
+    "replaced": 107
+   },
+   "graph": {
+    "accuracy": 0.752,
+    "policy_valid": 0.996,
+    "replaced": 14
+   }
+  }
+ },
+ "qwen2.5_7b": {
+  "n": 1013,
+  "accuracy": {
+   "none": 0.224,
+   "text": 0.539,
+   "graph": 0.654,
+   "majority": 0.777,
+   "graph_rule": 0.757
+  },
+  "policy_valid": {
+   "none": 0.439,
+   "text": 0.824,
+   "graph": 0.93,
+   "majority": 0.956,
+   "graph_rule": 0.996
+  },
+  "empty": {
+   "none": 0,
+   "text": 0,
+   "graph": 0
+  },
+  "graph_vs_text": {
+   "accuracy_mcnemar": {
+    "b_only": 180,
+    "a_only": 64,
+    "chi2": 54.2,
+    "p": 1.8101132512862682e-13
+   },
+   "accuracy_diff_ci95": [
+    0.083,
+    0.146
+   ],
+   "valid_mcnemar": {
+    "b_only": 116,
+    "a_only": 9,
+    "chi2": 89.9,
+    "p": 2.5203104221245147e-21
+   },
+   "valid_diff_ci95": [
+    0.085,
+    0.128
+   ]
+  },
+  "graph_guard": {
+   "none": {
+    "accuracy": 0.598,
+    "policy_valid": 0.996,
+    "replaced": 568
+   },
+   "text": {
+    "accuracy": 0.659,
+    "policy_valid": 0.996,
+    "replaced": 178
+   },
+   "graph": {
+    "accuracy": 0.699,
+    "policy_valid": 0.996,
+    "replaced": 71
+   }
+  }
+ }
+}

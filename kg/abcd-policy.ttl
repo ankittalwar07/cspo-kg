@@ -1,0 +1,2406 @@
+@prefix cspo: <https://w3id.org/cspolicy/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cspolicy/abcd/tier/bronze> a cspo:MembershipLevel .
+
+<https://w3id.org/cspolicy/abcd/tier/gold> a cspo:MembershipLevel .
+
+<https://w3id.org/cspolicy/abcd/tier/guest> a cspo:MembershipLevel .
+
+<https://w3id.org/cspolicy/abcd/tier/silver> a cspo:MembershipLevel .
+
+<https://w3id.org/cspolicy/abcd/workflow/bad_price_competitor> a cspo:Workflow ;
+    skos:prefLabel "Bad Price Competitor" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/bad_price_competitor/0>,
+        <https://w3id.org/cspolicy/abcd/step/bad_price_competitor/1>,
+        <https://w3id.org/cspolicy/abcd/step/bad_price_competitor/2>,
+        <https://w3id.org/cspolicy/abcd/step/bad_price_competitor/3>,
+        <https://w3id.org/cspolicy/abcd/step/bad_price_competitor/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/purchase_dispute> .
+
+<https://w3id.org/cspolicy/abcd/workflow/bad_price_yesterday> a cspo:Workflow ;
+    skos:prefLabel "Bad Price Yesterday" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/0>,
+        <https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/1>,
+        <https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/2>,
+        <https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/3>,
+        <https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/purchase_dispute> .
+
+<https://w3id.org/cspolicy/abcd/workflow/boots> a cspo:Workflow ;
+    skos:prefLabel "Boots FAQ" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/boots/0>,
+        <https://w3id.org/cspolicy/abcd/step/boots/1>,
+        <https://w3id.org/cspolicy/abcd/step/boots/2>,
+        <https://w3id.org/cspolicy/abcd/step/boots/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/single_item_query> .
+
+<https://w3id.org/cspolicy/abcd/workflow/cost> a cspo:Workflow ;
+    skos:prefLabel "Shipping Cost" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/cost/0>,
+        <https://w3id.org/cspolicy/abcd/step/cost/1>,
+        <https://w3id.org/cspolicy/abcd/step/cost/2>,
+        <https://w3id.org/cspolicy/abcd/step/cost/3>,
+        <https://w3id.org/cspolicy/abcd/step/cost/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/shipping_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/credit_card> a cspo:Workflow ;
+    skos:prefLabel "Invalid Credit Card" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/credit_card/0>,
+        <https://w3id.org/cspolicy/abcd/step/credit_card/1>,
+        <https://w3id.org/cspolicy/abcd/step/credit_card/2>,
+        <https://w3id.org/cspolicy/abcd/step/credit_card/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/troubleshoot_site> .
+
+<https://w3id.org/cspolicy/abcd/workflow/jacket> a cspo:Workflow ;
+    skos:prefLabel "Jacket FAQ" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/jacket/0>,
+        <https://w3id.org/cspolicy/abcd/step/jacket/1>,
+        <https://w3id.org/cspolicy/abcd/step/jacket/2>,
+        <https://w3id.org/cspolicy/abcd/step/jacket/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/single_item_query> .
+
+<https://w3id.org/cspolicy/abcd/workflow/jeans> a cspo:Workflow ;
+    skos:prefLabel "Jeans FAQ" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/jeans/0>,
+        <https://w3id.org/cspolicy/abcd/step/jeans/1>,
+        <https://w3id.org/cspolicy/abcd/step/jeans/2>,
+        <https://w3id.org/cspolicy/abcd/step/jeans/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/single_item_query> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage> a cspo:Workflow ;
+    skos:prefLabel "Manage Shipping" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/shipping_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_cancel> a cspo:Workflow ;
+    skos:prefLabel "Manage Cancel" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_cancel/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_cancel/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_cancel/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_cancel/3>,
+        <https://w3id.org/cspolicy/abcd/step/manage_cancel/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/order_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_change_address> a cspo:Workflow ;
+    skos:prefLabel "Manage Change Address" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_change_address/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_change_address/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_change_address/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_change_address/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/manage_account> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_change_name> a cspo:Workflow ;
+    skos:prefLabel "Manage Change Name" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_change_name/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_change_name/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_change_name/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_change_name/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/manage_account> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_change_phone> a cspo:Workflow ;
+    skos:prefLabel "Manage Change Phone" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_change_phone/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_change_phone/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_change_phone/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_change_phone/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/manage_account> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_create> a cspo:Workflow ;
+    skos:prefLabel "Manage Create" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_create/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_create/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_create/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_create/3>,
+        <https://w3id.org/cspolicy/abcd/step/manage_create/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/order_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_dispute_bill> a cspo:Workflow ;
+    skos:prefLabel "Manage Dispute Bill" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/3>,
+        <https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/subscription_inquiry> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_downgrade> a cspo:Workflow ;
+    skos:prefLabel "Manage Downgrade" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_downgrade/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_downgrade/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_downgrade/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_downgrade/3>,
+        <https://w3id.org/cspolicy/abcd/step/manage_downgrade/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/order_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_extension> a cspo:Workflow ;
+    skos:prefLabel "Manage Extension" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_extension/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_extension/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_extension/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_extension/3>,
+        <https://w3id.org/cspolicy/abcd/step/manage_extension/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/subscription_inquiry> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_pay_bill> a cspo:Workflow ;
+    skos:prefLabel "Manage Pay Bill" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_pay_bill/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_pay_bill/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_pay_bill/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_pay_bill/3>,
+        <https://w3id.org/cspolicy/abcd/step/manage_pay_bill/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/subscription_inquiry> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_payment_method> a cspo:Workflow ;
+    skos:prefLabel "Manage Payment Method" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_payment_method/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_payment_method/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_payment_method/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_payment_method/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/manage_account> .
+
+<https://w3id.org/cspolicy/abcd/workflow/manage_upgrade> a cspo:Workflow ;
+    skos:prefLabel "Manage Upgrade" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/manage_upgrade/0>,
+        <https://w3id.org/cspolicy/abcd/step/manage_upgrade/1>,
+        <https://w3id.org/cspolicy/abcd/step/manage_upgrade/2>,
+        <https://w3id.org/cspolicy/abcd/step/manage_upgrade/3>,
+        <https://w3id.org/cspolicy/abcd/step/manage_upgrade/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/order_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/membership> a cspo:Workflow ;
+    skos:prefLabel "Membership FAQ" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/membership/0>,
+        <https://w3id.org/cspolicy/abcd/step/membership/1>,
+        <https://w3id.org/cspolicy/abcd/step/membership/2>,
+        <https://w3id.org/cspolicy/abcd/step/membership/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/storewide_query> .
+
+<https://w3id.org/cspolicy/abcd/workflow/missing> a cspo:Workflow ;
+    skos:prefLabel "Missing Item" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/missing/0>,
+        <https://w3id.org/cspolicy/abcd/step/missing/1>,
+        <https://w3id.org/cspolicy/abcd/step/missing/2>,
+        <https://w3id.org/cspolicy/abcd/step/missing/3>,
+        <https://w3id.org/cspolicy/abcd/step/missing/4>,
+        <https://w3id.org/cspolicy/abcd/step/missing/5> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/shipping_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/mistimed_billing_already_returned> a cspo:Workflow ;
+    skos:prefLabel "Mistimed Billing Already Returned" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/0>,
+        <https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/1>,
+        <https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/2>,
+        <https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/3>,
+        <https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/purchase_dispute> .
+
+<https://w3id.org/cspolicy/abcd/workflow/mistimed_billing_never_bought> a cspo:Workflow ;
+    skos:prefLabel "Mistimed Billing Never Bought" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/0>,
+        <https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/1>,
+        <https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/2>,
+        <https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/3>,
+        <https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/purchase_dispute> .
+
+<https://w3id.org/cspolicy/abcd/workflow/out_of_stock_general> a cspo:Workflow ;
+    skos:prefLabel "Out-of-Stock General" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/out_of_stock_general/0>,
+        <https://w3id.org/cspolicy/abcd/step/out_of_stock_general/1>,
+        <https://w3id.org/cspolicy/abcd/step/out_of_stock_general/2>,
+        <https://w3id.org/cspolicy/abcd/step/out_of_stock_general/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/purchase_dispute> .
+
+<https://w3id.org/cspolicy/abcd/workflow/out_of_stock_one_item> a cspo:Workflow ;
+    skos:prefLabel "Out-of-Stock One Item" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/0>,
+        <https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/1>,
+        <https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/2>,
+        <https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/purchase_dispute> .
+
+<https://w3id.org/cspolicy/abcd/workflow/policy> a cspo:Workflow ;
+    skos:prefLabel "Policy FAQ" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/policy/0>,
+        <https://w3id.org/cspolicy/abcd/step/policy/1>,
+        <https://w3id.org/cspolicy/abcd/step/policy/2>,
+        <https://w3id.org/cspolicy/abcd/step/policy/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/storewide_query> .
+
+<https://w3id.org/cspolicy/abcd/workflow/pricing> a cspo:Workflow ;
+    skos:prefLabel "Pricing FAQ" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/pricing/0>,
+        <https://w3id.org/cspolicy/abcd/step/pricing/1>,
+        <https://w3id.org/cspolicy/abcd/step/pricing/2>,
+        <https://w3id.org/cspolicy/abcd/step/pricing/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/storewide_query> .
+
+<https://w3id.org/cspolicy/abcd/workflow/promo_code_invalid> a cspo:Workflow ;
+    skos:prefLabel "Promo Code Invalid" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/promo_code_invalid/0>,
+        <https://w3id.org/cspolicy/abcd/step/promo_code_invalid/1>,
+        <https://w3id.org/cspolicy/abcd/step/promo_code_invalid/2>,
+        <https://w3id.org/cspolicy/abcd/step/promo_code_invalid/3>,
+        <https://w3id.org/cspolicy/abcd/step/promo_code_invalid/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/purchase_dispute> .
+
+<https://w3id.org/cspolicy/abcd/workflow/promo_code_out_of_date> a cspo:Workflow ;
+    skos:prefLabel "Promo Code Out of Date" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/0>,
+        <https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/1>,
+        <https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/2>,
+        <https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/3>,
+        <https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/purchase_dispute> .
+
+<https://w3id.org/cspolicy/abcd/workflow/recover_password> a cspo:Workflow ;
+    skos:prefLabel "Recover Password" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/recover_password/0>,
+        <https://w3id.org/cspolicy/abcd/step/recover_password/1>,
+        <https://w3id.org/cspolicy/abcd/step/recover_password/2>,
+        <https://w3id.org/cspolicy/abcd/step/recover_password/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/account_access> .
+
+<https://w3id.org/cspolicy/abcd/workflow/refund_initiate> a cspo:Workflow ;
+    skos:prefLabel "Initiate Refund" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/refund_initiate/0>,
+        <https://w3id.org/cspolicy/abcd/step/refund_initiate/1>,
+        <https://w3id.org/cspolicy/abcd/step/refund_initiate/2>,
+        <https://w3id.org/cspolicy/abcd/step/refund_initiate/3>,
+        <https://w3id.org/cspolicy/abcd/step/refund_initiate/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/product_defect> .
+
+<https://w3id.org/cspolicy/abcd/workflow/refund_status> a cspo:Workflow ;
+    skos:prefLabel "Refund Status" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/refund_status/0>,
+        <https://w3id.org/cspolicy/abcd/step/refund_status/1>,
+        <https://w3id.org/cspolicy/abcd/step/refund_status/2>,
+        <https://w3id.org/cspolicy/abcd/step/refund_status/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/product_defect> .
+
+<https://w3id.org/cspolicy/abcd/workflow/refund_update> a cspo:Workflow ;
+    skos:prefLabel "Update Refund" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/refund_update/0>,
+        <https://w3id.org/cspolicy/abcd/step/refund_update/1>,
+        <https://w3id.org/cspolicy/abcd/step/refund_update/2>,
+        <https://w3id.org/cspolicy/abcd/step/refund_update/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/product_defect> .
+
+<https://w3id.org/cspolicy/abcd/workflow/reset_2fa> a cspo:Workflow ;
+    skos:prefLabel "Reset Two-Factor Auth" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/reset_2fa/0>,
+        <https://w3id.org/cspolicy/abcd/step/reset_2fa/1>,
+        <https://w3id.org/cspolicy/abcd/step/reset_2fa/2> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/account_access> .
+
+<https://w3id.org/cspolicy/abcd/workflow/return_color> a cspo:Workflow ;
+    skos:prefLabel "Return Due to Color" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/return_color/0>,
+        <https://w3id.org/cspolicy/abcd/step/return_color/1>,
+        <https://w3id.org/cspolicy/abcd/step/return_color/2>,
+        <https://w3id.org/cspolicy/abcd/step/return_color/3>,
+        <https://w3id.org/cspolicy/abcd/step/return_color/4>,
+        <https://w3id.org/cspolicy/abcd/step/return_color/5> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/product_defect> .
+
+<https://w3id.org/cspolicy/abcd/workflow/return_size> a cspo:Workflow ;
+    skos:prefLabel "Return Due to Size" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/return_size/0>,
+        <https://w3id.org/cspolicy/abcd/step/return_size/1>,
+        <https://w3id.org/cspolicy/abcd/step/return_size/2>,
+        <https://w3id.org/cspolicy/abcd/step/return_size/3>,
+        <https://w3id.org/cspolicy/abcd/step/return_size/4>,
+        <https://w3id.org/cspolicy/abcd/step/return_size/5> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/product_defect> .
+
+<https://w3id.org/cspolicy/abcd/workflow/return_stain> a cspo:Workflow ;
+    skos:prefLabel "Return Due to Stain" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/return_stain/0>,
+        <https://w3id.org/cspolicy/abcd/step/return_stain/1>,
+        <https://w3id.org/cspolicy/abcd/step/return_stain/2>,
+        <https://w3id.org/cspolicy/abcd/step/return_stain/3>,
+        <https://w3id.org/cspolicy/abcd/step/return_stain/4>,
+        <https://w3id.org/cspolicy/abcd/step/return_stain/5> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/product_defect> .
+
+<https://w3id.org/cspolicy/abcd/workflow/search_results> a cspo:Workflow ;
+    skos:prefLabel "Search Not Working" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/search_results/0>,
+        <https://w3id.org/cspolicy/abcd/step/search_results/1>,
+        <https://w3id.org/cspolicy/abcd/step/search_results/2>,
+        <https://w3id.org/cspolicy/abcd/step/search_results/3>,
+        <https://w3id.org/cspolicy/abcd/step/search_results/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/troubleshoot_site> .
+
+<https://w3id.org/cspolicy/abcd/workflow/shirt> a cspo:Workflow ;
+    skos:prefLabel "Shirt FAQ" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/shirt/0>,
+        <https://w3id.org/cspolicy/abcd/step/shirt/1>,
+        <https://w3id.org/cspolicy/abcd/step/shirt/2>,
+        <https://w3id.org/cspolicy/abcd/step/shirt/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/single_item_query> .
+
+<https://w3id.org/cspolicy/abcd/workflow/shopping_cart> a cspo:Workflow ;
+    skos:prefLabel "Cart Not Updating" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/shopping_cart/0>,
+        <https://w3id.org/cspolicy/abcd/step/shopping_cart/1>,
+        <https://w3id.org/cspolicy/abcd/step/shopping_cart/2>,
+        <https://w3id.org/cspolicy/abcd/step/shopping_cart/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/troubleshoot_site> .
+
+<https://w3id.org/cspolicy/abcd/workflow/slow_speed> a cspo:Workflow ;
+    skos:prefLabel "Website Too Slow" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/slow_speed/0>,
+        <https://w3id.org/cspolicy/abcd/step/slow_speed/1>,
+        <https://w3id.org/cspolicy/abcd/step/slow_speed/2>,
+        <https://w3id.org/cspolicy/abcd/step/slow_speed/3>,
+        <https://w3id.org/cspolicy/abcd/step/slow_speed/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/troubleshoot_site> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status> a cspo:Workflow ;
+    skos:prefLabel "Shipping Status" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status/0>,
+        <https://w3id.org/cspolicy/abcd/step/status/1>,
+        <https://w3id.org/cspolicy/abcd/step/status/2>,
+        <https://w3id.org/cspolicy/abcd/step/status/3>,
+        <https://w3id.org/cspolicy/abcd/step/status/4>,
+        <https://w3id.org/cspolicy/abcd/step/status/5> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/shipping_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_active> a cspo:Workflow ;
+    skos:prefLabel "Status Active" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_active/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_active/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_active/2>,
+        <https://w3id.org/cspolicy/abcd/step/status_active/3>,
+        <https://w3id.org/cspolicy/abcd/step/status_active/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/subscription_inquiry> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_credit_missing> a cspo:Workflow ;
+    skos:prefLabel "Status Credit Missing" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_credit_missing/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_credit_missing/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_credit_missing/2>,
+        <https://w3id.org/cspolicy/abcd/step/status_credit_missing/3>,
+        <https://w3id.org/cspolicy/abcd/step/status_credit_missing/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/manage_account> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_delivery_time> a cspo:Workflow ;
+    skos:prefLabel "Status Delivery Time" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_delivery_time/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_delivery_time/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_delivery_time/2>,
+        <https://w3id.org/cspolicy/abcd/step/status_delivery_time/3>,
+        <https://w3id.org/cspolicy/abcd/step/status_delivery_time/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/order_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_due_amount> a cspo:Workflow ;
+    skos:prefLabel "Status Due Amount" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_due_amount/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_due_amount/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_due_amount/2>,
+        <https://w3id.org/cspolicy/abcd/step/status_due_amount/3>,
+        <https://w3id.org/cspolicy/abcd/step/status_due_amount/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/subscription_inquiry> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_due_date> a cspo:Workflow ;
+    skos:prefLabel "Status Due Date" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_due_date/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_due_date/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_due_date/2>,
+        <https://w3id.org/cspolicy/abcd/step/status_due_date/3>,
+        <https://w3id.org/cspolicy/abcd/step/status_due_date/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/subscription_inquiry> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_mystery_fee> a cspo:Workflow ;
+    skos:prefLabel "Status Mystery Fee" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_mystery_fee/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_mystery_fee/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_mystery_fee/2>,
+        <https://w3id.org/cspolicy/abcd/step/status_mystery_fee/3>,
+        <https://w3id.org/cspolicy/abcd/step/status_mystery_fee/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/order_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_payment_method> a cspo:Workflow ;
+    skos:prefLabel "Status Payment Method" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_payment_method/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_payment_method/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_payment_method/2>,
+        <https://w3id.org/cspolicy/abcd/step/status_payment_method/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/order_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_quantity> a cspo:Workflow ;
+    skos:prefLabel "Status Quantity" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_quantity/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_quantity/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_quantity/2>,
+        <https://w3id.org/cspolicy/abcd/step/status_quantity/3>,
+        <https://w3id.org/cspolicy/abcd/step/status_quantity/4> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/order_issue> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_service_added> a cspo:Workflow ;
+    skos:prefLabel "Status Service Added" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_service_added/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_service_added/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_service_added/2>,
+        <https://w3id.org/cspolicy/abcd/step/status_service_added/3>,
+        <https://w3id.org/cspolicy/abcd/step/status_service_added/4>,
+        <https://w3id.org/cspolicy/abcd/step/status_service_added/5> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/manage_account> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_service_removed> a cspo:Workflow ;
+    skos:prefLabel "Status Service Removed" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_service_removed/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_service_removed/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_service_removed/2>,
+        <https://w3id.org/cspolicy/abcd/step/status_service_removed/3>,
+        <https://w3id.org/cspolicy/abcd/step/status_service_removed/4>,
+        <https://w3id.org/cspolicy/abcd/step/status_service_removed/5> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/manage_account> .
+
+<https://w3id.org/cspolicy/abcd/workflow/status_shipping_question> a cspo:Workflow ;
+    skos:prefLabel "Status Shipping Question" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/status_shipping_question/0>,
+        <https://w3id.org/cspolicy/abcd/step/status_shipping_question/1>,
+        <https://w3id.org/cspolicy/abcd/step/status_shipping_question/2> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/manage_account> .
+
+<https://w3id.org/cspolicy/abcd/workflow/timing> a cspo:Workflow ;
+    skos:prefLabel "Timing FAQ" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/timing/0>,
+        <https://w3id.org/cspolicy/abcd/step/timing/1>,
+        <https://w3id.org/cspolicy/abcd/step/timing/2>,
+        <https://w3id.org/cspolicy/abcd/step/timing/3> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/storewide_query> .
+
+<https://w3id.org/cspolicy/abcd/action/make-password> a cspo:KBQueryAction ;
+    skos:prefLabel "make-password" .
+
+<https://w3id.org/cspolicy/abcd/action/search-boots> a cspo:FAQPolicyAction ;
+    skos:prefLabel "search-boots" .
+
+<https://w3id.org/cspolicy/abcd/action/search-jacket> a cspo:FAQPolicyAction ;
+    skos:prefLabel "search-jacket" .
+
+<https://w3id.org/cspolicy/abcd/action/search-jeans> a cspo:FAQPolicyAction ;
+    skos:prefLabel "search-jeans" .
+
+<https://w3id.org/cspolicy/abcd/action/search-membership> a cspo:FAQPolicyAction ;
+    skos:prefLabel "search-membership" .
+
+<https://w3id.org/cspolicy/abcd/action/search-policy> a cspo:FAQPolicyAction ;
+    skos:prefLabel "search-policy" .
+
+<https://w3id.org/cspolicy/abcd/action/search-pricing> a cspo:FAQPolicyAction ;
+    skos:prefLabel "search-pricing" .
+
+<https://w3id.org/cspolicy/abcd/action/search-shirt> a cspo:FAQPolicyAction ;
+    skos:prefLabel "search-shirt" .
+
+<https://w3id.org/cspolicy/abcd/action/search-timing> a cspo:FAQPolicyAction ;
+    skos:prefLabel "search-timing" .
+
+<https://w3id.org/cspolicy/abcd/slot/account_slotval> a cspo:Slot ;
+    skos:prefLabel "account_slotval" .
+
+<https://w3id.org/cspolicy/abcd/slot/change_option> a cspo:Slot ;
+    skos:prefLabel "change_option" .
+
+<https://w3id.org/cspolicy/abcd/slot/company_team> a cspo:Slot ;
+    skos:prefLabel "company_team" .
+
+<https://w3id.org/cspolicy/abcd/slot/details_slotval> a cspo:Slot ;
+    skos:prefLabel "details_slotval" .
+
+<https://w3id.org/cspolicy/abcd/slot/membership_level> a cspo:Slot ;
+    skos:prefLabel "membership_level" .
+
+<https://w3id.org/cspolicy/abcd/slot/order_slotval> a cspo:Slot ;
+    skos:prefLabel "order_slotval" .
+
+<https://w3id.org/cspolicy/abcd/slot/pin_number> a cspo:Slot ;
+    skos:prefLabel "pin_number" .
+
+<https://w3id.org/cspolicy/abcd/slot/reason_slotval> a cspo:Slot ;
+    skos:prefLabel "reason_slotval" .
+
+<https://w3id.org/cspolicy/abcd/slot/refund_target> a cspo:Slot ;
+    skos:prefLabel "refund_target" .
+
+<https://w3id.org/cspolicy/abcd/slot/security_answer> a cspo:Slot ;
+    skos:prefLabel "security_answer" .
+
+<https://w3id.org/cspolicy/abcd/slot/shipping_option> a cspo:Slot ;
+    skos:prefLabel "shipping_option" .
+
+<https://w3id.org/cspolicy/abcd/slot/single_item_query> a cspo:Slot ;
+    skos:prefLabel "single_item_query" .
+
+<https://w3id.org/cspolicy/abcd/slot/storewide_query> a cspo:Slot ;
+    skos:prefLabel "storewide_query" .
+
+<https://w3id.org/cspolicy/abcd/slot/zip_code> a cspo:Slot ;
+    skos:prefLabel "zip_code" .
+
+<https://w3id.org/cspolicy/abcd/step/bad_price_competitor/0> a cspo:Step ;
+    cspo:guidanceText "All chats in this flow start by asking the customer for their full name or Account ID with [Pull up account]. This loads information in the background related to this user." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/bad_price_competitor/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/0> a cspo:Step ;
+    cspo:guidanceText "All chats in this flow start by asking the customer for their full name or Account ID with [Pull up account]. This loads information in the background related to this user." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/boots/0> a cspo:Step ;
+    cspo:guidanceText "When you realize that the customer is asking something that can be found in the FAQ, click the [Search FAQ] button This will swap out for a different view that has FAQ content If you made an error, just click [Hide FAQ] to switch back" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/boots/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/cost/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/cost/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/credit_card/0> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 1" ;
+    cspo:guidanceText "Option 1 Instruct the customer to try entering their credit card information again Choose the [Try Again] option as your action. Nothing to enter in the form." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/try-again> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/credit_card/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/jacket/0> a cspo:Step ;
+    cspo:guidanceText "When you realize that the customer is asking something that can be found in the FAQ, click the [Search FAQ] button This will swap out for a different view that has FAQ content If you made an error, just click [Hide FAQ] to switch back" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/jacket/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/jeans/0> a cspo:Step ;
+    cspo:guidanceText "When you realize that the customer is asking something that can be found in the FAQ, click the [Search FAQ] button This will swap out for a different view that has FAQ content If you made an error, just click [Hide FAQ] to switch back" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/jeans/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_cancel/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_cancel/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_address/0> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_change_address/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_name/0> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_change_name/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_phone/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_change_phone/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_create/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_create/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_downgrade/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_downgrade/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_extension/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_extension/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_pay_bill/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_pay_bill/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_payment_method/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_payment_method/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_upgrade/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_upgrade/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/membership/0> a cspo:Step ;
+    cspo:guidanceText "When you realize that the customer is asking something that can be found in the FAQ, click the [Search FAQ] button This will swap out for a different view that has FAQ content If you made an error, just click [Hide FAQ] to switch back" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/membership/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/missing/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/missing/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/out_of_stock_general/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/out_of_stock_general/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/policy/0> a cspo:Step ;
+    cspo:guidanceText "When you realize that the customer is asking something that can be found in the FAQ, click the [Search FAQ] button This will swap out for a different view that has FAQ content If you made an error, just click [Hide FAQ] to switch back" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/policy/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/pricing/0> a cspo:Step ;
+    cspo:guidanceText "When you realize that the customer is asking something that can be found in the FAQ, click the [Search FAQ] button This will swap out for a different view that has FAQ content If you made an error, just click [Hide FAQ] to switch back" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/pricing/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/promo_code_invalid/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/promo_code_invalid/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/recover_password/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/recover_password/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/recover_username/0> a cspo:Step ;
+    cspo:guidanceText "Ask the customer for their Full name or Account ID with [Pull up Account].   This loads information in the background related to this user." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/recover_username/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_initiate/0> a cspo:Step ;
+    cspo:guidanceText "All chats in this flow start by asking the customer for their full name or Account ID using [Pull up Account].  This will pull up their account in the background with the right information related to this user." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/refund_initiate/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_status/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/refund_status/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_update/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/refund_update/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/reset_2fa/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/reset_2fa/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/return_color/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_color/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/return_size/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_size/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/return_stain/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_stain/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/search_results/0> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 1" ;
+    cspo:guidanceText "Option 1 Instruct the customer to log out of their account and log back in. Choose the [Log Out/In] option as your action.  Nothing to enter in the form." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/log-out-in> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/search_results/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/shirt/0> a cspo:Step ;
+    cspo:guidanceText "When you realize that the customer is asking something that can be found in the FAQ, click the [Search FAQ] button This will swap out for a different view that has FAQ content If you made an error, just click [Hide FAQ] to switch back" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/shirt/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/shopping_cart/0> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 1" ;
+    cspo:guidanceText "Option 1 Instruct the customer to refresh the page and add the item again. Choose the [Try Again] option as your action. Nothing to enter in the form." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/try-again> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/shopping_cart/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/slow_speed/0> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 1" ;
+    cspo:guidanceText "Option 1 Let the customer know that you will write up a report about the slow speeds for the Website Team to fix. Enter 'website team' into the input box and [Notify Internal Team]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/notify-team> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/slow_speed/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status/0> a cspo:Step ;
+    cspo:guidanceText "All chats in this flow start by asking the customer for their full name or Account ID with [Pull up Account]. This loads information in the background related to this user." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_active/0> a cspo:Step ;
+    cspo:guidanceText "All chats in this flow start by asking the customer for their full name or Account ID with [Pull up account]. This loads information in the background related to this user." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_active/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_credit_missing/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_credit_missing/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_delivery_time/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_delivery_time/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_due_amount/0> a cspo:Step ;
+    cspo:guidanceText "All chats in this flow start by asking the customer for their full name or Account ID with [Pull up account]. This loads information in the background related to this user." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_due_amount/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_due_date/0> a cspo:Step ;
+    cspo:guidanceText "All chats in this flow start by asking the customer for their full name or Account ID with [Pull up account]. This loads information in the background related to this user." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_due_date/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_mystery_fee/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_mystery_fee/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_payment_method/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_payment_method/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_quantity/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_quantity/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_added/0> a cspo:Step ;
+    cspo:guidanceText "Ask the customer for their Full name or Account ID with [Pull up Account].  This loads information in the background with information related to this user." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_service_added/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_removed/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_service_removed/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/status_shipping_question/0> a cspo:Step ;
+    cspo:guidanceText "Get Full Name or Account ID for [Pull up Account]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/pull-up-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_shipping_question/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/step/timing/0> a cspo:Step ;
+    cspo:guidanceText "When you realize that the customer is asking something that can be found in the FAQ, click the [Search FAQ] button This will swap out for a different view that has FAQ content If you made an error, just click [Hide FAQ] to switch back" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/timing/1> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/abcd/action/instructions> a cspo:FAQPolicyAction ;
+    skos:prefLabel "instructions" .
+
+<https://w3id.org/cspolicy/abcd/slot/amount> a cspo:Slot ;
+    skos:prefLabel "amount" .
+
+<https://w3id.org/cspolicy/abcd/slot/email> a cspo:Slot ;
+    skos:prefLabel "email" .
+
+<https://w3id.org/cspolicy/abcd/slot/full_address> a cspo:Slot ;
+    skos:prefLabel "full_address" .
+
+<https://w3id.org/cspolicy/abcd/slot/order_id> a cspo:Slot ;
+    skos:prefLabel "order_id" .
+
+<https://w3id.org/cspolicy/abcd/slot/phone> a cspo:Slot ;
+    skos:prefLabel "phone" .
+
+<https://w3id.org/cspolicy/abcd/slot/product> a cspo:Slot ;
+    skos:prefLabel "product" .
+
+<https://w3id.org/cspolicy/abcd/slot/street_address> a cspo:Slot ;
+    skos:prefLabel "street_address" .
+
+<https://w3id.org/cspolicy/abcd/slot/username> a cspo:Slot ;
+    skos:prefLabel "username" .
+
+<https://w3id.org/cspolicy/abcd/step/bad_price_competitor/1> a cspo:Step ;
+    cspo:guidanceText "Find out why they are disputing a purchase price Either 'competitor' or 'yesterday' Enter this into the input box and [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/bad_price_competitor/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/bad_price_competitor/2> a cspo:Step ;
+    cspo:guidanceText "Check if this is a valid order by gathering the following info, then [Verify Identity] Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/bad_price_competitor/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/bad_price_competitor/3> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Try to convince the customer that sometimes the prices change, and that is outside of your control. For example, Our pricing algorithms will often dynamically change the price of an item." ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/bad_price_competitor/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/bad_price_competitor/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If they are still unhappy:" ;
+    cspo:guidanceText "If they are still unhappy: If the customer keeps pushing, offer them a discount using [Promo Code] You do not need to enter any information. Generate the code and share that with them" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/promo-code> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/1> a cspo:Step ;
+    cspo:guidanceText "Find out why they are disputing a purchase price Either 'competitor' or 'yesterday' Enter this into the input box and [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/2> a cspo:Step ;
+    cspo:guidanceText "Check if this is a valid order by gathering the following info, then [Verify Identity] Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/3> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Try to convince the customer that sometimes the prices change, and that is outside of your control. For example, Our pricing algorithms will often dynamically change the price of an item." ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/bad_price_yesterday/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If they are still unhappy:" ;
+    cspo:guidanceText "If they are still unhappy: If the customer keeps pushing, offer them a discount using [Promo Code] You do not need to enter any information. Generate the code and share that with them" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/promo-code> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/boots/1> a cspo:Step ;
+    cspo:guidanceText "Decide which article of clothing the customer is asking about: Possible options are Jeans, Shirt, Boots and Jacket Click the boots toggle switch This will record an action, so try to get this decision correct The flow diagram allows you to see all the questions at once." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-boots> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/boots/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/boots/2> a cspo:Step ;
+    cspo:guidanceText "Read through the list of 8 options Select the correct answer for the customer’s question with [Select Answer] Remember the question your selected for the survey later" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/select-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/boots/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/boots/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "The system created response does not include all the information, so make sure to explain the details in natural language. Do not copy/paste." ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/cost/1> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "Start by confirming that their purchase is valid with [Validate Purchase]: Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/cost/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/cost/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Then, check to see status of their delivery Ask the customer for the shipping status Options include: 'Order Received',  'In Transit', 'Out for Delivery', or 'Delivered'  Record the status using [Shipping Status]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/shipping-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/cost/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/cost/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the status is 'Order Received' or  'In Transit', then offer to waive the fee on their shipment" ;
+    cspo:guidanceText "If the status is 'Order Received' or  'In Transit', then offer to waive the fee on their shipment Enter 'waive fee' in the input form Click on [Update Order] Wrap up and end the conversation" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/cost/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/cost/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Alternatively, if the status is 'Out for Delivery' or 'Delivered', then the best you can do is to give them part of the shipping fee back." ;
+    cspo:guidanceText "Alternatively, if the status is 'Out for Delivery' or 'Delivered', then the best you can do is to give them part of the shipping fee back. Standard shipping is $8.00, so enter '8' into the box Then click on [Offer Refund]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/offer-refund> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/credit_card/1> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 2" ;
+    cspo:guidanceText "Option 2 Instruct the customer to log out of their account and log back in. Choose the [Log Out/In] option as your action.  Nothing to enter in the form." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/log-out-in> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/credit_card/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/credit_card/2> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 3" ;
+    cspo:guidanceText "Option 3 Have the customer check the expiration date, maybe the credit card is too old Enter 'troubleshoot' into the form and choose the [Enter Details] option as your action." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/enter-details> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/credit_card/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/credit_card/3> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 4 - Make the purchase for the customer.  To do this:" ;
+    cspo:guidanceText "Option 4 - Make the purchase for the customer.  To do this: Start by asking for the customer’s credit card number Then ask for the expiration date Enter a phrase of brand and item, such as 'Guess Jeans' or 'Calvin Klein Shirt' Then select [Make Purchase]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/make-purchase> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/jacket/1> a cspo:Step ;
+    cspo:guidanceText "Decide which article of clothing the customer is asking about: Possible options are Jeans, Shirt, Boots and Jacket Click the jacket toggle switch This will record an action, so try to get this decision correct The flow diagram allows you to see all the questions at once." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-jacket> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/jacket/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/jacket/2> a cspo:Step ;
+    cspo:guidanceText "Read through the list of 8 options Select the correct answer for the customer’s question with [Select Answer] Remember the question your selected for the survey later" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/select-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/jacket/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/jacket/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "The system created response does not include all the information, so make sure to explain the details in natural language. Do not copy/paste." ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/jeans/1> a cspo:Step ;
+    cspo:guidanceText "Decide which article of clothing the customer is asking about: Possible options are Jeans, Shirt, Boots and Jacket Click the jeans toggle switch This will record an action, so try to get this decision correct The flow diagram allows you to see all the questions at once." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-jeans> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/jeans/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/jeans/2> a cspo:Step ;
+    cspo:guidanceText "Read through the list of 8 options Select the correct answer for the customer’s question with [Select Answer] Remember the question your selected for the survey later" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/select-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/jeans/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/jeans/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "The system created response does not include all the information, so make sure to explain the details in natural language. Do not copy/paste." ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage/1> a cspo:Step ;
+    cspo:guidanceText "Start by gathering the shipping status from the customer Options include: 'Order Received',  'In Transit', 'Out for Delivery', or 'Delivered' This should input using [Shipping Status]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/shipping-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage/2> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "To confirm that their purchase is valid with [Validate Purchase]: Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage/3> a cspo:Step ;
+    cspo:guidanceText "Finally, perform the action for the customer by updating their order Enter the type of change they want to make: > Options: 'Change address' or 'Change order' Then click the [Update Order] button" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_cancel/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_cancel/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_cancel/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Find out whether the item has already shipped. Ask customer for the shipping status and then submit using [Shipping Status] If the item is Order Received, then immediately offer the refund and tell the customer the unwanted item has been removed from their order. If the item is 'In Transit', 'Out for Delivery' or 'Delivered' then check their membership level (next step)." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/shipping-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_cancel/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_cancel/3> a cspo:Step ;
+    cspo:guidanceText "Ask the customer for their membership level. If they are bronze, silver or gold: > Enter Gold or Silver, depending on the level into the text box > Click the [Membership Privileges] option > Tell them you can offer a refund immediately.  After the item arrives, the customer should then call back to customer support to get the shipping label for return. If they are a Guest customer, then they must wait until the item arrives and call back to customer support to start the return process. [End Conversation] after communicating the above." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_cancel/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_cancel/4> a cspo:Step ;
+    cspo:guidanceText "Find out how much the item cost that is meant to be returned Enter the amount in the box Select the [Offer Refund] option" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/offer-refund> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_address/1> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If they are trying to change address on the account, they must be able to provide their current address." ;
+    cspo:guidanceText "If they are trying to change address on the account, they must be able to provide their current address. You only need the street address For example, if they live at '7221 Florshim Drive, San Carlos, CA 91207', then you only need the part of '7221 Florshim Drive' Enter this information into [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_change_address/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_address/2> a cspo:Step ;
+    cspo:guidanceText "Verify the identity of the customer.  They must provide 3 out of 7 of the items below which you you enter into [Verify Identity] Zip Code Telephone Number PIN Number Username Password Email Address Order ID of previous purchase" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_change_address/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_address/3> a cspo:Step ;
+    cspo:guidanceText "Ask for the new, desired value. Again, you only need the street address > For example '7226 Florishim Drive' Enter this info and select [Update Account] Tell them everything has been updated in the system" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-account> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_name/1> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If they are trying to change the name on the account, they must be able to provide their current full name." ;
+    cspo:guidanceText "If they are trying to change the name on the account, they must be able to provide their current full name. Get the current first and last name, such as 'George Constanza' Enter this information and click [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_change_name/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_name/2> a cspo:Step ;
+    cspo:guidanceText "Verify the identity of the customer.  They must provide 3 out of 7 of the items below which you you enter into [Verify Identity] Zip Code Telephone Number PIN Number Username Password Email Address Order ID of previous purchase" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_change_name/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_name/3> a cspo:Step ;
+    cspo:guidanceText "Ask for the new, desired value. For example 'Jerry Seinfeld' Enter this info and select [Update Account] Tell them everything has been updated in the system" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-account> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_phone/1> a cspo:Step ;
+    cspo:guidanceText "To change the phone number, they must be able to provide their current number. Format should be (XXX) XXX-XXXX Enter this information and click [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_change_phone/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_phone/2> a cspo:Step ;
+    cspo:guidanceText "Verify the identity of the customer.  They must provide 3 out of 7 of the items below which you you enter into [Verify Identity] Zip Code Telephone Number PIN Number Username Password Email Address Order ID of previous purchase" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_change_phone/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_change_phone/3> a cspo:Step ;
+    cspo:guidanceText "Ask for the new, desired value. Format should be (XXX) XXX-XXXX Enter this info and select [Update Account] Tell them everything has been updated in the system" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-account> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_create/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_create/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_create/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Find out whether the item has already shipped. Ask the customer for the shipping status, and enter into [Shipping Status] If the item is Order Received, then skip the next step and directly update the order. If the item is 'In Transit', 'Out for Delivery', or 'Delivered' then it is too late.  Move to the next step (membership level)." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/shipping-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_create/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_create/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Find out whether the item has already shipped. Ask the customer for the shipping status, and enter into [Shipping Status] If the item is Order Received, then skip the next step and directly update the order. If the item is 'In Transit', 'Out for Delivery', or 'Delivered' then it is too late.  Move to the next step (membership level)." ;
+    cspo:guidanceText "Silver and Gold members get special treatment.  Ask the customer for their membership level, if they qualify: Enter the Gold or Silver level.  Their existing order is already out for delivery, so instead you will ship the new item to them ASAP in a separate order with no shipping fee. Choose the [Membership Privileges] option" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_create/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_create/4> a cspo:Step ;
+    cspo:guidanceText "To add to an item to the order you will need to enter its name Enter a phrase of brand and item, such as 'Guess Jeans' or 'Calvin Klein Shirt' Then select [Make Purchase]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/make-purchase> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Whether or not they get an refund depends on the membership level Enter the member level (Gold, Silver, Bronze or Guest) into [Membership Privileges] Gold members can always get what they want  Silver member get a refund if the amount wrong is less than $10 Bronze and Guest members depend on checking the system (see next step)" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If Bronze or Guest members, you need to [Ask the Oracle]" ;
+    cspo:guidanceText "If Bronze or Guest members, you need to [Ask the Oracle] If the Oracle says Yes, then they still get the refund If the Oracle says No, then the customer does not get the refund" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_dispute_bill/4> a cspo:Step ;
+    cspo:guidanceText "Find out how much the customer is asking for If they are supposed to be charged $50 and the bill was $60, then the refund amount should be $10 Perhaps they are just complaining because the bill was high, but they haven’t actually paid it yet.  In this case, just apologize for the misunderstanding. However, perhaps they already paid the bill.  In this case, enter the correct amount (for example '10') and select [Offer Refund]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/offer-refund> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_downgrade/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_downgrade/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_downgrade/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Find out whether the item has already shipped. Ask for the shipping status from customer, and enter into [Shipping Status] > Possible options: ['Order Received', 'In Transit', 'Out for Delivery', 'Delivered'] If the item is 'Order Received' > Then the company has received the order, but the item has not yet shipped > Move onto the next step If the item is 'In Transit', 'Out for Delivery', or 'Delivered' then it is too late > The item has already shipped and the date cannot be altered > Then move onto the next step" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/shipping-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_downgrade/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_downgrade/3> a cspo:ConditionalStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:conditionText "Find out whether the item has already shipped. Ask for the shipping status from customer, and enter into [Shipping Status] > Possible options: ['Order Received', 'In Transit', 'Out for Delivery', 'Delivered'] If the item is 'Order Received' > Then the company has received the order, but the item has not yet shipped > Move onto the next step If the item is 'In Transit', 'Out for Delivery', or 'Delivered' then it is too late > The item has already shipped and the date cannot be altered > Then move onto the next step" ;
+    cspo:guidanceText "Determine how to manage the shipping cost Find the membership level and enter into [Membership Privileges] If Gold, Silver or Bronze: > If not yet shipped, tell the customer you can delay the shipping date with no problem.  Then head to the next step. > If already shipped, tell the customer you can add a credit back to their account for the amount of the shipping fee.  Then  [End Conversation] If Guest member: > If not yet shipped, tell the customer you can delay the shipping date with no problem.  Then head to the next step. > If already shipped, tell the customer there is nothing you can do.  Apologize for any inconvenience and [End Conversation]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_downgrade/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_downgrade/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the item has not yet been shipped, then you can change it" ;
+    cspo:guidanceText "If the item has not yet been shipped, then you can change it Enter 'next week' into the field and [Update Order] Finally ask if they need anything else and [End Conversation]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_extension/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_extension/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_extension/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Whether or not they get an extension depends on the membership level Enter the member level (Gold, Silver, Bronze or Guest) into [Membership Privileges] Gold members can always get an extension Silver member get an extension if they are only 1 day late Bronze and Guest members cannot get an extension > For these, apologize that you cannot do anything for them." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_extension/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_extension/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "(Option A) If they get an extension" ;
+    cspo:guidanceText "(Option A) If they get an extension Enter 'extend subscription' into [Update Account] Then ask if they need anything else and wrap up the conversation" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_extension/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_extension/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "(Option B) If they do not get an extension and escalate to the manager" ;
+    cspo:guidanceText "(Option B) If they do not get an extension and escalate to the manager Ask for their phone number so they have a number you can call them on Put the phone number into [Enter Details] Then let them know, the manager will call them back later Enter 'manager' into the [Notify Internal Team] action Finally, ask if they need anything else and end the conversation" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/enter-details> ;
+    cspo:mayInvokeAction <https://w3id.org/cspolicy/abcd/action/notify-team> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_pay_bill/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_pay_bill/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_pay_bill/2> a cspo:Step ;
+    cspo:guidanceText "The standard subscription is $99 a year.  Find out how much of this the customer wants to pay. If the customer does not know the amount, you can click go to KB Query > [Subscription Status] to generate a random amount due.  Explain to the customer that this is what they need to pay. If this value is $0, make it $99 instead so it makes sense. Once you have a number enter that value into [Enter Detail]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/enter-details> ;
+    cspo:mayInvokeAction <https://w3id.org/cspolicy/abcd/action/subscription-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_pay_bill/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_pay_bill/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Ask if the customer has a credit card number.  If they do not, tell them you will use the credit card on the account" ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_pay_bill/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_pay_bill/4> a cspo:Step ;
+    cspo:guidanceText "Finalize their subscription payment Enter the value of 'renew subscription' Click the [Update Account] button" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-account> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_payment_method/1> a cspo:Step ;
+    cspo:guidanceText "To change payment method, ask for their current payment method Options include ['credit card', 'debit card', 'paypal'] Enter this information and click [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_payment_method/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_payment_method/2> a cspo:Step ;
+    cspo:guidanceText "Verify the identity of the customer.  They must provide 3 out of 7 of the items below which you you enter into [Verify Identity] Zip Code Telephone Number PIN Number Username Password Email Address Order ID of previous purchase" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_payment_method/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_payment_method/3> a cspo:Step ;
+    cspo:guidanceText "Ask for the new, desired value. Options include ['credit card', 'debit card', 'paypal'] Enter this info and select [Update Account] Tell them everything has been updated in the system" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-account> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_upgrade/1> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_upgrade/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_upgrade/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Find out whether the item has already shipped. Ask for the shipping status from customer, and enter into [Shipping Status] > Possible options: ['Order Received', 'In Transit', 'Out for Delivery', 'Delivered'] If the item is 'Order Received' > Then the company has received the order, but the item has not yet shipped > Move onto the next step If the item is 'In Transit', 'Out for Delivery', or 'Delivered' then it is too late > The item has already shipped and the date cannot be altered > However, this means the item will likely arrive today or tomorrow anyway > Explain this to the customer and [End Conversation]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/shipping-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_upgrade/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_upgrade/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Find out whether the item has already shipped. Ask for the shipping status from customer, and enter into [Shipping Status] > Possible options: ['Order Received', 'In Transit', 'Out for Delivery', 'Delivered'] If the item is 'Order Received' > Then the company has received the order, but the item has not yet shipped > Move onto the next step If the item is 'In Transit', 'Out for Delivery', or 'Delivered' then it is too late > The item has already shipped and the date cannot be altered > However, this means the item will likely arrive today or tomorrow anyway > Explain this to the customer and [End Conversation]" ;
+    cspo:guidanceText "Find out how much the extra fee will be for upgraded overnight shipping Ask the customer for their membership level.  Type it into the field and then select the [Membership Privileges] option. Gold members: > Gold members have their fee waived Guest, Bronze or Silver members: > Ask them if they can charge $20 to the credit card on their account > The answer should be yes, since that is the only way to pay" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/manage_upgrade/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/manage_upgrade/4> a cspo:Step ;
+    cspo:guidanceText "Finally, you want to upgrade their shipping time. Enter 'tomorrow' and then select [Update Order]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/membership/1> a cspo:Step ;
+    cspo:guidanceText "Decide which kind of question the customer is asking about: Possible options are Pricing, Timing, Membership and Policies Click the membership toggle switch This will record an action, so try to get this decision correct. The flow diagram allows you to see all the questions at once." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/membership/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/membership/2> a cspo:Step ;
+    cspo:guidanceText "Read through the list of 4 options Click [Select Answer] for the correct answer to the customer’s question Remember the category for the survey later" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/select-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/membership/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/membership/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "The automated system response does not include all the information, so make sure to explain the details in natural language. You should not copy/paste" ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/missing/1> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "To confirm that their purchase is valid with [Validate Purchase]: Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/missing/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/missing/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "When shipping items, it can often take a couple days for the product to arrive Ask how long they have been waiting and enter the number of days into [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/missing/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/missing/3> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If they have been waiting for less than a week (7 days or less), let the customer know that sometimes the package is mistakenly marked as delivered, but can still take a couple days to arrive" ;
+    cspo:guidanceText "If they have been waiting for less than a week (7 days or less), let the customer know that sometimes the package is mistakenly marked as delivered, but can still take a couple days to arrive" ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/missing/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/missing/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the customer date has been waiting for a week or longer, let them know that you will ship a new order." ;
+    cspo:guidanceText "If the customer date has been waiting for a week or longer, let them know that you will ship a new order. To do this, you will need their address Enter the full address in one line and then click [Update Order]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/missing/5> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/missing/5> a cspo:Step ;
+    cspo:guidanceText "Finally resend the package Ask the customer for the brand and type of the product, such as 'Guess Jeans' Enter this value into the form Then click the [Make Purchase] button" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/make-purchase> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/1> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "[Validate Purchase] to confirm that they have a valid order: Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Decide whether or not this is a valid error by checking the time frame. Ask how long the customer has waited for the refund to show up, in days Enter this amount in [Record Reason] If the customer is right (more than 7 days), skip to the Update Order step below" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If it has not been long enough (less than 7 days), then:" ;
+    cspo:guidanceText "If it has not been long enough (less than 7 days), then: Ask the customer for their membership level and enter into [Membership Privileges] This only works for Gold members. > The company risks paying back the customer twice by issuing two refunds, but we do this anyway because we really value our Gold Members. For all other members > Unfortunately you cannot help them on this issue.  Do not update order." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/mistimed_billing_already_returned/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If this is a company error or a Gold member, then start processing the credit." ;
+    cspo:guidanceText "If this is a company error or a Gold member, then start processing the credit. Type in 'give credit' into the field Then click on [Update Order]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/1> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "[Validate Purchase] to confirm that they have a valid order: Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "To decide whether or not this is a valid error: [Ask the Oracle] if the customer made an error, which will return Yes or No If the customer is right (Oracle says Yes), skip to the Update Order step below" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the customer is wrong (Oracle says No), then:" ;
+    cspo:guidanceText "If the customer is wrong (Oracle says No), then: Ask the customer for their membership level and enter into [Membership Privileges] This only works for Gold members. > Even if the system says that this is a customer error, we value our Gold members really highly so we will just give them the credit anyway. > If it is already returned, then the company risks paying back the customer twice. > If the customer never bought the item, the company risks refunding the customer even though the customer was never charged in the first place. For all other members > Unfortunately you cannot help them on this issue.  Do not update order." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/mistimed_billing_never_bought/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If this is a company error or a Gold member, then start processing the credit." ;
+    cspo:guidanceText "If this is a company error or a Gold member, then start processing the credit. Type in 'give credit' into the field Then click on [Update Order]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/out_of_stock_general/1> a cspo:Step ;
+    cspo:guidanceText "Let the customer know that you will write up a report and let the Purchasing Department know about this, so they can do a better job. Enter 'purchasing department' into the input box and [Notify Internal Team]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/notify-team> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/out_of_stock_general/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/out_of_stock_general/2> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Check if the customer is satisfied" ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/out_of_stock_general/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/out_of_stock_general/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If they are still unhappy:" ;
+    cspo:guidanceText "If they are still unhappy: If the customer keeps pushing, offer them a discount using [Promo Code] You do not need to enter any information. Generate the code and share that with them" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/promo-code> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/1> a cspo:Step ;
+    cspo:guidanceText "Find out which item they are unhappy about Get the brand and type, such as 'Gap Sweater' or 'Uniqlo Socks' Enter this into the input box and [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Let the customer know that you will write up a report and let the Purchasing Department know about this, so they can do a better job. Enter 'purchasing department' into the input box and [Notify Internal Team]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/notify-team> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/out_of_stock_one_item/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the customer is still not satisfied with the outcome, then offer to make the order for the customer" ;
+    cspo:guidanceText "If the customer is still not satisfied with the outcome, then offer to make the order for the customer Let the customer know that you can back-order the item for them.  The item will then ship immediately when it becomes available. To proceed, enter the brand and item, such as 'Express Jeans' or 'Banana Republic Shirt' into the input box Confirm that you should use the same credit card that is on file. Lastly, select [Make Purchase]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/make-purchase> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/policy/1> a cspo:Step ;
+    cspo:guidanceText "Decide which kind of question the customer is asking about: Possible options are Pricing, Timing, Membership and Policies Click the policy toggle switch This will record an action, so try to get this decision correct. The flow diagram allows you to see all the questions at once." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-policy> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/policy/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/policy/2> a cspo:Step ;
+    cspo:guidanceText "Read through the list of 4 options Click [Select Answer] for the correct answer to the customer’s question Remember the category for the survey later" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/select-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/policy/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/policy/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "The automated system response does not include all the information, so make sure to explain the details in natural language. You should not copy/paste" ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/pricing/1> a cspo:Step ;
+    cspo:guidanceText "Decide which kind of question the customer is asking about: Possible options are Pricing, Timing, Membership and Policies Click the pricing toggle switch This will record an action, so try to get this decision correct. The flow diagram allows you to see all the questions at once." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-pricing> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/pricing/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/pricing/2> a cspo:Step ;
+    cspo:guidanceText "Read through the list of 4 options Click [Select Answer] for the correct answer to the customer’s question Remember the category for the survey later" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/select-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/pricing/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/pricing/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "The automated system response does not include all the information, so make sure to explain the details in natural language. You should not copy/paste" ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/promo_code_invalid/1> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Typically promotions only last 7 days so check if the code was issued a long time ago.   That might be the reason it doesn’t work. If the promo code is more than 7 days, then the correct subflow is 'out of date', otherwise, the correct subflow is 'invalid' Both flows follow the same instructions below." ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/promo_code_invalid/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/promo_code_invalid/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "To decide whether or not this is a valid error: Tell the customer you will check your system about this problem. Then [Ask the Oracle] if the customer made an error, which will return Yes or No Make sure to explain the result in natural language. If the customer is right (Oracle says Yes), skip to the Promo Code step below" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/promo_code_invalid/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/promo_code_invalid/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the customer is wrong (Oracle says No), then:" ;
+    cspo:guidanceText "If the customer is wrong (Oracle says No), then: Ask the customer for their membership level. Enter the member level (even if just a Guest) into [Membership Privileges] and submit. Gold, Silver and Bronze all qualify. > The idea here is that even if their promo code is not valid for whatever reason, we will generate a new one for them because they are a valued member. Guest > If they are just a regular user, then apologize that you cannot help them because there is nothing you can do" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/promo_code_invalid/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/promo_code_invalid/4> a cspo:Step ;
+    cspo:guidanceText "Generate the promo code and share that with them No need to enter anything into the form. Click on [Promo Code] If the customer asks, you can say it is for 20% off their next purchase." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/promo-code> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/1> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Typically promotions only last 7 days so check if the code was issued a long time ago.   That might be the reason it doesn’t work. If the promo code is more than 7 days, then the correct subflow is 'out of date', otherwise, the correct subflow is 'invalid' Both flows follow the same instructions below." ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "To decide whether or not this is a valid error: Tell the customer you will check your system about this problem. Then [Ask the Oracle] if the customer made an error, which will return Yes or No Make sure to explain the result in natural language. If the customer is right (Oracle says Yes), skip to the Promo Code step below" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the customer is wrong (Oracle says No), then:" ;
+    cspo:guidanceText "If the customer is wrong (Oracle says No), then: Ask the customer for their membership level. Enter the member level (even if just a Guest) into [Membership Privileges] and submit. Gold, Silver and Bronze all qualify. > The idea here is that even if their promo code is not valid for whatever reason, we will generate a new one for them because they are a valued member. Guest > If they are just a regular user, then apologize that you cannot help them because there is nothing you can do" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/promo_code_out_of_date/4> a cspo:Step ;
+    cspo:guidanceText "Generate the promo code and share that with them No need to enter anything into the form. Click on [Promo Code] If the customer asks, you can say it is for 20% off their next purchase." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/promo-code> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/recover_password/1> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "Get the customer’s username to check their identity If they don’t have their username, then follow the 'Recover Username' flow above Once you have it, enter the username and click on [Enter Details]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/enter-details> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/recover_password/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/recover_password/2> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Tell the customer you cannot get their password, but you can generate a new one for them." ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/recover_password/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/recover_password/3> a cspo:Step ;
+    cspo:guidanceText "To operate the [Make Password] action, you will first need: Pin Number <or> answer to the Security Question Enter either value into the box and then click the [Make Password] button" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/make-password> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/recover_username/1> a cspo:Step ;
+    cspo:guidanceText "Ask the customer for 3 out of 4 items below and use the [Verify Identity] button Full name - first and last Zip Code Phone number Email Address" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/recover_username/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/recover_username/2> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "You make up their username with the first letter of their first name, their last name with a 1 For example: John Smith → jsmith1 For example: Wendy Chesterfield → wchesterfield1 If you are here as part of [Validate Purchase] action or some external flow assume this new username is correct even if the system says it is not valid, and just continue forward with the conversation" ;
+    cspo:mayInvokeAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_initiate/1> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "To confirm that their purchase is valid with [Validate Purchase]: Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID - last item, to be consistent with verify identity" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/refund_initiate/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_initiate/2> a cspo:Step ;
+    cspo:guidanceText "Refund method in [Record Reason] - valid options are Gift card - they want a prepaid gift card, also ask for their address so you know where to mail it.  Enter this value in the next step. Add value - to add value to their account. Paper check - also ask for their address so you know where to mail the check.  Enter this address in the next step. Credit card - direct refund to their credit card, assume a credit card is already on file.  To find it, you will need the account ID, which is entered in the next step." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/refund_initiate/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_initiate/3> a cspo:Step ;
+    cspo:guidanceText "Add in additional information using [Enter Details] If the customer chose gift card or paper check then enter the full address If the customer chose add value or credit card then enter the account ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/enter-details> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/refund_initiate/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_initiate/4> a cspo:Step ;
+    cspo:guidanceText "Dollar amount - enter this value into the details form (without the dollar sign) Then click [Offer Refund] If the customer does not know, the default amount is $50" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/offer-refund> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_status/1> a cspo:Step ;
+    cspo:guidanceText "Gather details to find the appropriate order: Username - first Email Address - second Order ID - third Then use a KB query to [Validate Purchase]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/refund_status/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_status/2> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Respond with the information to the customer in natural language Pick a refund status from the list of three options > not started, in progress, complete Tell the customer this is their refund status Pick a payment method from the following three options > online, by phone, by chat Tell the customer this is how they initiated that refund (i.e their payment method)" ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/refund_status/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_status/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the customer is not satisfied with your answer, and would like to change their refund" ;
+    cspo:guidanceText "If the customer is not satisfied with your answer, and would like to change their refund If they do not like the status: > Enter 'manager' into [Notify Internal Team] > Explain that you have escalated the issue to the manager If they do not like the payment method: > Enter “change method” into [Update Order]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/notify-team> ;
+    cspo:mayInvokeAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_update/1> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "Confirm that their purchase is valid with [Validate Purchase]: Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID - you may have gotten this already to perform the status check" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/refund_update/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_update/2> a cspo:Step ;
+    cspo:guidanceText "Find out the new item they want to return: Get the brand and type, such as 'Old Navy Socks' or 'Nike Shoes' Enter this into the input box and [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/refund_update/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/refund_update/3> a cspo:Step ;
+    cspo:guidanceText "Get the dollar amount to refund Ask for the price of the product from the customer The total refund is the amount of their previous refund plus their current one. > ie. if their old amount is $100 and their new item is $30, then the total is '130' Enter the amount (without dollar sign) and then click [Offer Refund]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/offer-refund> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/reset_2fa/1> a cspo:Step ;
+    cspo:guidanceText "You will need their email address so you can email them the reset code: Enter their email address with the [Enter Details] action If they don’t have their email address, you can bypass this problem by getting one of the following two items: > Ask for their PIN number > Tell them you are going to ask the security question, which is 'What is your mother’s maiden name?' Then submit that value into the [Enter Details] form instead.  Tell them that you will send the reset code to the email address saved on file.  Feel free to make up an email address if the customer asks for it." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/enter-details> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/reset_2fa/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/reset_2fa/2> a cspo:Step ;
+    cspo:guidanceText "Inform the customer that to be safe, they should also follow best practices for security. Tell them you will send a link about security best practices Then click the [Send Link] button, you do not need to enter anything into the form" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/send-link> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/return_color/1> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "Confirm that their purchase is valid with [Validate Purchase] Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_color/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/return_color/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Confirm their order can be returned, by checking their membership level. Gold members: > Gold members get unlimited returns Silver members: > Ask for the purchase date, return possible within the last 6 months <or> Ask if they have a receipt, get to return if user has receipt <or> Ask if in original packaging, get to return if in original packaging Bronze members: > Ask for the purchase date, return possible within the last 90 days <or> Ask if they have a receipt, get to return if user has receipt <or> Ask if in original packaging, get to return if in original packaging Guest members: > Ask for the purchase date, return possible within the last 30 days <or> Ask if they have a receipt, get to return if user has receipt Enter the member level and then click the [Membership Privileges] option" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_color/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/return_color/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Communication If the customer can return, tell them the good news and go to the next step If the customer cannot return, apologize and explain the problem. Then [End Conversation]" ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_color/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/return_color/4> a cspo:Step ;
+    cspo:guidanceText "Since the customer will print out a shipping label for the return, you need their full address.  You can give this explanation if the customer asks why you need the address. Street Number and Street Name City, State, Zip Code Fill this as one line into [Enter Details]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/enter-details> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_color/5> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/return_color/5> a cspo:Step ;
+    cspo:guidanceText "Ask the customer how they would like to process their return: Options include: 'By Mail', 'In Store', or 'Drop off Center' Fill in the form with one of these three values and submit to [Update Order]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/abcd/step/return_size/1> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "Confirm that their purchase is valid with [Validate Purchase] Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_size/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/return_size/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Confirm their order can be returned, by checking their membership level. Gold members: > Gold members get unlimited returns Silver members: > Ask for the purchase date, return possible within the last 6 months <or> Ask if they have a receipt, get to return if user has receipt <or> Ask if in original packaging, get to return if in original packaging Bronze members: > Ask for the purchase date, return possible within the last 90 days <or> Ask if they have a receipt, get to return if user has receipt <or> Ask if in original packaging, get to return if in original packaging Guest members: > Ask for the purchase date, return possible within the last 30 days <or> Ask if they have a receipt, get to return if user has receipt Enter the member level and then click the [Membership Privileges] option" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_size/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/return_size/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Communication If the customer can return, tell them the good news and go to the next step If the customer cannot return, apologize and explain the problem. Then [End Conversation]" ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_size/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/return_size/4> a cspo:Step ;
+    cspo:guidanceText "Since the customer will print out a shipping label for the return, you need their full address.  You can give this explanation if the customer asks why you need the address. Street Number and Street Name City, State, Zip Code Fill this as one line into [Enter Details]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/enter-details> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_size/5> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/return_size/5> a cspo:Step ;
+    cspo:guidanceText "Ask the customer how they would like to process their return: Options include: 'By Mail', 'In Store', or 'Drop off Center' Fill in the form with one of these three values and submit to [Update Order]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/abcd/step/return_stain/1> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "Confirm that their purchase is valid with [Validate Purchase] Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_stain/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/return_stain/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Confirm their order can be returned, by checking their membership level. Gold members: > Gold members get unlimited returns Silver members: > Ask for the purchase date, return possible within the last 6 months <or> Ask if they have a receipt, get to return if user has receipt <or> Ask if in original packaging, get to return if in original packaging Bronze members: > Ask for the purchase date, return possible within the last 90 days <or> Ask if they have a receipt, get to return if user has receipt <or> Ask if in original packaging, get to return if in original packaging Guest members: > Ask for the purchase date, return possible within the last 30 days <or> Ask if they have a receipt, get to return if user has receipt Enter the member level and then click the [Membership Privileges] option" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_stain/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/return_stain/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Communication If the customer can return, tell them the good news and go to the next step If the customer cannot return, apologize and explain the problem. Then [End Conversation]" ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_stain/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/return_stain/4> a cspo:Step ;
+    cspo:guidanceText "Since the customer will print out a shipping label for the return, you need their full address.  You can give this explanation if the customer asks why you need the address. Street Number and Street Name City, State, Zip Code Fill this as one line into [Enter Details]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/enter-details> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/return_stain/5> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/return_stain/5> a cspo:Step ;
+    cspo:guidanceText "Ask the customer how they would like to process their return: Options include: 'By Mail', 'In Store', or 'Drop off Center' Fill in the form with one of these three values and submit to [Update Order]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/abcd/step/search_results/1> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 2" ;
+    cspo:guidanceText "Option 2 Tell the customer to try clearing out their cookies. If the customer asks how: Cookies can be reset by checking the settings option in the browser and selecting 'More Details' Choose the [Instructions] option as your action. Nothing to enter in the form." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/instructions> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/search_results/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/search_results/2> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 3" ;
+    cspo:guidanceText "Option 3 Let the customer know that you will write up a report and let the Website Team know about this, so they can do a better job. Enter 'website team' into the input box and [Notify Internal Team]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/notify-team> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/search_results/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/search_results/3> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 4" ;
+    cspo:guidanceText "Option 4 Ask the customer what their original search item is. Have the customer search for a different product, such as 'Prada Handbag'.  If that search works, then try to search the original item again. Choose the [Try Again] option as your action." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/try-again> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/search_results/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/search_results/4> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 5 - Make the purchase for the customer.  To do this:" ;
+    cspo:guidanceText "Option 5 - Make the purchase for the customer.  To do this: Start by asking for the customer’s credit card number Then ask for the expiration date Enter a phrase of brand and item, such as 'Guess Jeans' or 'Calvin Klein Shirt' Then select [Make Purchase]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/make-purchase> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/shirt/1> a cspo:Step ;
+    cspo:guidanceText "Decide which article of clothing the customer is asking about: Possible options are Jeans, Shirt, Boots and Jacket Click the shirt toggle switch This will record an action, so try to get this decision correct The flow diagram allows you to see all the questions at once." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-shirt> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/shirt/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/shirt/2> a cspo:Step ;
+    cspo:guidanceText "Read through the list of 8 options Select the correct answer for the customer’s question with [Select Answer] Remember the question your selected for the survey later" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/select-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/shirt/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/shirt/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "The system created response does not include all the information, so make sure to explain the details in natural language. Do not copy/paste." ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/shopping_cart/1> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 2" ;
+    cspo:guidanceText "Option 2 Instruct the customer to log out of their account and log back in. Choose the [Log Out/In] option as your action.  Nothing to enter in the form." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/log-out-in> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/shopping_cart/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/shopping_cart/2> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 3" ;
+    cspo:guidanceText "Option 3 Have the customer check whether the selected item is Out-of-Stock.  This will be listed on the bottom left-hand side of the product page. Enter 'troubleshoot' into the form and choose the [Enter Details] option as your action." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/enter-details> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/shopping_cart/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/shopping_cart/3> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 4 - Make the purchase for the customer.  To do this:" ;
+    cspo:guidanceText "Option 4 - Make the purchase for the customer.  To do this: Start by asking for the customer’s credit card number Then ask for the expiration date Enter a phrase of brand and item, such as 'Guess Jeans' or 'Calvin Klein Shirt' Then select [Make Purchase]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/make-purchase> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/slow_speed/1> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 2" ;
+    cspo:guidanceText "Option 2 Instruct the customer to log out of their account and log back in. Choose the [Log Out/In] option as your action.  Nothing to enter in the form." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/log-out-in> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/slow_speed/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/slow_speed/2> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 3" ;
+    cspo:guidanceText "Option 3 Tell the customer to try visiting another website first. If all websites are slow, then it is the customer’s internet connection and not a problem with the AcmeCorp website. Choose the [Try Again] option as your action. Nothing to enter in the form." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/try-again> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/slow_speed/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/slow_speed/3> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 4" ;
+    cspo:guidanceText "Option 4 Ask the customer to close all the other tabs on their browser. Also instruct them to close other programs that may be running. Explain that many programs running in the background can cause a slowdown. Choose the [Instructions] option as your action." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/instructions> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/slow_speed/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/slow_speed/4> a cspo:AlternativeStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Option 5 - Make the purchase for the customer.  To do this:" ;
+    cspo:guidanceText "Option 5 - Make the purchase for the customer.  To do this: Start by asking for the customer’s credit card number Then ask for the expiration date Enter a phrase of brand and item, such as 'Guess Jeans' or 'Calvin Klein Shirt' Then select [Make Purchase]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/make-purchase> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status/2> a cspo:Step ;
+    cspo:delegatesTo <https://w3id.org/cspolicy/abcd/workflow/recover_username> ;
+    cspo:guidanceText "To confirm that their purchase is valid with [Validate Purchase]: Username - occasionally, the customer may not remember their username.  In this case, use the Recover Username subflow in the Account Access flow Email Address Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/validate-purchase> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status/3> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Ask the Oracle The customer will ask some sort of of yes/no question, which you can query the Oracle to get the answer Explain the answer in natural language, and feel free to add any creative explanations or background." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status/4> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the Oracle says Yes, then you can confirm that the customer’s order looks as expected and the email was incorrect" ;
+    cspo:guidanceText "If the Oracle says Yes, then you can confirm that the customer’s order looks as expected and the email was incorrect" ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status/5> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status/5> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the Oracle says No, then the customer will not be happy. To resolve, enter how you will fix the problem" ;
+    cspo:guidanceText "If the Oracle says No, then the customer will not be happy. To resolve, enter how you will fix the problem Options include: 'change date', 'change address', 'change item', or 'change price' Enter into [Update Order]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/abcd/step/status_active/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_active/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_active/2> a cspo:Step ;
+    cspo:guidanceText "Find out the status by using [Subscription Status] action You do not need to enter anything into the form. Just click the button. This will return the general results, including whether or not the subscription is active or cancelled, as well as the due amount and the due date. If the status does not make sense (ie. bill due today but amount due of $0), feel free to adjust the values (i.e make it $20 instead) so the story is reasonable. You should then translate this into natural language to explain the details." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/subscription-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_active/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status_active/3> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Provide a link to their account so they can look this up themselves in the future. This is accomplished with the [Send Link] button.  You can put 'account login' as the text.  Explain that this is the link for signing into their account. Make sure they know their own username.  Provide it to them if they don’t.  You can make up their username as the first letter of first name + last name + 1 > For example: Howard Chen → hchen1" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/send-link> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_active/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status_active/4> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Optional Step" ;
+    cspo:guidanceText "Optional Step Especially if the subscription is not active or past due, the customer will want to pay the bill.  In this case, get the amount and input into [Enter Detail]." ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status_credit_missing/1> a cspo:Step ;
+    cspo:guidanceText "Find out where the credits originated from.  Apologize for any inconvenience. Options include ['subscription refund', 'previous purchase', 'promotional package'] Enter this into the input box and [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_credit_missing/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_credit_missing/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "To decide whether or not this is a valid error: Check if missing credit is accurate by 'Asking the Oracle' which will return Yes or No Make sure to explain the result in natural language." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_credit_missing/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status_credit_missing/3> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the credit is not missing (Oracle returns No) , then it is a problem in the Customer Interface" ;
+    cspo:guidanceText "If the credit is not missing (Oracle returns No) , then it is a problem in the Customer Interface Please tell them to log out and log back in again, or something similar. Assure the customer that their credit shows up on your side. Feel free to end the conversation." ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_credit_missing/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status_credit_missing/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText " If the credit is missing (Oracle returns Yes):" ;
+    cspo:guidanceText " If the credit is missing (Oracle returns Yes): Ask for how much credit to add to the customer’s account.  If the customer does not know, the standard amount is $40. Enter in the amount and click [Promo Code] Send the generated promo code to the customer." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/promo-code> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status_delivery_time/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_delivery_time/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_delivery_time/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "To decide whether or not this is a valid error: Check if the company made error by 'Asking the Oracle' which will return Yes or No If this was a company mistake (Oracle says Yes), skip the next step Make sure to explain the result in natural language." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_delivery_time/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status_delivery_time/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If Oracle Says No, this means the customer possibly made an error" ;
+    cspo:guidanceText "If Oracle Says No, this means the customer possibly made an error" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/shipping-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_delivery_time/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status_delivery_time/4> a cspo:Step ;
+    cspo:guidanceText "x" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status_due_amount/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_due_amount/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_due_amount/2> a cspo:Step ;
+    cspo:guidanceText "Find out the status by using [Subscription Status] action You do not need to enter anything into the form. Just click the button. This will return the general results, including whether or not the subscription is active or cancelled, as well as the due amount and the due date. If the status does not make sense (ie. bill due today but amount due of $0), feel free to adjust the values (i.e make it $20 instead) so the story is reasonable. You should then translate this into natural language to explain the details." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/subscription-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_due_amount/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status_due_amount/3> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Provide a link to their account so they can look this up themselves in the future. This is accomplished with the [Send Link] button.  You can put 'account login' as the text.  Explain that this is the link for signing into their account. Make sure they know their own username.  Provide it to them if they don’t.  You can make up their username as the first letter of first name + last name + 1 > For example: Howard Chen → hchen1" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/send-link> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_due_amount/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status_due_amount/4> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Optional Step" ;
+    cspo:guidanceText "Optional Step Especially if the subscription is not active or past due, the customer will want to pay the bill.  In this case, get the amount and input into [Enter Detail]." ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status_due_date/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_due_date/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_due_date/2> a cspo:Step ;
+    cspo:guidanceText "Find out the status by using [Subscription Status] action You do not need to enter anything into the form. Just click the button. This will return the general results, including whether or not the subscription is active or cancelled, as well as the due amount and the due date. If the status does not make sense (ie. bill due today but amount due of $0), feel free to adjust the values (i.e make it $20 instead) so the story is reasonable. You should then translate this into natural language to explain the details." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/subscription-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_due_date/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status_due_date/3> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Provide a link to their account so they can look this up themselves in the future. This is accomplished with the [Send Link] button.  You can put 'account login' as the text.  Explain that this is the link for signing into their account. Make sure they know their own username.  Provide it to them if they don’t.  You can make up their username as the first letter of first name + last name + 1 > For example: Howard Chen → hchen1" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/send-link> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_due_date/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status_due_date/4> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Optional Step" ;
+    cspo:guidanceText "Optional Step Especially if the subscription is not active or past due, the customer will want to pay the bill.  In this case, get the amount and input into [Enter Detail]." ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status_mystery_fee/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_mystery_fee/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_mystery_fee/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "To decide whether or not this is a valid error: Check if the company made error by 'Asking the Oracle' which will return Yes or No If this was a company mistake (Oracle says Yes), skip the next step Make sure to explain the result in natural language." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_mystery_fee/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status_mystery_fee/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If Oracle Says No, this means the customer possibly made an error" ;
+    cspo:guidanceText "If Oracle Says No, this means the customer possibly made an error Ask the customer for their membership level and enter into [Membership Privileges] If Gold or Silver: > We trust our gold and silver members.  Thus, they will always get their extra fees removed.  Go to next step. If Guest or Bronze: > Then this is a customer error, and the extra fee stays. You cannot do anything > Apologize for the issue and [End Conversation]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/membership> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_mystery_fee/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status_mystery_fee/4> a cspo:Step ;
+    cspo:guidanceText "Offer to remove fee (only for Gold or Silver member) Confirm the amount that the customer felt was overcharged Enter this value (without dollar sign) and select [Update Order]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status_payment_method/1> a cspo:Step ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_payment_method/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_payment_method/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Find out whether the item has already shipped. Ask for the shipping status from the customer and enter into [Shipping Status] If the item is 'Order Received' or 'In Transit', then you can change the payment method immediately (go to the next step). If the item is 'Out for Delivery' or 'Delivered' then the new payment method only applies to future orders (explain to the customer and see if they still want to change payment method)." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/shipping-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_payment_method/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status_payment_method/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Find out whether the item has already shipped. Ask for the shipping status from the customer and enter into [Shipping Status] If the item is 'Order Received' or 'In Transit', then you can change the payment method immediately (go to the next step). If the item is 'Out for Delivery' or 'Delivered' then the new payment method only applies to future orders (explain to the customer and see if they still want to change payment method)." ;
+    cspo:guidanceText "Change the payment method Enter in the new, desired payment method which can be credit card, debit card or paypal Select the [Update Order] option with the new payment method" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-order> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status_quantity/1> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Start by looking up the order using the [Verify Identity] fields. Full name - may have gotten this earlier Account ID - may have gotten this earlier Order ID" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/verify-identity> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_quantity/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_quantity/2> a cspo:DecisionGate,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "To decide whether or not this is a valid error: Check if the email is accurate by 'Asking the Oracle' which will return Yes or No If the email was wrong (Oracle returns No), then assure the customer that they were only charged for one item and that the email was wrong. Skip the following steps and [End Conversation] after explaining. If the email was right (Oracle returns Yes), then it is a company mistake.  Continue to the next step below." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_quantity/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status_quantity/3> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "(Only if Oracle says Yes) Find out whether the item has already shipped." ;
+    cspo:guidanceText "(Only if Oracle says Yes) Find out whether the item has already shipped. Ask for the shipping status from the customer and then submit using [Shipping Status] If the item is Order Received, then immediately offer the refund and tell the customer the unwanted item has been removed from their order. If the item is 'In Transit', 'Out for Delivery' or 'Delivered' then they must wait until the item arrives and call back to customer support to start the return process." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/shipping-status> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_quantity/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status_quantity/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "(Only if Oracle says Yes) Find out how much the item cost" ;
+    cspo:guidanceText "(Only if Oracle says Yes) Find out how much the item cost Ask the customer how much is the cost of the item meant to be returned Enter that into the form and select the [Offer Refund] option" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/offer-refund> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_added/1> a cspo:Step ;
+    cspo:guidanceText "Find out how the customer heard about this issue: Options are one of the three ['email', 'spouse', 'news'] Enter this into the input box and [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_service_added/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_added/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "To decide whether or not this is a valid error: Tell the customer you will check your system about this problem. You do not have to enter anything into the field. Then [Ask the Oracle] if the customer made an error, which will return Yes or No" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_service_added/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_added/3> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the customer is mistaken (Oracle says No), then explain:" ;
+    cspo:guidanceText "If the customer is mistaken (Oracle says No), then explain: If the customer was sent an email > Let them know this was a scam email, and if they check the sender, it isn’t from the official AcmeCorp marketing team. If the customer was told this from their spouse > let them know they must have misheard.  They have nothing to worry about and there are no extra charges. If the customer saw this in the news > then let them know nicely that they must have misunderstood.   They have nothing to worry about and there are no extra charges." ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_service_added/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_added/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the customer is correct (Oracle says Yes), then remove the extra service" ;
+    cspo:guidanceText "If the customer is correct (Oracle says Yes), then remove the extra service Enter in 'remove service' and use the [Update Account] button. Tell the customer that the extra service has been removed." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_service_added/5> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_added/5> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If it is a legitimate error, then you can offer a refund to the customer" ;
+    cspo:guidanceText "If it is a legitimate error, then you can offer a refund to the customer The amount should be for $40 Enter '40' in the field and then click on [Offer Refund]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/offer-refund> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_removed/1> a cspo:Step ;
+    cspo:guidanceText "Find out how the customer heard about this issue: Options are one of the three ['email', 'spouse', 'news'] Enter this into the input box and [Record Reason]" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/record-reason> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_service_removed/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_removed/2> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "To decide whether or not this is a valid error: Tell the customer you will check your system about this problem. Then [Ask the Oracle] if the customer is right, which will return Yes or No" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_service_removed/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_removed/3> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the customer is mistaken (Oracle says No), then explain that there was a mistake:" ;
+    cspo:guidanceText "If the customer is mistaken (Oracle says No), then explain that there was a mistake: If the customer was sent an email > Let them know this was a scam email, and if they check the sender, it isn’t from the official AcmeCorp marketing team. If the customer was told this from their spouse > let them know they must have misheard.  They have nothing to worry about and there are no extra charges. If the customer saw this in the news > then let them know nicely that they must have misunderstood.   They have nothing to worry about and there are no extra charges." ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_service_removed/4> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_removed/4> a cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "If the customer is correct (Oracle says Yes), then reinstate the lost service" ;
+    cspo:guidanceText "If the customer is correct (Oracle says Yes), then reinstate the lost service Enter in 'add service' and click the [Update Account] button. Explain to the customer that their service has been reinstated." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/update-account> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_service_removed/5> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/abcd/step/status_service_removed/5> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Check that the service is now operational.  (i.e. 'Can you see the service properly activated on your account now?') If they say yes, then wonderful! You are done. If they say no, then tell them it may take a few minutes.  Then proceed to ask if they need anything else." ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/abcd/step/status_shipping_question/1> a cspo:Step ;
+    cspo:guidanceText "To decide whether or not this is a valid error:" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/ask-the-oracle> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/status_shipping_question/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/status_shipping_question/2> a cspo:Step ;
+    cspo:guidanceText "x" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/send-link> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/timing/1> a cspo:Step ;
+    cspo:guidanceText "Decide which kind of question the customer is asking about: Possible options are Pricing, Timing, Membership and Policies Click the timing toggle switch This will record an action, so try to get this decision correct. The flow diagram allows you to see all the questions at once." ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/search-timing> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/timing/2> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/abcd/step/timing/2> a cspo:Step ;
+    cspo:guidanceText "Read through the list of 4 options Click [Select Answer] for the correct answer to the customer’s question Remember the category for the survey later" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/abcd/action/select-faq> ;
+    cspo:nextStep <https://w3id.org/cspolicy/abcd/step/timing/3> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/abcd/step/timing/3> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "The automated system response does not include all the information, so make sure to explain the details in natural language. You should not copy/paste" ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/abcd/flow/account_access> a cspo:Flow ;
+    skos:definition "username, password, and two-factor authentication" ;
+    skos:prefLabel "Account Access" .
+
+<https://w3id.org/cspolicy/abcd/slot/account_id> a cspo:Slot ;
+    skos:prefLabel "account_id" .
+
+<https://w3id.org/cspolicy/abcd/slot/payment_method> a cspo:Slot ;
+    skos:prefLabel "payment_method" .
+
+<https://w3id.org/cspolicy/abcd/action/log-out-in> a cspo:FAQPolicyAction ;
+    skos:prefLabel "log-out-in" .
+
+<https://w3id.org/cspolicy/abcd/action/subscription-status> a cspo:KBQueryAction ;
+    skos:prefLabel "subscription-status" .
+
+<https://w3id.org/cspolicy/abcd/action/try-again> a cspo:FAQPolicyAction ;
+    skos:prefLabel "try-again" .
+
+<https://w3id.org/cspolicy/abcd/flow/shipping_issue> a cspo:Flow ;
+    skos:definition "check our update a shipment of an item" ;
+    skos:prefLabel "Shipping Issue" .
+
+<https://w3id.org/cspolicy/abcd/flow/single_item_query> a cspo:Flow ;
+    skos:definition "FAQ questions about jeans, boots, shirt or sweater" ;
+    skos:prefLabel "Single-Item Query" .
+
+<https://w3id.org/cspolicy/abcd/flow/storewide_query> a cspo:Flow ;
+    skos:definition "FAQ questions about pricing, timing, membership or features" ;
+    skos:prefLabel "Storewide Query" .
+
+<https://w3id.org/cspolicy/abcd/flow/troubleshoot_site> a cspo:Flow ;
+    skos:definition "website slow, search not working, credit card, cart not updating" ;
+    skos:prefLabel "Troubleshoot Site" .
+
+<https://w3id.org/cspolicy/abcd/slot/customer_name> a cspo:Slot ;
+    skos:prefLabel "customer_name" .
+
+<https://w3id.org/cspolicy/abcd/action/send-link> a cspo:InteractionAction ;
+    skos:prefLabel "send-link" .
+
+<https://w3id.org/cspolicy/abcd/action/notify-team> a cspo:InteractionAction ;
+    skos:prefLabel "notify-team" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/company_team> .
+
+<https://w3id.org/cspolicy/abcd/action/promo-code> a cspo:KBQueryAction ;
+    skos:prefLabel "promo-code" .
+
+<https://w3id.org/cspolicy/abcd/flow/product_defect> a cspo:Flow ;
+    skos:definition "refunds and returns" ;
+    skos:prefLabel "Product Defect" .
+
+<https://w3id.org/cspolicy/abcd/flow/subscription_inquiry> a cspo:Flow ;
+    skos:definition "billing and updates of the premium subscription service" ;
+    skos:prefLabel "Subscription Inquiry" .
+
+<https://w3id.org/cspolicy/abcd/action/make-purchase> a cspo:InteractionAction ;
+    skos:prefLabel "make-purchase" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/product> .
+
+<https://w3id.org/cspolicy/abcd/action/offer-refund> a cspo:InteractionAction ;
+    skos:prefLabel "offer-refund" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/amount> .
+
+<https://w3id.org/cspolicy/abcd/action/search-faq> a cspo:FAQPolicyAction ;
+    skos:prefLabel "search-faq" .
+
+<https://w3id.org/cspolicy/abcd/action/select-faq> a cspo:FAQPolicyAction ;
+    skos:prefLabel "select-faq" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/single_item_query>,
+        <https://w3id.org/cspolicy/abcd/slot/storewide_query> .
+
+<https://w3id.org/cspolicy/abcd/action/update-account> a cspo:InteractionAction ;
+    skos:prefLabel "update-account" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/account_slotval>,
+        <https://w3id.org/cspolicy/abcd/slot/customer_name>,
+        <https://w3id.org/cspolicy/abcd/slot/payment_method>,
+        <https://w3id.org/cspolicy/abcd/slot/phone>,
+        <https://w3id.org/cspolicy/abcd/slot/street_address> .
+
+<https://w3id.org/cspolicy/abcd/flow/manage_account> a cspo:Flow ;
+    skos:definition "subscription service added or removed, change profile info" ;
+    skos:prefLabel "Manage Account" .
+
+<https://w3id.org/cspolicy/abcd/flow/order_issue> a cspo:Flow ;
+    skos:definition "get status of an order or change an order, possibly shipping" ;
+    skos:prefLabel "Order Issue" .
+
+<https://w3id.org/cspolicy/abcd/flow/purchase_dispute> a cspo:Flow ;
+    skos:definition "bad price, out of stock, promo codes, billing" ;
+    skos:prefLabel "Purchase Dispute" .
+
+<https://w3id.org/cspolicy/abcd/action/shipping-status> a cspo:InteractionAction ;
+    skos:prefLabel "shipping-status" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/shipping_option> .
+
+<https://w3id.org/cspolicy/abcd/action/enter-details> a cspo:InteractionAction ;
+    skos:prefLabel "enter-details" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/account_id>,
+        <https://w3id.org/cspolicy/abcd/slot/details_slotval>,
+        <https://w3id.org/cspolicy/abcd/slot/email>,
+        <https://w3id.org/cspolicy/abcd/slot/full_address>,
+        <https://w3id.org/cspolicy/abcd/slot/pin_number>,
+        <https://w3id.org/cspolicy/abcd/slot/security_answer>,
+        <https://w3id.org/cspolicy/abcd/slot/username> .
+
+<https://w3id.org/cspolicy/abcd/action/ask-the-oracle> a cspo:KBQueryAction ;
+    skos:prefLabel "ask-the-oracle" .
+
+<https://w3id.org/cspolicy/abcd/workflow/recover_username> a cspo:Workflow ;
+    skos:prefLabel "Recover Username" ;
+    cspo:hasStep <https://w3id.org/cspolicy/abcd/step/recover_username/0>,
+        <https://w3id.org/cspolicy/abcd/step/recover_username/1>,
+        <https://w3id.org/cspolicy/abcd/step/recover_username/2> ;
+    cspo:inFlow <https://w3id.org/cspolicy/abcd/flow/account_access> .
+
+<https://w3id.org/cspolicy/abcd/action/validate-purchase> a cspo:KBQueryAction ;
+    skos:prefLabel "validate-purchase" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/email>,
+        <https://w3id.org/cspolicy/abcd/slot/order_id>,
+        <https://w3id.org/cspolicy/abcd/slot/username> .
+
+<https://w3id.org/cspolicy/abcd/action/membership> a cspo:FAQPolicyAction ;
+    skos:prefLabel "membership" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/membership_level> .
+
+<https://w3id.org/cspolicy/abcd/action/record-reason> a cspo:InteractionAction ;
+    skos:prefLabel "record-reason" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/customer_name>,
+        <https://w3id.org/cspolicy/abcd/slot/payment_method>,
+        <https://w3id.org/cspolicy/abcd/slot/phone>,
+        <https://w3id.org/cspolicy/abcd/slot/product>,
+        <https://w3id.org/cspolicy/abcd/slot/reason_slotval>,
+        <https://w3id.org/cspolicy/abcd/slot/refund_target>,
+        <https://w3id.org/cspolicy/abcd/slot/street_address> .
+
+<https://w3id.org/cspolicy/abcd/action/update-order> a cspo:InteractionAction ;
+    skos:prefLabel "update-order" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/amount>,
+        <https://w3id.org/cspolicy/abcd/slot/change_option>,
+        <https://w3id.org/cspolicy/abcd/slot/full_address>,
+        <https://w3id.org/cspolicy/abcd/slot/order_slotval>,
+        <https://w3id.org/cspolicy/abcd/slot/payment_method> .
+
+<https://w3id.org/cspolicy/abcd/action/verify-identity> a cspo:KBQueryAction ;
+    skos:prefLabel "verify-identity" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/account_id>,
+        <https://w3id.org/cspolicy/abcd/slot/customer_name>,
+        <https://w3id.org/cspolicy/abcd/slot/order_id>,
+        <https://w3id.org/cspolicy/abcd/slot/zip_code> .
+
+<https://w3id.org/cspolicy/abcd/action/pull-up-account> a cspo:InteractionAction ;
+    skos:prefLabel "pull-up-account" ;
+    cspo:takesSlot <https://w3id.org/cspolicy/abcd/slot/account_id>,
+        <https://w3id.org/cspolicy/abcd/slot/customer_name> .
+

@@ -1,0 +1,3186 @@
+@prefix cspo: <https://w3id.org/cspolicy/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cspolicy/star/workflow/apartment_search> a cspo:Workflow ;
+    skos:prefLabel "apartment_search" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/apartment_search/anything_else>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_balcony>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_elevator>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_floor>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_nearby_pois>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_num_bedrooms>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_price>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_search_more>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/apartment_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/apartment_inform_search_criteria>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/apartment_inform_search_result>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/ask_name>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/custom>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/hello>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/no>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/query>,
+        <https://w3id.org/cspolicy/star/step/apartment_search/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/apartment> .
+
+<https://w3id.org/cspolicy/star/workflow/bank_balance> a cspo:Workflow ;
+    skos:prefLabel "bank_balance" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/bank_balance/anything_else>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/ask_name>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_account_number>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_childhood_pets_name>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_dob>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_mothers_maiden_name>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_pin>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/bank_bye>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/bank_inform_balance>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/bank_inform_cannot_authenticate>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/bank_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/custom>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/hello>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/info_missing>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/info_missing2>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/query>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/query_failure>,
+        <https://w3id.org/cspolicy/star/step/bank_balance/query_success> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/bank> .
+
+<https://w3id.org/cspolicy/star/workflow/bank_fraud_report> a cspo:Workflow ;
+    skos:prefLabel "bank_fraud_report" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/anything_else>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/ask_name>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_account_number>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_childhood_pets_name>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_dob>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_fraud_details>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_mothers_maiden_name>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_pin>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_bye>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_inform_cannot_authenticate>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_inform_fraud_report_submitted>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/custom>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/hello>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/info_missing>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/info_missing2>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/query>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/query_failure>,
+        <https://w3id.org/cspolicy/star/step/bank_fraud_report/query_success> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/bank> .
+
+<https://w3id.org/cspolicy/star/workflow/book_apartment_viewing> a cspo:Workflow ;
+    skos:prefLabel "book_apartment_viewing" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/anything_else>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_apartment_name>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_application_fee_paid>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_custom_message>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_day>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_start_time>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_booking_successful>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_viewing_available>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_viewing_unavailable>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/ask_name>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/available>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/custom>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/hello>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/no>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/query_book>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/query_check>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/unavailable>,
+        <https://w3id.org/cspolicy/star/step/book_apartment_viewing/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/book> .
+
+<https://w3id.org/cspolicy/star/workflow/book_doctor_appointment> a cspo:Workflow ;
+    skos:prefLabel "book_doctor_appointment" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/anything_else>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/ask_name>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/available>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/custom>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_day>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_doctor_name>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_start_time>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_symptoms>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_bye>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_booking_available>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_booking_successful>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_booking_unavailable>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/hello>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/no>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/query_book>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/query_check>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/unavailable>,
+        <https://w3id.org/cspolicy/star/step/book_doctor_appointment/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/book> .
+
+<https://w3id.org/cspolicy/star/workflow/book_ride> a cspo:Workflow ;
+    skos:prefLabel "book_ride" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/book_ride/anything_else>,
+        <https://w3id.org/cspolicy/star/step/book_ride/ask_name>,
+        <https://w3id.org/cspolicy/star/step/book_ride/custom>,
+        <https://w3id.org/cspolicy/star/step/book_ride/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/book_ride/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/book_ride/hello>,
+        <https://w3id.org/cspolicy/star/step/book_ride/no>,
+        <https://w3id.org/cspolicy/star/step/book_ride/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/book_ride/query_book>,
+        <https://w3id.org/cspolicy/star/step/book_ride/query_check>,
+        <https://w3id.org/cspolicy/star/step/book_ride/query_failure>,
+        <https://w3id.org/cspolicy/star/step/book_ride/query_success>,
+        <https://w3id.org/cspolicy/star/step/book_ride/ride_ask_confirm_booking>,
+        <https://w3id.org/cspolicy/star/step/book_ride/ride_ask_departure>,
+        <https://w3id.org/cspolicy/star/step/book_ride/ride_ask_destination>,
+        <https://w3id.org/cspolicy/star/step/book_ride/ride_bye>,
+        <https://w3id.org/cspolicy/star/step/book_ride/ride_confirm_booking>,
+        <https://w3id.org/cspolicy/star/step/book_ride/ride_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/book_ride/ride_inform_search_criteria>,
+        <https://w3id.org/cspolicy/star/step/book_ride/ride_provide_driver_details>,
+        <https://w3id.org/cspolicy/star/step/book_ride/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/book> .
+
+<https://w3id.org/cspolicy/star/workflow/followup_doctor_appointment> a cspo:Workflow ;
+    skos:prefLabel "followup_doctor_appointment" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/anything_else>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/ask_name>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/custom>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/doctor_ask_doctor_name>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/doctor_bye>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/doctor_inform_doctors_instructions>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/doctor_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/hello>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/query> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/followup> .
+
+<https://w3id.org/cspolicy/star/workflow/hotel_reserve> a cspo:Workflow ;
+    skos:prefLabel "hotel_reserve" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/hotel_reserve/anything_else>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/ask_name>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/available>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/custom>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/hello>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_confirm_booking>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_customer_request>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_date_from>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_date_to>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_hotel>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_reservation_failed>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_reservation_succeeded>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_unavailable>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/no>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/query_book>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/query_check>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/query_failure>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/query_success>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/unavailable>,
+        <https://w3id.org/cspolicy/star/step/hotel_reserve/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/hotel> .
+
+<https://w3id.org/cspolicy/star/workflow/hotel_search> a cspo:Workflow ;
+    skos:prefLabel "hotel_search" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/hotel_search/anything_else>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/ask_name>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/custom>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hello>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_location>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_name>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_price>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_rating>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_search_more>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_location>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_name>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_price>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_rating>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_search_criteria>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/hotel_provide_search_result>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/no>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/query>,
+        <https://w3id.org/cspolicy/star/step/hotel_search/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/hotel> .
+
+<https://w3id.org/cspolicy/star/workflow/hotel_service_request> a cspo:Workflow ;
+    skos:prefLabel "hotel_service_request" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/hotel_service_request/anything_else>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/ask_name>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/custom>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/hello>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_hotel>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_room_number>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_service_request>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_time>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_inform_service_request_failed>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_inform_service_request_successful>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/query>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/query_failure>,
+        <https://w3id.org/cspolicy/star/step/hotel_service_request/query_success> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/hotel> .
+
+<https://w3id.org/cspolicy/star/workflow/party_plan> a cspo:Workflow ;
+    skos:prefLabel "party_plan" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/party_plan/anything_else>,
+        <https://w3id.org/cspolicy/star/step/party_plan/ask_name>,
+        <https://w3id.org/cspolicy/star/step/party_plan/available>,
+        <https://w3id.org/cspolicy/star/step/party_plan/custom>,
+        <https://w3id.org/cspolicy/star/step/party_plan/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/party_plan/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/party_plan/hello>,
+        <https://w3id.org/cspolicy/star/step/party_plan/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_ask_confirm_booking>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_ask_day>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_ask_drinks>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_ask_food>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_ask_number_of_guests>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_ask_starting_time>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_ask_venue>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_booking_failed>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_booking_successful>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_bye>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_inform_food_drink_criteria>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_no_venue_available>,
+        <https://w3id.org/cspolicy/star/step/party_plan/party_venue_not_available>,
+        <https://w3id.org/cspolicy/star/step/party_plan/query_book>,
+        <https://w3id.org/cspolicy/star/step/party_plan/query_check>,
+        <https://w3id.org/cspolicy/star/step/party_plan/query_failure>,
+        <https://w3id.org/cspolicy/star/step/party_plan/query_success>,
+        <https://w3id.org/cspolicy/star/step/party_plan/unavailable> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/party> .
+
+<https://w3id.org/cspolicy/star/workflow/party_rsvp> a cspo:Workflow ;
+    skos:prefLabel "party_rsvp" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/party_rsvp/anything_else>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/ask_name>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/custom>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/hello>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_arrival_time>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_dietary_restrictions>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_host>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_number_of_guests>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_parking_needed>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_venue>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/party_bye>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/party_confirm_rsvp>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/party_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/party_rsvp/query> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/party> .
+
+<https://w3id.org/cspolicy/star/workflow/plane_reserve> a cspo:Workflow ;
+    skos:prefLabel "plane_reserve" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/plane_reserve/anything_else>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/ask_name>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/available>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/custom>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/hello>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/no>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/plane_ask_flight_id>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/plane_flight_available>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/plane_flight_unavailable>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/plane_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/plane_reservation_failed>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/plane_reservation_succeeded>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/query_book>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/query_check>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/query_failure>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/query_success>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/unavailable>,
+        <https://w3id.org/cspolicy/star/step/plane_reserve/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/plane> .
+
+<https://w3id.org/cspolicy/star/workflow/plane_search> a cspo:Workflow ;
+    skos:prefLabel "plane_search" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/plane_search/anything_else>,
+        <https://w3id.org/cspolicy/star/step/plane_search/ask_name>,
+        <https://w3id.org/cspolicy/star/step/plane_search/custom>,
+        <https://w3id.org/cspolicy/star/step/plane_search/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/plane_search/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/plane_search/hello>,
+        <https://w3id.org/cspolicy/star/step/plane_search/no>,
+        <https://w3id.org/cspolicy/star/step/plane_search/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/plane_search/plane_ask_arrival_city>,
+        <https://w3id.org/cspolicy/star/step/plane_search/plane_ask_date>,
+        <https://w3id.org/cspolicy/star/step/plane_search/plane_ask_departure_city>,
+        <https://w3id.org/cspolicy/star/step/plane_search/plane_ask_more_questions>,
+        <https://w3id.org/cspolicy/star/step/plane_search/plane_inform_flight_details>,
+        <https://w3id.org/cspolicy/star/step/plane_search/plane_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/plane_search/plane_request_optional>,
+        <https://w3id.org/cspolicy/star/step/plane_search/query>,
+        <https://w3id.org/cspolicy/star/step/plane_search/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/plane> .
+
+<https://w3id.org/cspolicy/star/workflow/restaurant_reserve> a cspo:Workflow ;
+    skos:prefLabel "restaurant_reserve" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/anything_else>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/ask_name>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/available>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/custom>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/hello>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/no>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/query_book>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/query_check>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/query_failure>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/query_success>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_confirm_booking>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_restaurant>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_size>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_time>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_booking_failed>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_booking_successful>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_unavailable>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/unavailable>,
+        <https://w3id.org/cspolicy/star/step/restaurant_reserve/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/restaurant> .
+
+<https://w3id.org/cspolicy/star/workflow/restaurant_search> a cspo:Workflow ;
+    skos:prefLabel "restaurant_search" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/restaurant_search/anything_else>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/ask_name>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/custom>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/hello>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/no>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/query>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_continue_searching>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_delivery>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_food_type>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_location>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_rating>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_restaurant>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_takes_reservations>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_inform_search_criteria>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_inform_search_results>,
+        <https://w3id.org/cspolicy/star/step/restaurant_search/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/restaurant> .
+
+<https://w3id.org/cspolicy/star/workflow/ride_change> a cspo:Workflow ;
+    skos:prefLabel "ride_change" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/ride_change/anything_else>,
+        <https://w3id.org/cspolicy/star/step/ride_change/ask_name>,
+        <https://w3id.org/cspolicy/star/step/ride_change/custom>,
+        <https://w3id.org/cspolicy/star/step/ride_change/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/ride_change/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/ride_change/hello>,
+        <https://w3id.org/cspolicy/star/step/ride_change/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/ride_change/query>,
+        <https://w3id.org/cspolicy/star/step/ride_change/query_failure>,
+        <https://w3id.org/cspolicy/star/step/ride_change/query_success>,
+        <https://w3id.org/cspolicy/star/step/ride_change/ride_ask_booking_number>,
+        <https://w3id.org/cspolicy/star/step/ride_change/ride_ask_change>,
+        <https://w3id.org/cspolicy/star/step/ride_change/ride_bye>,
+        <https://w3id.org/cspolicy/star/step/ride_change/ride_inform_changes_failed>,
+        <https://w3id.org/cspolicy/star/step/ride_change/ride_inform_changes_successful>,
+        <https://w3id.org/cspolicy/star/step/ride_change/ride_inform_nothing_found> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/ride> .
+
+<https://w3id.org/cspolicy/star/workflow/ride_status> a cspo:Workflow ;
+    skos:prefLabel "ride_status" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/ride_status/anything_else>,
+        <https://w3id.org/cspolicy/star/step/ride_status/ask_name>,
+        <https://w3id.org/cspolicy/star/step/ride_status/custom>,
+        <https://w3id.org/cspolicy/star/step/ride_status/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/ride_status/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/ride_status/hello>,
+        <https://w3id.org/cspolicy/star/step/ride_status/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/ride_status/query>,
+        <https://w3id.org/cspolicy/star/step/ride_status/ride_ask_booking_number>,
+        <https://w3id.org/cspolicy/star/step/ride_status/ride_bye>,
+        <https://w3id.org/cspolicy/star/step/ride_status/ride_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/ride_status/ride_provide_booking_status>,
+        <https://w3id.org/cspolicy/star/step/ride_status/ride_provide_booking_status_update> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/ride> .
+
+<https://w3id.org/cspolicy/star/workflow/schedule_meeting> a cspo:Workflow ;
+    skos:prefLabel "schedule_meeting" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/schedule_meeting/anything_else>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/ask_name>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/custom>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/hello>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_day>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_end_time>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_guest_name>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_reason>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_start_time>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_inform_confirmed>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_inform_unavailable_ask_different_time>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/no>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/query>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/query_failure>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/query_success>,
+        <https://w3id.org/cspolicy/star/step/schedule_meeting/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/schedule> .
+
+<https://w3id.org/cspolicy/star/workflow/spaceship_access_codes> a cspo:Workflow ;
+    skos:prefLabel "spaceship_access_codes" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/spaceship_access_codes/anything_else>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/ask_name>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/custom>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/hello>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/no>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/query>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_ask_code>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_ask_code_type>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_ask_rank>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_bye>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_inform_outcome> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/spaceship> .
+
+<https://w3id.org/cspolicy/star/workflow/spaceship_life_support> a cspo:Workflow ;
+    skos:prefLabel "spaceship_life_support" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/spaceship_life_support/anything_else>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/ask_name>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/custom>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/hello>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/no>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/query>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_ask_colour_second_cable>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_ask_colour_top_cable>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_ask_lock_manufacturer>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_bye>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_inform_outcome> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/spaceship> .
+
+<https://w3id.org/cspolicy/star/workflow/trip_directions> a cspo:Workflow ;
+    skos:prefLabel "trip_directions" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/trip_directions/anything_else>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/ask_name>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/custom>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/done>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/hello>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/no>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/query>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_arrival_location>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_departure_location>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_departure_time>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_travel_mode>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/trip_bye>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_detailed_step>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_last_step_and_done>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_nothing_found>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_simple_step_ask_proceed>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/trip_instructions_done>,
+        <https://w3id.org/cspolicy/star/step/trip_directions/yes> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/trip> .
+
+<https://w3id.org/cspolicy/star/workflow/trivia> a cspo:Workflow ;
+    skos:prefLabel "trivia" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/trivia/anything_else>,
+        <https://w3id.org/cspolicy/star/step/trivia/ask_name>,
+        <https://w3id.org/cspolicy/star/step/trivia/correct>,
+        <https://w3id.org/cspolicy/star/step/trivia/custom>,
+        <https://w3id.org/cspolicy/star/step/trivia/done>,
+        <https://w3id.org/cspolicy/star/step/trivia/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/trivia/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/trivia/hello>,
+        <https://w3id.org/cspolicy/star/step/trivia/incorrect>,
+        <https://w3id.org/cspolicy/star/step/trivia/noanswer>,
+        <https://w3id.org/cspolicy/star/step/trivia/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/trivia/query>,
+        <https://w3id.org/cspolicy/star/step/trivia/trivia_ask_question>,
+        <https://w3id.org/cspolicy/star/step/trivia/trivia_ask_question_number>,
+        <https://w3id.org/cspolicy/star/step/trivia/trivia_bye>,
+        <https://w3id.org/cspolicy/star/step/trivia/trivia_inform_answer_2_ask_next>,
+        <https://w3id.org/cspolicy/star/step/trivia/trivia_inform_answer_correct_ask_next>,
+        <https://w3id.org/cspolicy/star/step/trivia/trivia_inform_answer_incorrect_ask_next>,
+        <https://w3id.org/cspolicy/star/step/trivia/trivia_inform_nothing_found> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/trivia> .
+
+<https://w3id.org/cspolicy/star/workflow/weather> a cspo:Workflow ;
+    skos:prefLabel "weather" ;
+    cspo:hasStep <https://w3id.org/cspolicy/star/step/weather/anything_else>,
+        <https://w3id.org/cspolicy/star/step/weather/ask_name>,
+        <https://w3id.org/cspolicy/star/step/weather/custom>,
+        <https://w3id.org/cspolicy/star/step/weather/goodbye_1>,
+        <https://w3id.org/cspolicy/star/step/weather/goodbye_2>,
+        <https://w3id.org/cspolicy/star/step/weather/hello>,
+        <https://w3id.org/cspolicy/star/step/weather/out_of_scope>,
+        <https://w3id.org/cspolicy/star/step/weather/query>,
+        <https://w3id.org/cspolicy/star/step/weather/weather_ask_day>,
+        <https://w3id.org/cspolicy/star/step/weather/weather_ask_location>,
+        <https://w3id.org/cspolicy/star/step/weather/weather_bye>,
+        <https://w3id.org/cspolicy/star/step/weather/weather_inform_forecast>,
+        <https://w3id.org/cspolicy/star/step/weather/weather_inform_nothing_found> ;
+    cspo:inFlow <https://w3id.org/cspolicy/star/flow/weather> .
+
+<https://w3id.org/cspolicy/star/action/apartment_search-query> a cspo:KBQueryAction ;
+    skos:prefLabel "apartment_search query" .
+
+<https://w3id.org/cspolicy/star/action/bank_balance-query> a cspo:KBQueryAction ;
+    skos:prefLabel "bank_balance query" .
+
+<https://w3id.org/cspolicy/star/action/bank_fraud_report-query> a cspo:KBQueryAction ;
+    skos:prefLabel "bank_fraud_report query" .
+
+<https://w3id.org/cspolicy/star/action/followup_doctor_appointment-query> a cspo:KBQueryAction ;
+    skos:prefLabel "followup_doctor_appointment query" .
+
+<https://w3id.org/cspolicy/star/action/hotel_search-query> a cspo:KBQueryAction ;
+    skos:prefLabel "hotel_search query" .
+
+<https://w3id.org/cspolicy/star/action/hotel_service_request-query> a cspo:KBQueryAction ;
+    skos:prefLabel "hotel_service_request query" .
+
+<https://w3id.org/cspolicy/star/action/party_rsvp-query> a cspo:KBQueryAction ;
+    skos:prefLabel "party_rsvp query" .
+
+<https://w3id.org/cspolicy/star/action/plane_search-query> a cspo:KBQueryAction ;
+    skos:prefLabel "plane_search query" .
+
+<https://w3id.org/cspolicy/star/action/restaurant_search-query> a cspo:KBQueryAction ;
+    skos:prefLabel "restaurant_search query" .
+
+<https://w3id.org/cspolicy/star/action/ride_change-query> a cspo:KBQueryAction ;
+    skos:prefLabel "ride_change query" .
+
+<https://w3id.org/cspolicy/star/action/ride_status-query> a cspo:KBQueryAction ;
+    skos:prefLabel "ride_status query" .
+
+<https://w3id.org/cspolicy/star/action/schedule_meeting-query> a cspo:KBQueryAction ;
+    skos:prefLabel "schedule_meeting query" .
+
+<https://w3id.org/cspolicy/star/action/spaceship_access_codes-query> a cspo:KBQueryAction ;
+    skos:prefLabel "spaceship_access_codes query" .
+
+<https://w3id.org/cspolicy/star/action/spaceship_life_support-query> a cspo:KBQueryAction ;
+    skos:prefLabel "spaceship_life_support query" .
+
+<https://w3id.org/cspolicy/star/action/trip_directions-query> a cspo:KBQueryAction ;
+    skos:prefLabel "trip_directions query" .
+
+<https://w3id.org/cspolicy/star/action/trivia-query> a cspo:KBQueryAction ;
+    skos:prefLabel "trivia query" .
+
+<https://w3id.org/cspolicy/star/action/weather-query> a cspo:KBQueryAction ;
+    skos:prefLabel "weather query" .
+
+<https://w3id.org/cspolicy/star/flow/apartment> a cspo:Flow ;
+    skos:prefLabel "apartment" .
+
+<https://w3id.org/cspolicy/star/flow/followup> a cspo:Flow ;
+    skos:prefLabel "followup" .
+
+<https://w3id.org/cspolicy/star/flow/schedule> a cspo:Flow ;
+    skos:prefLabel "schedule" .
+
+<https://w3id.org/cspolicy/star/flow/trip> a cspo:Flow ;
+    skos:prefLabel "trip" .
+
+<https://w3id.org/cspolicy/star/flow/trivia> a cspo:Flow ;
+    skos:prefLabel "trivia" .
+
+<https://w3id.org/cspolicy/star/flow/weather> a cspo:Flow ;
+    skos:prefLabel "weather" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/anything_else> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Is there anything else that I can do for you?" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_balcony> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Does the apartment need to have a balcony?" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_elevator> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Do you require an elevator?" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_floor> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Are you looking for an apartment on a specific floor?" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_nearby_pois> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Are you looking for an apartment near specific surroundings?" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_num_bedrooms> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "How many bedrooms does the apartment need to have?" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_price> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "What is your budget?" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/apartment_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no apartments that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/ask_name> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "ask_name" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/apartment_search/apartment_inform_search_criteria> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/apartment_search/goodbye_1> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you search for apartments." .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/apartment_search/apartment_inform_search_criteria> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/bank_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/bank_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately I cannot find a balance for your account." .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/info_missing> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Info missing. Can't remember account number or PIN" ;
+    cspo:guidanceText "Info missing. Can't remember account number or PIN" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_dob> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/info_missing2> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Info missing. Can't remember date of birth, maiden name or childhood pet" ;
+    cspo:guidanceText "Info missing. Can't remember date of birth, maiden name or childhood pet" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/bank_inform_cannot_authenticate> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to retrieve your bank balance." .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/query_failure> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Failed" ;
+    cspo:guidanceText "Failed" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/bank_inform_cannot_authenticate> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/query_success> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Succeeded" ;
+    cspo:guidanceText "Succeeded" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/bank_inform_balance> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/anything_else> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Is there anything else that I can do for you?" .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately I cannot find your account." .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/info_missing> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Info missing. Can't remember account number or PIN" ;
+    cspo:guidanceText "Info missing. Can't remember account number or PIN" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_dob> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/info_missing2> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Info missing. Can't remember date of birth, maiden name or childhood pet" ;
+    cspo:guidanceText "Info missing. Can't remember date of birth, maiden name or childhood pet" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_inform_cannot_authenticate> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you issue fraud reports." .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/query_failure> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Failed" ;
+    cspo:guidanceText "Failed" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_inform_cannot_authenticate> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/query_success> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Succeeded" ;
+    cspo:guidanceText "Succeeded" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_inform_fraud_report_submitted> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no apartments that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/available> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Available" ;
+    cspo:guidanceText "Available" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_viewing_available> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_apartment_name> ;
+    cspo:stepIndex 12 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you book apartment viewings." .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/unavailable> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Unavailable" ;
+    cspo:guidanceText "Unavailable" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_viewing_unavailable> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/query_book> ;
+    cspo:stepIndex 14 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/available> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Available" ;
+    cspo:guidanceText "Available" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_booking_available> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there is currently no doctor available." .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_doctor_name> ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you book an appointment with your doctor." .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/unavailable> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Unavailable" ;
+    cspo:guidanceText "Unavailable" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_booking_unavailable> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/query_book> ;
+    cspo:stepIndex 13 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/book_ride/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/book_ride/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/book_ride/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/ride_inform_search_criteria> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you book a ride." .
+
+<https://w3id.org/cspolicy/star/step/book_ride/query_failure> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Failed" ;
+    cspo:guidanceText "Failed" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/ride_inform_nothing_found> ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/query_success> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Succeeded" ;
+    cspo:guidanceText "Succeeded" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/ride_ask_confirm_booking> ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/ride_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Goodbye. Enjoy your ride!" .
+
+<https://w3id.org/cspolicy/star/step/book_ride/ride_provide_driver_details> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Your driver will be {driver_name:s}." .
+
+<https://w3id.org/cspolicy/star/step/book_ride/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/query_book> ;
+    cspo:stepIndex 14 .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/doctor_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/doctor_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there is currently no doctor available." .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help schedule a followup appointment with your doctor." .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/available> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Available" ;
+    cspo:guidanceText "Available" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_confirm_booking> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no hotels that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_hotel> ;
+    cspo:stepIndex 12 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you reserve a hotel room." .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/query_failure> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Failed" ;
+    cspo:guidanceText "Failed" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_reservation_failed> ;
+    cspo:stepIndex 14 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/query_success> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Succeeded" ;
+    cspo:guidanceText "Succeeded" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_reservation_succeeded> ;
+    cspo:stepIndex 15 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/unavailable> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Unavailable" ;
+    cspo:guidanceText "Unavailable" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_unavailable> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/query_book> ;
+    cspo:stepIndex 16 .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/anything_else> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Is there anything else that I can do for you?" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/ask_name> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "ask_name" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_search_criteria> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_location> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Any particular location you would like to stay at?" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_name> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "What Hotel would you like to stay at?" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_price> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "What price range are you looking for?" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_rating> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Do you have any preferences ratingwise?" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_location> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "The hotel is {hotel_location:s}" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_name> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "The hotel is called '{hotel_name:s}'." .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no hotels that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_price> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "The '{hotel_name:s}' is in the {price_range:s} price range" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_rating> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "The '{hotel_name:s}' has an average rating of {average_rating:d}" .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_search/goodbye_1> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you search for hotels." .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_search_criteria> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_service_request/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no services available that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you with room service." .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/query_failure> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Failed" ;
+    cspo:guidanceText "Failed" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_inform_service_request_failed> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/query_success> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Succeeded" ;
+    cspo:guidanceText "Succeeded" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_inform_service_request_successful> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/available> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Available" ;
+    cspo:guidanceText "Available" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/party_ask_confirm_booking> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/party_plan/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/party_plan/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/party_plan/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/party_ask_venue> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you organise a party." .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_ask_drinks> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "What drinks should be served at your party?" .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_ask_food> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Would you like to order any particular type of food?" .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_no_venue_available> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am very sorry, but it looks like all venues are booked out then." .
+
+<https://w3id.org/cspolicy/star/step/party_plan/query_failure> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Failed" ;
+    cspo:guidanceText "Failed" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/party_booking_failed> ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/query_success> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Succeeded" ;
+    cspo:guidanceText "Succeeded" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/party_booking_successful> ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/unavailable> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Unavailable" ;
+    cspo:guidanceText "Unavailable" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/party_venue_not_available> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_rsvp/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you to rsvp to a party." .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/party_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/party_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no parties on our system that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/available> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Available" ;
+    cspo:guidanceText "Available" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/plane_flight_available> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/plane_ask_flight_id> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you reserve a flight." .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/plane_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no flights that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/query_failure> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Failed" ;
+    cspo:guidanceText "Failed" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/plane_reservation_failed> ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/query_success> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Succeeded" ;
+    cspo:guidanceText "Succeeded" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/plane_reservation_succeeded> ;
+    cspo:stepIndex 12 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/unavailable> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Unavailable" ;
+    cspo:guidanceText "Unavailable" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/plane_flight_unavailable> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/query_book> ;
+    cspo:stepIndex 13 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/anything_else> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Is there anything else that I can do for you?" .
+
+<https://w3id.org/cspolicy/star/step/plane_search/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/plane_search/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/plane_search/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_search/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_search/goodbye_1> ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you search for flights." .
+
+<https://w3id.org/cspolicy/star/step/plane_search/plane_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no flights that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/plane_search/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_search/plane_request_optional> ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/available> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Available" ;
+    cspo:guidanceText "Available" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_confirm_booking> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye!" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_restaurant> ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you with restaurant reservations." .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/query_failure> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Failed" ;
+    cspo:guidanceText "Failed" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_booking_failed> ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/query_success> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Succeeded" ;
+    cspo:guidanceText "Succeeded" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_booking_successful> ;
+    cspo:stepIndex 12 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no restaurants that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/unavailable> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Unavailable" ;
+    cspo:guidanceText "Unavailable" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_unavailable> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/query_book> ;
+    cspo:stepIndex 15 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/anything_else> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Is there anything else that I can do for you?" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/ask_name> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "May I have your name, please?" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_inform_search_criteria> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_search/goodbye_1> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you search for restaurants." .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_delivery> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Are you looking for a restaurant that offers a delivery service?" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_food_type> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "What cuisine are you looking for?" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_location> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "In what part of town should the restaurant be located?" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_rating> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Any minimum rating that the restaurant should have?" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_restaurant> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "What restaurant would you like to go to?" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_takes_reservations> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Are you looking for restaurants that offer a reservation service?" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no restaurants that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_inform_search_criteria> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/ride_change/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/ride_change/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/ride_change/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_change/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you to change or cancel your ride." .
+
+<https://w3id.org/cspolicy/star/step/ride_change/query_failure> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Failed" ;
+    cspo:guidanceText "Failed" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_change/ride_inform_changes_failed> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/query_success> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Succeeded" ;
+    cspo:guidanceText "Succeeded" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_change/ride_inform_changes_successful> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/ride_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Goodbye. Enjoy your ride!" .
+
+<https://w3id.org/cspolicy/star/step/ride_change/ride_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are currently no rides available that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/ride_status/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/ride_status/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/ride_status/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/ride_status/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_status/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/ride_status/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you check that status of your ride." .
+
+<https://w3id.org/cspolicy/star/step/ride_status/ride_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Goodbye. Enjoy your ride!" .
+
+<https://w3id.org/cspolicy/star/step/ride_status/ride_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately I cannot find your ride. Please check your name and booking ID." .
+
+<https://w3id.org/cspolicy/star/step/ride_status/ride_provide_booking_status_update> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "It will be {minutes_till_pickup:d} minutes." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_status/anything_else> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/anything_else> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Is there anything else that I can do for you?" .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there is no one of that name in our system. Could you dobule check the name of your guest, please?" .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/goodbye_1> ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you with scheduling meetings." .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/query_failure> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Failed" ;
+    cspo:guidanceText "Failed" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_inform_unavailable_ask_different_time> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/query_success> a cspo:CommunicationStep,
+        cspo:ConditionalStep,
+        cspo:Step ;
+    cspo:conditionText "Succeeded" ;
+    cspo:guidanceText "Succeeded" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_inform_confirmed> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/query> ;
+    cspo:stepIndex 12 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_access_codes/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_bye> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you with the access codes of the spaceship." .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no actions on the that match your search." .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_life_support/ask_name> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_bye> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you with spaceship life support." .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no actions on the that match your search." .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/ask_name> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "ask_name" .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/done> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Done" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trip_directions/trip_instructions_done> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_travel_mode> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/no> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "No" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_detailed_step> ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to help you with directions." .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/trip_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_last_step_and_done> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "{simple_instruction:s} Do you know how to reach your destination or would you require more detailed instructions?" .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no routes that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/yes> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Yes" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_simple_step_ask_proceed> ;
+    cspo:stepIndex 12 .
+
+<https://w3id.org/cspolicy/star/step/trivia/ask_name> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "ask_name" .
+
+<https://w3id.org/cspolicy/star/step/trivia/correct> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Correct" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trivia/trivia_inform_answer_correct_ask_next> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/trivia/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/trivia/done> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Done" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trivia/anything_else> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/trivia/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/trivia/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/trivia/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trivia/trivia_ask_question_number> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/trivia/incorrect> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Incorrect" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trivia/trivia_inform_answer_incorrect_ask_next> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/trivia/noanswer> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Don't know" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trivia/trivia_inform_answer_2_ask_next> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/trivia/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to play trivia with you." .
+
+<https://w3id.org/cspolicy/star/step/trivia/trivia_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Nice playing with you, bye!" .
+
+<https://w3id.org/cspolicy/star/step/trivia/trivia_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no questions that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/step/weather/ask_name> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "ask_name" .
+
+<https://w3id.org/cspolicy/star/step/weather/custom> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "custom" .
+
+<https://w3id.org/cspolicy/star/step/weather/goodbye_1> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_1" .
+
+<https://w3id.org/cspolicy/star/step/weather/goodbye_2> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "goodbye_2" .
+
+<https://w3id.org/cspolicy/star/step/weather/hello> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Hello, how can I help?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/weather/weather_ask_day> ;
+    cspo:stepIndex 0 .
+
+<https://w3id.org/cspolicy/star/step/weather/out_of_scope> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "I am sorry, I don't quite understand what you mean. I am only able to tell you the weather." .
+
+<https://w3id.org/cspolicy/star/step/weather/weather_bye> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Thank you and goodbye." .
+
+<https://w3id.org/cspolicy/star/step/weather/weather_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:OptionalStep ;
+    cspo:guidanceText "Unfortunately there are no forecasts that match your search. Would you like to change any of your criteria?" .
+
+<https://w3id.org/cspolicy/star/action/book_apartment_viewing-query> a cspo:KBQueryAction ;
+    skos:prefLabel "book_apartment_viewing query" .
+
+<https://w3id.org/cspolicy/star/action/book_doctor_appointment-query> a cspo:KBQueryAction ;
+    skos:prefLabel "book_doctor_appointment query" .
+
+<https://w3id.org/cspolicy/star/action/book_ride-query> a cspo:KBQueryAction ;
+    skos:prefLabel "book_ride query" .
+
+<https://w3id.org/cspolicy/star/action/hotel_reserve-query> a cspo:KBQueryAction ;
+    skos:prefLabel "hotel_reserve query" .
+
+<https://w3id.org/cspolicy/star/action/party_plan-query> a cspo:KBQueryAction ;
+    skos:prefLabel "party_plan query" .
+
+<https://w3id.org/cspolicy/star/action/plane_reserve-query> a cspo:KBQueryAction ;
+    skos:prefLabel "plane_reserve query" .
+
+<https://w3id.org/cspolicy/star/action/restaurant_reserve-query> a cspo:KBQueryAction ;
+    skos:prefLabel "restaurant_reserve query" .
+
+<https://w3id.org/cspolicy/star/flow/bank> a cspo:Flow ;
+    skos:prefLabel "bank" .
+
+<https://w3id.org/cspolicy/star/flow/party> a cspo:Flow ;
+    skos:prefLabel "party" .
+
+<https://w3id.org/cspolicy/star/flow/plane> a cspo:Flow ;
+    skos:prefLabel "plane" .
+
+<https://w3id.org/cspolicy/star/flow/restaurant> a cspo:Flow ;
+    skos:prefLabel "restaurant" .
+
+<https://w3id.org/cspolicy/star/flow/ride> a cspo:Flow ;
+    skos:prefLabel "ride" .
+
+<https://w3id.org/cspolicy/star/flow/spaceship> a cspo:Flow ;
+    skos:prefLabel "spaceship" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_search_more> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Would you like to search for any more apartments?" ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/apartment_inform_search_result> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText """OK, I found a free flat in {apartment_name:s}, located near {pois:s}, that is matching your search criteria.
+It is on level {floor:d}, has {size:d} square meters and {num_bedrooms:d} bedrooms.
+It {has_balcony:s} and {has_elevator:s}, and comes at the price of {price:d} per month.""" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/apartment_search/apartment_ask_search_more> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/goodbye_1> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Thank you and goodbye!" ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/apartment_search-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/apartment_search/apartment_inform_search_result> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could I get your full name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_account_number> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_account_number> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Can you tell me your account number, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_pin> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_childhood_pets_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "And what was the name of the pet you had as a child?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/query> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_dob> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could you provide your date of birth, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_mothers_maiden_name> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_mothers_maiden_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "What was your mother's maiden name?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_childhood_pets_name> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/bank_ask_pin> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Right, and your PIN as well please." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/query> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/bank_inform_balance> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Your current balance is {balance:d} in credit." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_balance/anything_else> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could I get your full name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_account_number> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_account_number> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Can you tell me your account number, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_pin> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_childhood_pets_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "And what was the name of the pet you had as a child?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_fraud_details> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_dob> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could you provide your date of birth, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_mothers_maiden_name> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_mothers_maiden_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "What was your mother's maiden name?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_childhood_pets_name> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_pin> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Right, and your PIN as well please." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_fraud_details> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_inform_fraud_report_submitted> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText """Your report has been successfully submitted.
+We will have a look at the matter ASAP and will contact you with details in due course.""" ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/query> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/bank_fraud_report-query> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_application_fee_paid> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Have you already paid the application fee for the apartment?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_custom_message> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_custom_message> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Would you like to add a message for the letting agency?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/query_check> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_day> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "What day would you like to make the booking for?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_start_time> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_start_time> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "When would you like the viewing to start?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_application_fee_paid> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_booking_successful> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Excellent, the booking is done for you!" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/anything_else> ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_viewing_available> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Great, there is still a viewing available at that time. Would you like me to book it for you?" ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_viewing_unavailable> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "I am sorry, but there is no viewing available at your preferred time." ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could you give me your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_apartment_name> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/query_book> a cspo:Step ;
+    cspo:guidanceText "Query Book" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/book_apartment_viewing-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_inform_booking_successful> ;
+    cspo:stepIndex 13 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/query_check> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Check" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/book_apartment_viewing-query> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could I have your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_doctor_name> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_day> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "What day of the week would you like to schedule the appointment for?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_start_time> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_start_time> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "At what time can you be at the clinic?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_symptoms> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_symptoms> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could you describe your symptoms, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/query_check> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_booking_available> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Alright, {doctor_name:s} is available at {time:s}. Can I book the appointment for you?" ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_booking_successful> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Great, your appointment with {doctor_name:s} is booked for you!" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/anything_else> ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_booking_unavailable> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Unfortunately {doctor_name:s} has no appointment available at {time:s}." ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/query_book> a cspo:Step ;
+    cspo:guidanceText "Query Book" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/book_doctor_appointment-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_inform_booking_successful> ;
+    cspo:stepIndex 12 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/query_check> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Check" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/book_doctor_appointment-query> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "May I have your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/ride_ask_destination> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/query_book> a cspo:Step ;
+    cspo:guidanceText "Query Book" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/book_ride-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/ride_confirm_booking> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/query_check> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Check" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/book_ride-query> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/ride_ask_confirm_booking> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText """I found a {service_provider:s} ride for you from '{departure_location:s}' to '{arrival_location:s}' for {price:d} credits
+that could pick you up in {minutes_till_pickup:d} minutes. Should I book that for you?""" ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/ride_ask_departure> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "OK, and where are you departing from?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/ride_inform_search_criteria> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/ride_ask_destination> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Alright, where do you want to go?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/ride_ask_departure> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/ride_confirm_booking> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Ok, I have booked you a ride with licence plate '{license_plate:s}'. Your booking ID is '{booking_id:d}'." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/anything_else> ;
+    cspo:stepIndex 12 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/ride_inform_nothing_found> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Unfortunately there are currently no rides available that match your search. Would you like to change any of your criteria?" ;
+    cspo:stepIndex 13 .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could I get your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/doctor_ask_doctor_name> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/doctor_ask_doctor_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Who is your doctor?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/query> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/doctor_inform_doctors_instructions> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Your instructions are: {instructions:s}." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/anything_else> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/followup_doctor_appointment/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/followup_doctor_appointment-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/followup_doctor_appointment/doctor_inform_doctors_instructions> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "May I have your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_hotel> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_confirm_booking> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Alright, the {hotel_name:s} ticks all of your boxes, can I book this room for you?" ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_customer_request> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Do you have any special requests that you want to let the hotel know about?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/query_check> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_date_from> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "When are you arriving?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_date_to> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_date_to> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "When will you be leaving again?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_customer_request> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_reservation_failed> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "I'm sorry, but your booking request failed." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/anything_else> ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_reservation_succeeded> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "OK, I've successfully completed this booking for you!" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/anything_else> ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_unavailable> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "I'm very sorry, but there is no room available at the {hotel_name:s} for your requested dates." ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/query_book> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Book" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/hotel_reserve-query> ;
+    cspo:stepIndex 13 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/query_check> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Check" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/hotel_reserve-query> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/goodbye_1> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Goodbye!" ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_search_more> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Would you like to search for any more hotels?" ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_provide_search_result> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "OK, I have found the '{hotel_name:s}', located {hotel_location:s}. It is in the {price_range:s} price category and has an average rating of {average_rating:d}." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_search/hotel_ask_search_more> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/hotel_search-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_search/hotel_provide_search_result> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could I get your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_hotel> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_hotel> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "At what hotel are you currently staying?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_room_number> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_room_number> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could you provide your room number, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_service_request> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_service_request> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Right, please let us know your request now." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_time> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_ask_time> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "At what time would you like us to provide the service?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_service_request/query> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_inform_service_request_failed> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "I am sorry to inform you that your request could not be processed at this time." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_service_request/anything_else> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/hotel_inform_service_request_successful> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText """Your request has been submitted successfully.
+A member of the service team will knock on the door of room {room_number:d} at {time:s}!""" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_service_request/anything_else> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/query> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/hotel_service_request-query> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "May I have your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/party_ask_day> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_ask_confirm_booking> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText """OK, the {venue_name:s} would be happy to accommodate you on {day:s} @ {time:s}.
+Can I book it for you now?""" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/query_book> ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_ask_day> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "On what day would you like your party organised?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/party_ask_starting_time> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_ask_number_of_guests> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "How many people would you like to invite?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/party_inform_food_drink_criteria> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_ask_starting_time> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "When would you like your party to kick off?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/party_ask_number_of_guests> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_ask_venue> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "At what venue would you like to have your party organised?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/ask_name> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_booking_failed> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "I am sorry, but your booking request failed." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/anything_else> ;
+    cspo:stepIndex 12 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_booking_successful> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Great, your party has been successfully booked at the {venue_name:s} on {day:s} at {time:s}!" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/anything_else> ;
+    cspo:stepIndex 12 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_inform_food_drink_criteria> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Would you like to order any specific kinds of food or drinks for your party?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_plan/query_check> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/party_venue_not_available> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "I am sorry, but it looks like the {venue_name:s} is not available then." ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/query_book> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Book" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/party_plan-query> ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/query_check> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Check" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/party_plan-query> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "May I have your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_venue> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_arrival_time> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "When are you planning to arrive at the party?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_number_of_guests> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_dietary_restrictions> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Do you have any dietary restrictions?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_rsvp/query> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_host> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could you provide me with the name of the host, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_arrival_time> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_number_of_guests> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "How many guests will you be bringing with you?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_parking_needed> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_parking_needed> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Do you require parking at the venue?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_dietary_restrictions> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_venue> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "At what venue is the party taking place?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_rsvp/party_ask_host> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/party_confirm_rsvp> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Great, your rsvp is all done and confirmed!" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_rsvp/anything_else> ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/party_rsvp/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/party_rsvp-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/party_rsvp/party_confirm_rsvp> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "May I have your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/plane_ask_flight_id> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/plane_flight_available> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "The flight is available. Should I reserve it for you?" ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/plane_flight_unavailable> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Sorry, but the flight with id '{flight_id:d}' is not available any more." ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/plane_reservation_failed> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "I'm sorry, but your reservation request was unsuccessful." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/anything_else> ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/plane_reservation_succeeded> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Right, your flight is now reserved!" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/anything_else> ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/query_book> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Book" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/plane_reserve-query> ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/query_check> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Check" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/plane_reserve-query> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "May I have your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_search/plane_ask_departure_city> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/goodbye_1> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Thank you and goodbye!" ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/plane_ask_arrival_city> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Where are you going to?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_search/plane_ask_date> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/plane_ask_date> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "On what day do you want the plane to arrive?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_search/plane_request_optional> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/plane_ask_departure_city> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Where are you departing from?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_search/plane_ask_arrival_city> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/plane_ask_more_questions> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Would you like to search for any more flights?" ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/plane_inform_flight_details> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText """Right, I found {clazz:s} flight with {airline:s} for {price:d} credits
+ that takes {duration:d} hours to get to {arrival_city:s}.""" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_search/plane_ask_more_questions> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/plane_search-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_search/plane_inform_flight_details> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "May I have your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_restaurant> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/query_book> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Book" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/restaurant_reserve-query> ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/query_check> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query Check" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/restaurant_reserve-query> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_confirm_booking> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText """Great, the {restaurant_name:s} is happy to accommodate you.
+Can I confirm your reservation with them?""" ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_size> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "For how many people should the reservation be made?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/query_check> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_time> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "For what time should the reservation be made?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_size> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_booking_failed> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "I am sorry, but the reservation request was not successful." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/anything_else> ;
+    cspo:stepIndex 13 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_booking_successful> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Excellent, your reservation at the {restaurant_name:s} is confirmed!" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/anything_else> ;
+    cspo:stepIndex 14 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_inform_unavailable> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "I am sorry, but it looks like the restaurant is not able to accomodate you." ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/goodbye_1> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Thank you and goodbye!" ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/restaurant_search-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_inform_search_results> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_continue_searching> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Would you like to search for any more restaurants?" ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_inform_search_results> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText """Great, I found the {restaurant_name:s}, located {location:s}. It serves {food_type:s},
+has an average rating of {rating:d} and is in the {cost:s} price range""" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_ask_continue_searching> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could you give me your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_change/ride_ask_booking_number> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/query> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/ride_change-query> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/ride_ask_booking_number> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Can I get your booking ID, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_change/ride_ask_change> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/ride_ask_change> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Sure, what can I change for you?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_change/query> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/ride_inform_changes_failed> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Unfortunately I wasn't able to update your booking, sorry." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_change/anything_else> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/ride_inform_changes_successful> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Alright, thats all changes done for you!" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_change/anything_else> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/ride_status/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/ride_status/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "May I have your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_status/ride_ask_booking_number> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/ride_status/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/ride_status-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_status/ride_provide_booking_status> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/ride_status/ride_ask_booking_number> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could you provide your booking ID, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/ride_status/query> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/ride_status/ride_provide_booking_status> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Your driver will be with you in about {minutes_till_pickup:d} minutes." ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Can I get your name, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_guest_name> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/goodbye_1> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Thank you and goodbye." ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_day> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "What day did you have in mind for the meeting?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_start_time> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_end_time> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "When do you expect the meeting to wrap up?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_reason> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_guest_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "With whom would you like to schedule the meeting?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_day> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_reason> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Would you like to note down an optional reason for the meeting?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/query> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_start_time> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "For what time should the meeting be scheduled?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_ask_end_time> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_inform_confirmed> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Fantastic, your meeting with {guest_name:s} has been successfully scheduled for {day:s}, {start_time:s}-{end_time:s}." ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/meeting_inform_unavailable_ask_different_time> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText """Unfortunately {guest_name:s} is not able to make {day:s} @ {start_time:s}.
+Would you like to try scheduling the meeting for a different day or time?""" ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Please provide your name." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_ask_rank> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/spaceship_access_codes-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_inform_outcome> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_ask_code> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Please enter the code." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_ask_code_type> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_ask_code_type> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Please specify the code type." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_access_codes/query> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_ask_rank> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Please provide your rank." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_ask_code> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_bye> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Goodbye." ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_access_codes/spaceship_inform_outcome> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "{message:s}" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_access_codes/anything_else> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/ask_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Please provide your name." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_ask_lock_manufacturer> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/spaceship_life_support-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_inform_outcome> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_ask_colour_second_cable> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Please provide the color of the second cable." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_life_support/query> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_ask_colour_top_cable> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Please provide the color of the top cable." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_ask_colour_second_cable> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_ask_lock_manufacturer> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Please provide the name of the lock manufacturer." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_ask_colour_top_cable> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_bye> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Goodbye." ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/spaceship_life_support/spaceship_inform_outcome> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "{message:s}" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/spaceship_life_support/anything_else> ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/trip_directions-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_simple_step_ask_proceed> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_arrival_location> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Where do you need to go?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_departure_time> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_departure_location> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Where are you departing from?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_arrival_location> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_departure_time> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "When are you going to start your trip?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trip_directions/query> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_travel_mode> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Do you want to drive, walk, or use public transit?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trip_directions/trip_ask_departure_location> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_detailed_step> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "{detailed_instruction:s}" ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/trip_instructions_done> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "There are no more directions - you have reached your destination." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trip_directions/anything_else> ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/trivia/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/trivia/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/trivia-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trivia/trivia_ask_question> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/trivia/trivia_ask_question> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "{question:s}" ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/trivia/trivia_ask_question_number> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "At what question would you like to start?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/trivia/query> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/trivia/trivia_inform_answer_2_ask_next> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "The answer to this question would have been '{answer:s}'. Would you like to continue playing?" ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/trivia/trivia_inform_answer_correct_ask_next> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Your answer was correct! Great job! Would you like to continue playing?" ;
+    cspo:stepIndex 10 .
+
+<https://w3id.org/cspolicy/star/step/trivia/trivia_inform_answer_incorrect_ask_next> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText """Unfortunately your answer was wrong. '{answer:s}' would have been correct.
+Would you like to continue playing?""" ;
+    cspo:stepIndex 11 .
+
+<https://w3id.org/cspolicy/star/step/weather/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/weather/query> a cspo:Step ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/weather-query> ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/weather/weather_inform_forecast> ;
+    cspo:stepIndex 3 .
+
+<https://w3id.org/cspolicy/star/step/weather/weather_ask_day> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "For what day would you like the weather forecast?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/weather/weather_ask_location> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/weather/weather_ask_location> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "For what location would you like the weather forecast?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/weather/query> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/weather/weather_inform_forecast> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "It will be {weather:s} all day on {day:s} in {city:s}, with temperatures of around {temperature:d} degrees celsius." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/weather/anything_else> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/flow/book> a cspo:Flow ;
+    skos:prefLabel "book" .
+
+<https://w3id.org/cspolicy/star/flow/hotel> a cspo:Flow ;
+    skos:prefLabel "hotel" .
+
+<https://w3id.org/cspolicy/star/step/apartment_search/apartment_inform_search_criteria> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "I can apply the following filters: number of bedrooms, price, floor, balcony, elevator and nearby POIs." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/apartment_search/query> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/bank_inform_cannot_authenticate> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "I am sorry, but I cannot authenticate you with the information you have provided." ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/bank_balance/query> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/bank_balance-query> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_ask_fraud_details> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Could you provide a detailed fraud report now, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/bank_fraud_report/query> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/bank_fraud_report/bank_inform_cannot_authenticate> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "I am sorry, but I cannot authenticate you with the information you have provided." ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_apartment_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "What apartment are you interested in?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_apartment_viewing/apartment_ask_day> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_doctor_name> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "What doctor would you like to see?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_doctor_appointment/doctor_ask_day> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/book_ride/ride_inform_search_criteria> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "I can also filter for service provider, driver name, and the car’s model." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/book_ride/query_check> ;
+    cspo:stepIndex 4 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_hotel> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "What hotel would you like to stay at?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_reserve/hotel_ask_date_from> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_search_criteria> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "I can narrow the search down by name of the hotel, its location, price or rating." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/hotel_search/query> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/hotel_service_request/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 9 .
+
+<https://w3id.org/cspolicy/star/step/party_plan/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 13 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 6 .
+
+<https://w3id.org/cspolicy/star/step/plane_reserve/plane_ask_flight_id> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "Can I have your flight ID, please?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_reserve/query_check> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/plane_search/plane_request_optional> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "I can also filter the results for a specific airline, class, price or duration." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/plane_search/query> ;
+    cspo:stepIndex 5 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 8 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_restaurant> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "What restaurant would you like to go to?" ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_reserve/restaurant_ask_time> ;
+    cspo:stepIndex 2 .
+
+<https://w3id.org/cspolicy/star/step/restaurant_search/restaurant_inform_search_criteria> a cspo:CommunicationStep,
+        cspo:Step ;
+    cspo:guidanceText "I can filter restaurants by name, location, food type, its average rating, whether or not they take reservations, and whether or not they have a delivery service." ;
+    cspo:nextStep <https://w3id.org/cspolicy/star/step/restaurant_search/query> ;
+    cspo:stepIndex 1 .
+
+<https://w3id.org/cspolicy/star/step/ride_change/anything_else> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Is there anything else that I can do for you?" ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/schedule_meeting/query> a cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "Query" ;
+    cspo:invokesAction <https://w3id.org/cspolicy/star/action/schedule_meeting-query> ;
+    cspo:stepIndex 7 .
+
+<https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_simple_step_ask_proceed> a cspo:CommunicationStep,
+        cspo:Step,
+        cspo:TerminationPoint ;
+    cspo:guidanceText "{simple_instruction:s} Can I proceed or do you require more detailed instructions?" ;
+    cspo:stepIndex 6 .
+

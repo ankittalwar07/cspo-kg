@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use CSPO-KG, please cite it as below."
+title: "CSPO-KG: a knowledge graph of customer-service procedures and their executions"
+version: 0.2.0
+date-released: 2026-12-31
+license: MIT
+authors:
+  - family-names: Talwar
+    given-names: Ankit
+    affiliation: Independent Researcher
+    # orcid: https://orcid.org/0000-0000-0000-0000
+repository-code: "https://github.com/ankittalwar07/cspo-kg"
+url: "https://w3id.org/cspolicy"
+# doi: 10.5281/zenodo.XXXXXXX
+keywords:
+  - knowledge graph
+  - ontology
+  - SHACL
+  - conformance checking
+  - customer service
+  - large language models

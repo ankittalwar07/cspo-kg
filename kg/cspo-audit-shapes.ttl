@@ -1,0 +1,12 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix cspo: <https://w3id.org/cspolicy/ontology#> .
+
+# Audit shapes: run over traces plus the policy graph. A result is a finding about the
+# logged behaviour, not an error in the resource.
+cspo:RealizedStepShape a sh:NodeShape ; sh:targetClass cspo:ActionEvent ;
+  sh:property [ sh:path cspo:realizesStep ; sh:class cspo:Step ; sh:severity sh:Warning ;
+    sh:message "The event realizes a reply that is not part of the task's procedure (off-schema)." ] .
+
+cspo:UnlinkedConversationShape a sh:NodeShape ; sh:targetClass cspo:Conversation ;
+  sh:property [ sh:path cspo:followsWorkflow ; sh:minCount 1 ; sh:severity sh:Info ;
+    sh:message "The conversation's intent has no procedure in the guideline, so it cannot be checked." ] .

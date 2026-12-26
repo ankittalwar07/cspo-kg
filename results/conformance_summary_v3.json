@@ -1,0 +1,64 @@
+{
+ "conversations_checked": 10009,
+ "naive": {
+  "fail": 5696,
+  "exact": 3753,
+  "in_order": 560
+ },
+ "graph": {
+  "missing_required": 2419,
+  "conformant_branch": 2467,
+  "conformant": 3993,
+  "extra_action": 950,
+  "out_of_order": 121,
+  "missing_after_branch": 59
+ },
+ "naive_pass_rate": 0.431,
+ "graph_pass_rate": 0.645,
+ "top_extra_actions": [
+  [
+   "enter-details",
+   387
+  ],
+  [
+   "pull-up-account",
+   318
+  ],
+  [
+   "search-faq",
+   296
+  ],
+  [
+   "membership",
+   235
+  ],
+  [
+   "record-reason",
+   229
+  ],
+  [
+   "update-account",
+   222
+  ],
+  [
+   "ask-the-oracle",
+   191
+  ],
+  [
+   "search-membership",
+   187
+  ]
+ ],
+ "risk": {
+  "stopped_before_acting": 1389,
+  "acted_despite_gap": 1210
+ },
+ "effect_actions": [
+  "make-password",
+  "make-purchase",
+  "offer-refund",
+  "promo-code",
+  "update-account",
+  "update-order"
+ ]
+}

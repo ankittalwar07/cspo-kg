@@ -1,0 +1,225 @@
+{
+ "n": 10009,
+ "ablation_pass_rate": {
+  "full": 0.645,
+  "no_termination_points": 0.609,
+  "no_conditional_steps": 0.487,
+  "no_delegation": 0.627,
+  "no_branching_constructs": 0.383
+ },
+ "linear_baseline_pass_rate": 0.431,
+ "by_flow": {
+  "Account Access": {
+   "conversations": 1048,
+   "graph_pass": 0.849,
+   "linear_pass": 0.876
+  },
+  "Manage Account": {
+   "conversations": 713,
+   "graph_pass": 0.644,
+   "linear_pass": 0.484
+  },
+  "Order Issue": {
+   "conversations": 1037,
+   "graph_pass": 0.63,
+   "linear_pass": 0.218
+  },
+  "Product Defect": {
+   "conversations": 1070,
+   "graph_pass": 0.632,
+   "linear_pass": 0.459
+  },
+  "Purchase Dispute": {
+   "conversations": 1076,
+   "graph_pass": 0.691,
+   "linear_pass": 0.334
+  },
+  "Shipping Issue": {
+   "conversations": 1020,
+   "graph_pass": 0.522,
+   "linear_pass": 0.279
+  },
+  "Single-Item Query": {
+   "conversations": 1045,
+   "graph_pass": 0.659,
+   "linear_pass": 0.733
+  },
+  "Storewide Query": {
+   "conversations": 1094,
+   "graph_pass": 0.535,
+   "linear_pass": 0.681
+  },
+  "Subscription Inquiry": {
+   "conversations": 880,
+   "graph_pass": 0.448,
+   "linear_pass": 0.182
+  },
+  "Troubleshoot Site": {
+   "conversations": 1026,
+   "graph_pass": 0.818,
+   "linear_pass": 0.018
+  }
+ },
+ "accuracy_by_position": {
+  "gpt-oss_120b": {
+   "action 4 or later/graph": {
+    "n": 180,
+    "accuracy": 0.606
+   },
+   "action 4 or later/graph_rule": {
+    "n": 180,
+    "accuracy": 0.55
+   },
+   "action 4 or later/majority": {
+    "n": 180,
+    "accuracy": 0.622
+   },
+   "action 4 or later/none": {
+    "n": 180,
+    "accuracy": 0.311
+   },
+   "action 4 or later/text": {
+    "n": 180,
+    "accuracy": 0.567
+   },
+   "actions 2 to 3/graph": {
+    "n": 533,
+    "accuracy": 0.737
+   },
+   "actions 2 to 3/graph_rule": {
+    "n": 533,
+    "accuracy": 0.773
+   },
+   "actions 2 to 3/majority": {
+    "n": 533,
+    "accuracy": 0.786
+   },
+   "actions 2 to 3/none": {
+    "n": 533,
+    "accuracy": 0.278
+   },
+   "actions 2 to 3/text": {
+    "n": 533,
+    "accuracy": 0.572
+   },
+   "first action/graph": {
+    "n": 300,
+    "accuracy": 0.847
+   },
+   "first action/graph_rule": {
+    "n": 300,
+    "accuracy": 0.853
+   },
+   "first action/majority": {
+    "n": 300,
+    "accuracy": 0.853
+   },
+   "first action/none": {
+    "n": 300,
+    "accuracy": 0.273
+   },
+   "first action/text": {
+    "n": 300,
+    "accuracy": 0.557
+   }
+  },
+  "qwen2.5_7b": {
+   "action 4 or later/graph": {
+    "n": 180,
+    "accuracy": 0.517
+   },
+   "action 4 or later/graph_rule": {
+    "n": 180,
+    "accuracy": 0.55
+   },
+   "action 4 or later/majority": {
+    "n": 180,
+    "accuracy": 0.622
+   },
+   "action 4 or later/none": {
+    "n": 180,
+    "accuracy": 0.228
+   },
+   "action 4 or later/text": {
+    "n": 180,
+    "accuracy": 0.444
+   },
+   "actions 2 to 3/graph": {
+    "n": 533,
+    "accuracy": 0.657
+   },
+   "actions 2 to 3/graph_rule": {
+    "n": 533,
+    "accuracy": 0.773
+   },
+   "actions 2 to 3/majority": {
+    "n": 533,
+    "accuracy": 0.786
+   },
+   "actions 2 to 3/none": {
+    "n": 533,
+    "accuracy": 0.291
+   },
+   "actions 2 to 3/text": {
+    "n": 533,
+    "accuracy": 0.576
+   },
+   "first action/graph": {
+    "n": 300,
+    "accuracy": 0.73
+   },
+   "first action/graph_rule": {
+    "n": 300,
+    "accuracy": 0.853
+   },
+   "first action/majority": {
+    "n": 300,
+    "accuracy": 0.853
+   },
+   "first action/none": {
+    "n": 300,
+    "accuracy": 0.103
+   },
+   "first action/text": {
+    "n": 300,
+    "accuracy": 0.53
+   }
+  }
+ },
+ "graph_llm_vs_graph_rule_by_position": {
+  "gpt-oss_120b": {
+   "first action": {
+    "llm_only": 3,
+    "rule_only": 5,
+    "p_exact": 0.7266
+   },
+   "actions 2 to 3": {
+    "llm_only": 23,
+    "rule_only": 42,
+    "p_exact": 0.0248
+   },
+   "action 4 or later": {
+    "llm_only": 23,
+    "rule_only": 13,
+    "p_exact": 0.1325
+   }
+  },
+  "qwen2.5_7b": {
+   "first action": {
+    "llm_only": 5,
+    "rule_only": 42,
+    "p_exact": 0.0
+   },
+   "actions 2 to 3": {
+    "llm_only": 24,
+    "rule_only": 86,
+    "p_exact": 0.0
+   },
+   "action 4 or later": {
+    "llm_only": 20,
+    "rule_only": 26,
+    "p_exact": 0.4614
+   }
+  }
+ }
+}

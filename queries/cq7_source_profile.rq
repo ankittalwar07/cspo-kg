@@ -1,0 +1,11 @@
+# CQ7. How do the two sources compare under one ontology?
+PREFIX cspo: <https://w3id.org/cspolicy/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX abcd: <https://w3id.org/cspolicy/abcd/>
+SELECT ?source (COUNT(DISTINCT ?wf) AS ?workflows) (COUNT(DISTINCT ?s) AS ?steps)
+       (COUNT(DISTINCT ?c) AS ?conditional) (COUNT(DISTINCT ?t) AS ?endPoints) WHERE {
+  ?wf a cspo:Workflow ; cspo:hasStep ?s .
+  BIND(IF(STRSTARTS(STR(?wf), "https://w3id.org/cspolicy/abcd/"), "ABCD", "STAR") AS ?source)
+  OPTIONAL { ?s a cspo:ConditionalStep . BIND(?s AS ?c) }
+  OPTIONAL { ?s a cspo:TerminationPoint . BIND(?s AS ?t) }
+} GROUP BY ?source

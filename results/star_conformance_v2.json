@@ -1,0 +1,32 @@
+{
+ "policy": {
+  "workflows": 24,
+  "steps": 297,
+  "conditional": 36,
+  "termination": 70,
+  "optional": 162
+ },
+ "policy_triples": 2650,
+ "trace_triples": 113476,
+ "conformance": {
+  "order_consistent": 925,
+  "checked": 2816,
+  "edge_valid": 1252,
+  "deviation": 544,
+  "off_schema_label": 95
+ },
+ "by_happy_flag": {
+  "True": {
+   "order_consistent": 584,
+   "edge_valid": 690,
+   "deviation": 336,
+   "off_schema_label": 66
+  },
+  "False": {
+   "order_consistent": 341,
+   "edge_valid": 562,
+   "deviation": 208,
+   "off_schema_label": 29
+  }
+ }
+}

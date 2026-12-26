@@ -1,0 +1,38 @@
+{
+ "abcd/core": {
+  "triples": 224685,
+  "conforms": true,
+  "results": {},
+  "by_constraint": {},
+  "seconds": 13.6
+ },
+ "abcd/audit": {
+  "triples": 224685,
+  "conforms": true,
+  "results": {
+   "Info": 33
+  },
+  "by_constraint": {
+   "followsWorkflow MinCountConstraintComponent": 33
+  },
+  "seconds": 1.2
+ },
+ "star/core": {
+  "triples": 116229,
+  "conforms": true,
+  "results": {},
+  "by_constraint": {},
+  "seconds": 5.6
+ },
+ "star/audit": {
+  "triples": 116229,
+  "conforms": true,
+  "results": {
+   "Warning": 97
+  },
+  "by_constraint": {
+   "realizesStep ClassConstraintComponent": 97
+  },
+  "seconds": 1.0
+ }
+}

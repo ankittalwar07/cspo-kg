@@ -1,0 +1,13 @@
+workflow,target,allowedActions
+Initiate Refund,Recover Username,"verify-identity, pull-up-account"
+Manage Shipping,Recover Username,"verify-identity, pull-up-account"
+Missing Item,Recover Username,"verify-identity, pull-up-account"
+Mistimed Billing Already Returned,Recover Username,"verify-identity, pull-up-account"
+Mistimed Billing Never Bought,Recover Username,"verify-identity, pull-up-account"
+Recover Password,Recover Username,"verify-identity, pull-up-account"
+Return Due to Color,Recover Username,"verify-identity, pull-up-account"
+Return Due to Size,Recover Username,"verify-identity, pull-up-account"
+Return Due to Stain,Recover Username,"verify-identity, pull-up-account"
+Shipping Cost,Recover Username,"verify-identity, pull-up-account"
+Shipping Status,Recover Username,"verify-identity, pull-up-account"
+Update Refund,Recover Username,"verify-identity, pull-up-account"

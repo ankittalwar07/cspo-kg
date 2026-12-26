@@ -1,0 +1,176 @@
+workflow,index,action
+Bad Price Competitor,0,pull-up-account
+Bad Price Competitor,1,record-reason
+Bad Price Competitor,2,verify-identity
+Bad Price Yesterday,0,pull-up-account
+Bad Price Yesterday,1,record-reason
+Bad Price Yesterday,2,verify-identity
+Boots FAQ,0,search-faq
+Boots FAQ,1,search-boots
+Boots FAQ,2,select-faq
+Initiate Refund,0,pull-up-account
+Initiate Refund,1,validate-purchase
+Initiate Refund,2,record-reason
+Initiate Refund,3,enter-details
+Initiate Refund,4,offer-refund
+Jacket FAQ,0,search-faq
+Jacket FAQ,1,search-jacket
+Jacket FAQ,2,select-faq
+Jeans FAQ,0,search-faq
+Jeans FAQ,1,search-jeans
+Jeans FAQ,2,select-faq
+Manage Cancel,0,pull-up-account
+Manage Cancel,1,verify-identity
+Manage Cancel,2,shipping-status
+Manage Change Address,0,pull-up-account
+Manage Change Name,0,pull-up-account
+Manage Change Phone,0,pull-up-account
+Manage Change Phone,1,record-reason
+Manage Change Phone,2,verify-identity
+Manage Change Phone,3,update-account
+Manage Create,0,pull-up-account
+Manage Create,1,verify-identity
+Manage Create,2,shipping-status
+Manage Dispute Bill,0,pull-up-account
+Manage Dispute Bill,1,verify-identity
+Manage Dispute Bill,2,membership
+Manage Downgrade,0,pull-up-account
+Manage Downgrade,1,verify-identity
+Manage Downgrade,2,shipping-status
+Manage Extension,0,pull-up-account
+Manage Extension,1,verify-identity
+Manage Extension,2,membership
+Manage Pay Bill,0,pull-up-account
+Manage Pay Bill,1,verify-identity
+Manage Pay Bill,2,enter-details
+Manage Pay Bill,4,update-account
+Manage Payment Method,0,pull-up-account
+Manage Payment Method,1,record-reason
+Manage Payment Method,2,verify-identity
+Manage Payment Method,3,update-account
+Manage Shipping,0,pull-up-account
+Manage Shipping,1,shipping-status
+Manage Shipping,2,validate-purchase
+Manage Shipping,3,update-order
+Manage Upgrade,0,pull-up-account
+Manage Upgrade,1,verify-identity
+Membership FAQ,0,search-faq
+Membership FAQ,1,search-membership
+Membership FAQ,2,select-faq
+Missing Item,0,pull-up-account
+Missing Item,1,validate-purchase
+Missing Item,2,record-reason
+Mistimed Billing Already Returned,0,pull-up-account
+Mistimed Billing Already Returned,1,validate-purchase
+Mistimed Billing Already Returned,2,record-reason
+Mistimed Billing Never Bought,0,pull-up-account
+Mistimed Billing Never Bought,1,validate-purchase
+Mistimed Billing Never Bought,2,ask-the-oracle
+Out-of-Stock General,0,pull-up-account
+Out-of-Stock General,1,notify-team
+Out-of-Stock One Item,0,pull-up-account
+Out-of-Stock One Item,1,record-reason
+Out-of-Stock One Item,2,notify-team
+Policy FAQ,0,search-faq
+Policy FAQ,1,search-policy
+Policy FAQ,2,select-faq
+Pricing FAQ,0,search-faq
+Pricing FAQ,1,search-pricing
+Pricing FAQ,2,select-faq
+Promo Code Invalid,0,pull-up-account
+Promo Code Invalid,2,ask-the-oracle
+Promo Code Out of Date,0,pull-up-account
+Promo Code Out of Date,2,ask-the-oracle
+Recover Password,0,pull-up-account
+Recover Password,1,enter-details
+Recover Password,3,make-password
+Recover Username,0,pull-up-account
+Recover Username,1,verify-identity
+Refund Status,0,pull-up-account
+Refund Status,1,validate-purchase
+Reset Two-Factor Auth,0,pull-up-account
+Reset Two-Factor Auth,1,enter-details
+Reset Two-Factor Auth,2,send-link
+Return Due to Color,0,pull-up-account
+Return Due to Color,1,validate-purchase
+Return Due to Color,2,membership
+Return Due to Size,0,pull-up-account
+Return Due to Size,1,validate-purchase
+Return Due to Size,2,membership
+Return Due to Stain,0,pull-up-account
+Return Due to Stain,1,validate-purchase
+Return Due to Stain,2,membership
+Shipping Cost,0,pull-up-account
+Shipping Cost,1,validate-purchase
+Shipping Cost,2,shipping-status
+Shipping Status,0,pull-up-account
+Shipping Status,1,verify-identity
+Shipping Status,2,validate-purchase
+Shipping Status,3,ask-the-oracle
+Shirt FAQ,0,search-faq
+Shirt FAQ,1,search-shirt
+Shirt FAQ,2,select-faq
+Status Active,0,pull-up-account
+Status Active,1,verify-identity
+Status Active,2,subscription-status
+Status Active,3,send-link
+Status Credit Missing,0,pull-up-account
+Status Credit Missing,1,record-reason
+Status Credit Missing,2,ask-the-oracle
+Status Delivery Time,0,pull-up-account
+Status Delivery Time,1,verify-identity
+Status Delivery Time,2,ask-the-oracle
+Status Due Amount,0,pull-up-account
+Status Due Amount,1,verify-identity
+Status Due Amount,2,subscription-status
+Status Due Amount,3,send-link
+Status Due Date,0,pull-up-account
+Status Due Date,1,verify-identity
+Status Due Date,2,subscription-status
+Status Due Date,3,send-link
+Status Mystery Fee,0,pull-up-account
+Status Mystery Fee,1,verify-identity
+Status Mystery Fee,2,ask-the-oracle
+Status Payment Method,0,pull-up-account
+Status Payment Method,1,verify-identity
+Status Payment Method,2,shipping-status
+Status Quantity,0,pull-up-account
+Status Quantity,1,verify-identity
+Status Service Added,0,pull-up-account
+Status Service Added,1,record-reason
+Status Service Added,2,ask-the-oracle
+Status Service Removed,0,pull-up-account
+Status Service Removed,1,record-reason
+Status Service Removed,2,ask-the-oracle
+Status Shipping Question,0,pull-up-account
+Status Shipping Question,1,ask-the-oracle
+Status Shipping Question,2,send-link
+Timing FAQ,0,search-faq
+Timing FAQ,1,search-timing
+Timing FAQ,2,select-faq
+Update Refund,0,pull-up-account
+Update Refund,1,validate-purchase
+Update Refund,2,record-reason
+Update Refund,3,offer-refund
+apartment_search,2,apartment_search query
+book_apartment_viewing,7,book_apartment_viewing query
+book_doctor_appointment,6,book_doctor_appointment query
+book_ride,5,book_ride query
+followup_doctor_appointment,3,followup_doctor_appointment query
+hotel_reserve,6,hotel_reserve query
+hotel_search,2,hotel_search query
+hotel_service_request,6,hotel_service_request query
+party_plan,7,party_plan query
+party_rsvp,8,party_rsvp query
+plane_reserve,3,plane_reserve query
+plane_search,6,plane_search query
+restaurant_reserve,5,restaurant_reserve query
+restaurant_search,2,restaurant_search query
+ride_change,4,ride_change query
+ride_status,3,ride_status query
+schedule_meeting,7,schedule_meeting query
+spaceship_access_codes,5,spaceship_access_codes query
+spaceship_life_support,5,spaceship_life_support query
+trip_directions,5,trip_directions query
+trivia,2,trivia query
+weather,3,weather query

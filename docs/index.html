@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>CSPO: Customer Service Policy Ontology</title>
+<style>body{font-family:sans-serif;max-width:980px;margin:2em auto;padding:0 1em;line-height:1.4}table{border-collapse:collapse;width:100%}
+td,th{border-bottom:1px solid #ddd;padding:6px;text-align:left;vertical-align:top}code{font-size:0.95em}</style></head><body>
+<h1>CSPO: Customer Service Policy Ontology</h1>
+<p>Namespace <code>https://w3id.org/cspolicy/ontology#</code>, version 0.2. License: CC BY 4.0.
+Turtle: <a href="https://w3id.org/cspolicy/ontology.ttl">https://w3id.org/cspolicy/ontology.ttl</a>.</p>
+<p>CSPO models customer-service procedures (workflows, ordered steps, conditional steps, decision gates, termination points,
+delegation, actions) and their logged executions as PROV-O activities. It is part of CSPO-KG, which also holds knowledge graphs
+of the procedures and conversations of the public ABCD and STAR datasets.</p>
+<h2>Classes</h2><table><tr><th>Term</th><th>Description</th><th>Relations</th></tr>
+<tr><td id="Action"><code>cspo:Action</code></td><td>A system action an agent can trigger (button).</td><td></td></tr>
+<tr><td id="ActionEvent"><code>cspo:ActionEvent</code></td><td>A logged execution of an action inside a conversation.</td><td>subclass of <code>prov:Activity</code></td></tr>
+<tr><td id="AlternativeStep"><code>cspo:AlternativeStep</code></td><td>One of several interchangeable options, tried in any order until one works.</td><td>subclass of <code>cspo:Step</code></td></tr>
+<tr><td id="CommunicationStep"><code>cspo:CommunicationStep</code></td><td>A step carried out by talking to the customer, with no system action.</td><td>subclass of <code>cspo:Step</code></td></tr>
+<tr><td id="ConditionalStep"><code>cspo:ConditionalStep</code></td><td>A step the agent takes only when a stated condition holds.</td><td>subclass of <code>cspo:Step</code></td></tr>
+<tr><td id="Conversation"><code>cspo:Conversation</code></td><td>One logged support conversation.</td><td>subclass of <code>prov:Activity</code></td></tr>
+<tr><td id="DecisionGate"><code>cspo:DecisionGate</code></td><td>A step whose outcome decides whether the following steps happen (for example a shipping status or eligibility check).</td><td>subclass of <code>cspo:Step</code></td></tr>
+<tr><td id="EffectAction"><code>cspo:EffectAction</code></td><td>An action that changes the customer&#x27;s order, account or money (curated).</td><td>subclass of <code>cspo:Action</code></td></tr>
+<tr><td id="FAQPolicyAction"><code>cspo:FAQPolicyAction</code></td><td>An action that looks up policy or FAQ content.</td><td>subclass of <code>cspo:Action</code></td></tr>
+<tr><td id="Flow"><code>cspo:Flow</code></td><td>A top-level customer intent family, such as Product Defect.</td><td></td></tr>
+<tr><td id="InteractionAction"><code>cspo:InteractionAction</code></td><td>An action that changes or records customer data.</td><td>subclass of <code>cspo:Action</code></td></tr>
+<tr><td id="KBQueryAction"><code>cspo:KBQueryAction</code></td><td>An action that queries a knowledge base.</td><td>subclass of <code>cspo:Action</code></td></tr>
+<tr><td id="MembershipLevel"><code>cspo:MembershipLevel</code></td><td>A customer loyalty tier that conditions policy.</td><td></td></tr>
+<tr><td id="OptionalStep"><code>cspo:OptionalStep</code></td><td>A response the agent may give at any point; it is outside the main flow.</td><td>subclass of <code>cspo:Step</code></td></tr>
+<tr><td id="Slot"><code>cspo:Slot</code></td><td>A value an action takes as input.</td><td></td></tr>
+<tr><td id="Step"><code>cspo:Step</code></td><td>One ordered instruction inside a workflow.</td><td></td></tr>
+<tr><td id="TerminationPoint"><code>cspo:TerminationPoint</code></td><td>A step after which the guideline allows the conversation to end.</td><td>subclass of <code>cspo:Step</code></td></tr>
+<tr><td id="Workflow"><code>cspo:Workflow</code></td><td>A procedure an agent follows for one customer intent (ABCD subflow).</td><td></td></tr></table>
+<h2>Object properties</h2><table><tr><th>Term</th><th>Description</th><th>Relations</th></tr>
+<tr><td id="customerTier"><code>cspo:customerTier</code></td><td></td><td>domain <code>cspo:Conversation</code>; range <code>cspo:MembershipLevel</code></td></tr>
+<tr><td id="delegatesTo"><code>cspo:delegatesTo</code></td><td></td><td>domain <code>cspo:Step</code>; range <code>cspo:Workflow</code></td></tr>
+<tr><td id="executesAction"><code>cspo:executesAction</code></td><td></td><td>domain <code>cspo:ActionEvent</code>; range <code>cspo:Action</code></td></tr>
+<tr><td id="followsWorkflow"><code>cspo:followsWorkflow</code></td><td></td><td>domain <code>cspo:Conversation</code>; range <code>cspo:Workflow</code></td></tr>
+<tr><td id="hasStep"><code>cspo:hasStep</code></td><td></td><td>domain <code>cspo:Workflow</code>; range <code>cspo:Step</code></td></tr>
+<tr><td id="inFlow"><code>cspo:inFlow</code></td><td></td><td>domain <code>cspo:Workflow</code>; range <code>cspo:Flow</code></td></tr>
+<tr><td id="invokesAction"><code>cspo:invokesAction</code></td><td></td><td>domain <code>cspo:Step</code>; range <code>cspo:Action</code></td></tr>
+<tr><td id="mayInvokeAction"><code>cspo:mayInvokeAction</code></td><td></td><td>domain <code>cspo:Step</code>; range <code>cspo:Action</code></td></tr>
+<tr><td id="nextEvent"><code>cspo:nextEvent</code></td><td></td><td>domain <code>cspo:ActionEvent</code>; range <code>cspo:ActionEvent</code></td></tr>
+<tr><td id="nextStep"><code>cspo:nextStep</code></td><td></td><td>domain <code>cspo:Step</code>; range <code>cspo:Step</code></td></tr>
+<tr><td id="partOfConversation"><code>cspo:partOfConversation</code></td><td></td><td>domain <code>cspo:ActionEvent</code>; range <code>cspo:Conversation</code></td></tr>
+<tr><td id="realizesStep"><code>cspo:realizesStep</code></td><td></td><td>domain <code>cspo:ActionEvent</code>; range <code>cspo:Step</code></td></tr>
+<tr><td id="takesSlot"><code>cspo:takesSlot</code></td><td></td><td>domain <code>cspo:Action</code>; range <code>cspo:Slot</code></td></tr></table>
+<h2>Datatype properties</h2><table><tr><th>Term</th><th>Description</th><th>Relations</th></tr>
+<tr><td id="conditionText"><code>cspo:conditionText</code></td><td></td><td>range <code>xsd:string</code></td></tr>
+<tr><td id="dataSplit"><code>cspo:dataSplit</code></td><td></td><td>range <code>xsd:string</code></td></tr>
+<tr><td id="eventIndex"><code>cspo:eventIndex</code></td><td></td><td>range <code>xsd:integer</code></td></tr>
+<tr><td id="guidanceText"><code>cspo:guidanceText</code></td><td></td><td>range <code>xsd:string</code></td></tr>
+<tr><td id="intentLabel"><code>cspo:intentLabel</code></td><td></td><td>range <code>xsd:string</code></td></tr>
+<tr><td id="stepIndex"><code>cspo:stepIndex</code></td><td></td><td>range <code>xsd:integer</code></td></tr></table>
+</body></html>

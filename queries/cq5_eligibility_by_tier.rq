@@ -1,0 +1,10 @@
+# CQ5. How often did agents run the membership eligibility check, by customer tier,
+# in workflows where the guideline requires it?
+PREFIX cspo: <https://w3id.org/cspolicy/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX abcd: <https://w3id.org/cspolicy/abcd/>
+SELECT ?tier (COUNT(DISTINCT ?conv) AS ?conversations) (COUNT(DISTINCT ?checked) AS ?checkedConversations) WHERE {
+  ?wf cspo:hasStep/cspo:invokesAction abcd:action\/membership .
+  ?conv cspo:followsWorkflow ?wf ; cspo:customerTier ?tier .
+  OPTIONAL { ?e cspo:partOfConversation ?conv ; cspo:executesAction abcd:action\/membership . BIND(?conv AS ?checked) }
+} GROUP BY ?tier ORDER BY ?tier

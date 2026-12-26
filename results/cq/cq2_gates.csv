@@ -1,0 +1,12 @@
+workflow,gateAction,controlledAction
+Manage Create,shipping-status,membership
+Manage Downgrade,shipping-status,membership
+Manage Upgrade,shipping-status,membership
+Mistimed Billing Already Returned,record-reason,membership
+Mistimed Billing Never Bought,ask-the-oracle,membership
+Promo Code Invalid,ask-the-oracle,membership
+Promo Code Out of Date,ask-the-oracle,membership
+Status Delivery Time,ask-the-oracle,shipping-status
+Status Mystery Fee,ask-the-oracle,membership
+Status Payment Method,shipping-status,update-order
+Status Quantity,ask-the-oracle,shipping-status

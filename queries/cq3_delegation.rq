@@ -1,0 +1,8 @@
+# CQ3. Which workflows hand over to another workflow, and which extra actions does that allow?
+PREFIX cspo: <https://w3id.org/cspolicy/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX abcd: <https://w3id.org/cspolicy/abcd/>
+SELECT ?workflow ?target (GROUP_CONCAT(DISTINCT ?act; separator=", ") AS ?allowedActions) WHERE {
+  ?wf skos:prefLabel ?workflow ; cspo:hasStep/cspo:delegatesTo ?t .
+  ?t skos:prefLabel ?target ; cspo:hasStep/cspo:invokesAction/skos:prefLabel ?act .
+} GROUP BY ?workflow ?target ORDER BY ?workflow

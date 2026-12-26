@@ -1,0 +1,148 @@
+@prefix cspo: <https://w3id.org/cspolicy/ontology#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://w3id.org/cspolicy/ontology> a owl:Ontology ;
+    rdfs:label "Customer Service Policy Ontology (CSPO)"@en ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    owl:versionInfo "0.2" .
+
+cspo:AlternativeStep a owl:Class ;
+    rdfs:comment "One of several interchangeable options, tried in any order until one works."@en ;
+    rdfs:subClassOf cspo:Step .
+
+cspo:CommunicationStep a owl:Class ;
+    rdfs:comment "A step carried out by talking to the customer, with no system action."@en ;
+    rdfs:subClassOf cspo:Step .
+
+cspo:ConditionalStep a owl:Class ;
+    rdfs:comment "A step the agent takes only when a stated condition holds."@en ;
+    rdfs:subClassOf cspo:Step .
+
+cspo:DecisionGate a owl:Class ;
+    rdfs:comment "A step whose outcome decides whether the following steps happen (for example a shipping status or eligibility check)."@en ;
+    rdfs:subClassOf cspo:Step .
+
+cspo:EffectAction a owl:Class ;
+    rdfs:comment "An action that changes the customer's order, account or money (curated)."@en ;
+    rdfs:subClassOf cspo:Action .
+
+cspo:FAQPolicyAction a owl:Class ;
+    rdfs:comment "An action that looks up policy or FAQ content."@en ;
+    rdfs:subClassOf cspo:Action .
+
+cspo:InteractionAction a owl:Class ;
+    rdfs:comment "An action that changes or records customer data."@en ;
+    rdfs:subClassOf cspo:Action .
+
+cspo:KBQueryAction a owl:Class ;
+    rdfs:comment "An action that queries a knowledge base."@en ;
+    rdfs:subClassOf cspo:Action .
+
+cspo:OptionalStep a owl:Class ;
+    rdfs:comment "A response the agent may give at any point; it is outside the main flow."@en ;
+    rdfs:subClassOf cspo:Step .
+
+cspo:TerminationPoint a owl:Class ;
+    rdfs:comment "A step after which the guideline allows the conversation to end."@en ;
+    rdfs:subClassOf cspo:Step .
+
+cspo:conditionText a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+cspo:customerTier a owl:ObjectProperty ;
+    rdfs:domain cspo:Conversation ;
+    rdfs:range cspo:MembershipLevel .
+
+cspo:dataSplit a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+cspo:delegatesTo a owl:ObjectProperty ;
+    rdfs:domain cspo:Step ;
+    rdfs:range cspo:Workflow .
+
+cspo:eventIndex a owl:DatatypeProperty ;
+    rdfs:range xsd:integer .
+
+cspo:executesAction a owl:ObjectProperty ;
+    rdfs:domain cspo:ActionEvent ;
+    rdfs:range cspo:Action .
+
+cspo:followsWorkflow a owl:ObjectProperty ;
+    rdfs:domain cspo:Conversation ;
+    rdfs:range cspo:Workflow .
+
+cspo:guidanceText a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+cspo:hasStep a owl:ObjectProperty ;
+    rdfs:domain cspo:Workflow ;
+    rdfs:range cspo:Step .
+
+cspo:inFlow a owl:ObjectProperty ;
+    rdfs:domain cspo:Workflow ;
+    rdfs:range cspo:Flow .
+
+cspo:intentLabel a owl:DatatypeProperty ;
+    rdfs:range xsd:string .
+
+cspo:invokesAction a owl:ObjectProperty ;
+    rdfs:domain cspo:Step ;
+    rdfs:range cspo:Action .
+
+cspo:mayInvokeAction a owl:ObjectProperty ;
+    rdfs:domain cspo:Step ;
+    rdfs:range cspo:Action .
+
+cspo:nextEvent a owl:ObjectProperty ;
+    rdfs:domain cspo:ActionEvent ;
+    rdfs:range cspo:ActionEvent .
+
+cspo:nextStep a owl:ObjectProperty ;
+    rdfs:domain cspo:Step ;
+    rdfs:range cspo:Step .
+
+cspo:partOfConversation a owl:ObjectProperty ;
+    rdfs:domain cspo:ActionEvent ;
+    rdfs:range cspo:Conversation .
+
+cspo:realizesStep a owl:ObjectProperty ;
+    rdfs:domain cspo:ActionEvent ;
+    rdfs:range cspo:Step .
+
+cspo:stepIndex a owl:DatatypeProperty ;
+    rdfs:range xsd:integer .
+
+cspo:takesSlot a owl:ObjectProperty ;
+    rdfs:domain cspo:Action ;
+    rdfs:range cspo:Slot .
+
+cspo:Flow a owl:Class ;
+    rdfs:comment "A top-level customer intent family, such as Product Defect."@en .
+
+cspo:MembershipLevel a owl:Class ;
+    rdfs:comment "A customer loyalty tier that conditions policy."@en .
+
+cspo:Slot a owl:Class ;
+    rdfs:comment "A value an action takes as input."@en .
+
+cspo:Conversation a owl:Class ;
+    rdfs:comment "One logged support conversation."@en ;
+    rdfs:subClassOf prov:Activity .
+
+cspo:Workflow a owl:Class ;
+    rdfs:comment "A procedure an agent follows for one customer intent (ABCD subflow)."@en .
+
+cspo:ActionEvent a owl:Class ;
+    rdfs:comment "A logged execution of an action inside a conversation."@en ;
+    rdfs:subClassOf prov:Activity .
+
+cspo:Action a owl:Class ;
+    rdfs:comment "A system action an agent can trigger (button)."@en .
+
+cspo:Step a owl:Class ;
+    rdfs:comment "One ordered instruction inside a workflow."@en .
+

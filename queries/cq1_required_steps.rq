@@ -1,0 +1,10 @@
+# CQ1. Which actions must an agent run, in order, before the workflow may first end?
+PREFIX cspo: <https://w3id.org/cspolicy/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX abcd: <https://w3id.org/cspolicy/abcd/>
+SELECT ?workflow ?index ?action WHERE {
+  ?wf a cspo:Workflow ; skos:prefLabel ?workflow ; cspo:hasStep ?s .
+  ?s cspo:stepIndex ?index ; cspo:invokesAction/skos:prefLabel ?action .
+  FILTER NOT EXISTS { ?s a cspo:ConditionalStep }
+  FILTER NOT EXISTS { ?wf cspo:hasStep ?t . ?t a cspo:TerminationPoint ; cspo:stepIndex ?ti . FILTER(?ti < ?index) }
+} ORDER BY ?workflow ?index

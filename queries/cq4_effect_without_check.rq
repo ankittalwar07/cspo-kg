@@ -1,0 +1,14 @@
+# CQ4. Which conversations ran an action that changes an order, account or money
+# while an action required before the workflow's first end point never ran?
+PREFIX cspo: <https://w3id.org/cspolicy/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX abcd: <https://w3id.org/cspolicy/abcd/>
+SELECT ?workflow (COUNT(DISTINCT ?conv) AS ?conversations) WHERE {
+  ?conv cspo:followsWorkflow ?wf .
+  ?wf skos:prefLabel ?workflow .
+  ?e cspo:partOfConversation ?conv ; cspo:executesAction ?eff . ?eff a cspo:EffectAction .
+  ?wf cspo:hasStep ?s . ?s cspo:stepIndex ?i ; cspo:invokesAction ?req .
+  FILTER NOT EXISTS { ?s a cspo:ConditionalStep }
+  FILTER NOT EXISTS { ?wf cspo:hasStep ?t . ?t a cspo:TerminationPoint ; cspo:stepIndex ?ti . FILTER(?ti < ?i) }
+  FILTER NOT EXISTS { ?x cspo:partOfConversation ?conv ; cspo:executesAction ?req }
+} GROUP BY ?workflow ORDER BY DESC(?conversations)

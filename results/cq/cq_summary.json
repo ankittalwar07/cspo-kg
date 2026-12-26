@@ -1,0 +1,197 @@
+{
+ "triples": 340811,
+ "load_seconds": 0.8,
+ "queries": {
+  "cq1_required_steps": {
+   "rows": 175,
+   "seconds": 0.09,
+   "first_rows": [
+    [
+     "Bad Price Competitor",
+     "0",
+     "pull-up-account"
+    ],
+    [
+     "Bad Price Competitor",
+     "1",
+     "record-reason"
+    ],
+    [
+     "Bad Price Competitor",
+     "2",
+     "verify-identity"
+    ],
+    [
+     "Bad Price Yesterday",
+     "0",
+     "pull-up-account"
+    ],
+    [
+     "Bad Price Yesterday",
+     "1",
+     "record-reason"
+    ]
+   ]
+  },
+  "cq2_gates": {
+   "rows": 11,
+   "seconds": 0.0,
+   "first_rows": [
+    [
+     "Manage Create",
+     "shipping-status",
+     "membership"
+    ],
+    [
+     "Manage Downgrade",
+     "shipping-status",
+     "membership"
+    ],
+    [
+     "Manage Upgrade",
+     "shipping-status",
+     "membership"
+    ],
+    [
+     "Mistimed Billing Already Returned",
+     "record-reason",
+     "membership"
+    ],
+    [
+     "Mistimed Billing Never Bought",
+     "ask-the-oracle",
+     "membership"
+    ]
+   ]
+  },
+  "cq3_delegation": {
+   "rows": 12,
+   "seconds": 0.0,
+   "first_rows": [
+    [
+     "Initiate Refund",
+     "Recover Username",
+     "verify-identity, pull-up-account"
+    ],
+    [
+     "Manage Shipping",
+     "Recover Username",
+     "verify-identity, pull-up-account"
+    ],
+    [
+     "Missing Item",
+     "Recover Username",
+     "verify-identity, pull-up-account"
+    ],
+    [
+     "Mistimed Billing Already Returned",
+     "Recover Username",
+     "verify-identity, pull-up-account"
+    ],
+    [
+     "Mistimed Billing Never Bought",
+     "Recover Username",
+     "verify-identity, pull-up-account"
+    ]
+   ]
+  },
+  "cq4_effect_without_check": {
+   "rows": 49,
+   "seconds": 20.52,
+   "first_rows": [
+    [
+     "Manage Shipping",
+     "87"
+    ],
+    [
+     "Initiate Refund",
+     "83"
+    ],
+    [
+     "Shipping Cost",
+     "73"
+    ],
+    [
+     "Shipping Status",
+     "59"
+    ],
+    [
+     "Missing Item",
+     "57"
+    ]
+   ]
+  },
+  "cq5_eligibility_by_tier": {
+   "rows": 4,
+   "seconds": 0.06,
+   "first_rows": [
+    [
+     "https://w3id.org/cspolicy/abcd/tier/bronze",
+     "485",
+     "258"
+    ],
+    [
+     "https://w3id.org/cspolicy/abcd/tier/gold",
+     "516",
+     "319"
+    ],
+    [
+     "https://w3id.org/cspolicy/abcd/tier/guest",
+     "528",
+     "262"
+    ],
+    [
+     "https://w3id.org/cspolicy/abcd/tier/silver",
+     "514",
+     "309"
+    ]
+   ]
+  },
+  "cq6_offschema": {
+   "rows": 20,
+   "seconds": 0.07,
+   "first_rows": [
+    [
+     "https://w3id.org/cspolicy/star/step/hotel_search/hotel_inform_rating",
+     "451"
+    ],
+    [
+     "https://w3id.org/cspolicy/star/step/bank_fraud_report/goodbye_1",
+     "328"
+    ],
+    [
+     "https://w3id.org/cspolicy/star/step/party_plan/goodbye_1",
+     "311"
+    ],
+    [
+     "https://w3id.org/cspolicy/star/step/trip_directions/trip_inform_last_step_and_done",
+     "257"
+    ],
+    [
+     "https://w3id.org/cspolicy/star/step/trip_directions/goodbye_1",
+     "214"
+    ]
+   ]
+  },
+  "cq7_source_profile": {
+   "rows": 2,
+   "seconds": 0.0,
+   "first_rows": [
+    [
+     "ABCD",
+     "55",
+     "255",
+     "59",
+     "36"
+    ],
+    [
+     "STAR",
+     "24",
+     "459",
+     "36",
+     "70"
+    ]
+   ]
+  }
+ }
+}

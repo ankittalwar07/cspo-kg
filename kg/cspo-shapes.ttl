@@ -1,0 +1,32 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix cspo: <https://w3id.org/cspolicy/ontology#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+cspo:WorkflowShape a sh:NodeShape ; sh:targetClass cspo:Workflow ;
+  sh:property [ sh:path cspo:inFlow ; sh:minCount 1 ; sh:maxCount 1 ; sh:class cspo:Flow ] ;
+  sh:property [ sh:path cspo:hasStep ; sh:minCount 1 ; sh:class cspo:Step ] ;
+  sh:property [ sh:path skos:prefLabel ; sh:minCount 1 ] .
+
+cspo:StepShape a sh:NodeShape ; sh:targetClass cspo:Step ;
+  sh:property [ sh:path cspo:stepIndex ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
+  sh:or ( [ sh:class cspo:OptionalStep ] [ sh:path cspo:stepIndex ; sh:minCount 1 ] ) ;
+  sh:property [ sh:path cspo:guidanceText ; sh:minCount 1 ] ;
+  sh:property [ sh:path cspo:invokesAction ; sh:maxCount 1 ; sh:class cspo:Action ] ;
+  sh:property [ sh:path cspo:nextStep ; sh:maxCount 1 ] .
+
+cspo:ActionStepShape a sh:NodeShape ; sh:targetClass cspo:Step ;
+  sh:or ( [ sh:path cspo:invokesAction ; sh:minCount 1 ] [ sh:class cspo:CommunicationStep ] ) .
+
+cspo:EventShape a sh:NodeShape ; sh:targetClass cspo:ActionEvent ;
+  sh:property [ sh:path cspo:partOfConversation ; sh:minCount 1 ; sh:maxCount 1 ; sh:class cspo:Conversation ] ;
+  sh:property [ sh:path cspo:eventIndex ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:integer ] ;
+  sh:property [ sh:path cspo:executesAction ; sh:maxCount 1 ; sh:class cspo:Action ] ;
+  sh:property [ sh:path cspo:nextEvent ; sh:maxCount 1 ; sh:class cspo:ActionEvent ] ;
+  sh:or ( [ sh:path cspo:executesAction ; sh:minCount 1 ] [ sh:path cspo:realizesStep ; sh:minCount 1 ] ) .
+
+cspo:ConversationShape a sh:NodeShape ; sh:targetClass cspo:Conversation ;
+  sh:property [ sh:path cspo:followsWorkflow ; sh:maxCount 1 ; sh:class cspo:Workflow ] ;
+  sh:property [ sh:path cspo:intentLabel ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ] ;
+  sh:message "A conversation records its intent label; it links to a workflow only when the guideline defines one for that intent." ;
+  sh:property [ sh:path cspo:customerTier ; sh:maxCount 1 ; sh:class cspo:MembershipLevel ] .

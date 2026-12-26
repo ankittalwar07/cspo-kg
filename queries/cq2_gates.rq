@@ -1,0 +1,10 @@
+# CQ2. Which workflows contain a decision gate, and which steps does each gate control?
+PREFIX cspo: <https://w3id.org/cspolicy/ontology#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX abcd: <https://w3id.org/cspolicy/abcd/>
+SELECT ?workflow ?gateAction ?controlledAction WHERE {
+  ?wf a cspo:Workflow ; skos:prefLabel ?workflow ; cspo:hasStep ?g .
+  ?g a cspo:DecisionGate ; cspo:nextStep ?n .
+  OPTIONAL { ?g cspo:invokesAction/skos:prefLabel ?gateAction }
+  OPTIONAL { ?n cspo:invokesAction/skos:prefLabel ?controlledAction }
+} ORDER BY ?workflow
