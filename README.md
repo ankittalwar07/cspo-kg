@@ -55,7 +55,8 @@ a local Ollama server and is optional (`code/llm_experiment.py run`).
 - Ontology: `https://w3id.org/cspolicy/ontology` (HTML documentation for browsers, Turtle for
   `Accept: text/turtle`)
 - Resource: `https://w3id.org/cspolicy`
-- Archived release: Zenodo DOI to be added after the first release.
+- Archived release (all versions): https://doi.org/10.5281/zenodo.25673726
+- Author: Ankit Talwar, https://orcid.org/0009-0000-1506-9746
 
 ## Manual audit
 
