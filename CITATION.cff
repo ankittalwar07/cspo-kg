@@ -8,10 +8,10 @@ authors:
   - family-names: Talwar
     given-names: Ankit
     affiliation: Independent Researcher
-    # orcid: https://orcid.org/0000-0000-0000-0000
+    orcid: https://orcid.org/0009-0000-1506-9746
 repository-code: "https://github.com/ankittalwar07/cspo-kg"
 url: "https://w3id.org/cspolicy"
-# doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.25673726
 keywords:
   - knowledge graph
   - ontology
