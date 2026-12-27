@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use CSPO-KG, please cite it as below."
 title: "CSPO-KG: a knowledge graph of customer-service procedures and their executions"
 version: 0.2.0
-date-released: 2026-12-31
+date-released: 2026-12-26
 license: MIT
 authors:
   - family-names: Talwar
