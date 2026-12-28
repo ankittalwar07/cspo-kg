@@ -1,7 +1,7 @@
 {
   "title": "CSPO-KG: a knowledge graph of customer-service procedures and their executions",
   "upload_type": "software",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "creators": [{"name": "Talwar, Ankit", "affiliation": "Independent Researcher", "orcid": "0009-0000-1506-9746"}],
   "description": "CSPO-KG models customer-service procedures and their logged executions as one knowledge graph: the CSPO ontology (OWL, aligned with PROV-O and SKOS), SHACL shapes, knowledge graphs of the procedures and conversations of the public ABCD and STAR datasets, competency-question SPARQL queries, a graph-aware conformance check, next-action prediction and LLM grounding experiments, and all result files.",
   "license": "MIT",
