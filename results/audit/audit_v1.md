@@ -1,3 +1,5 @@
+[audit_v1.md](https://github.com/user-attachments/files/36945023/audit_v1.md)
+
 # Manual audit of flagged ABCD conversations (first pass)
 
 First-pass labels were written by the AI assistant from the logged dialogue and the guideline text. They must be checked by the author (and ideally a second annotator, with agreement reported) before the paper reports them. Labels refer to conversation ids in ABCD v1.1.
@@ -69,10 +71,10 @@ No rule was changed after reading this sample.
 | 7388 | search_results | extra_action | B | extra FAQ search |
 | 1711 | credit_card | extra_action | B | extra FAQ search |
 | 146 | missing | missing_required | R1 | items reshipped without validating the purchase or recording the wait |
-| 5429 | manage_downgrade | missing_required | L | status and tier asked in chat; credit promised but not logged |
+| 5429 | manage_downgrade | missing_required | R2 | status and tier asked in chat but not logged; shipping-fee credit promised but never issued (author review: real deviation, no state change) |
 | 3500 | status | missing_required | R1 | order changed without validating the purchase |
 | 2388 | boots (FAQ) | missing_required | R2 | FAQ answer not selected |
-| 10473 | bad_price_competitor | extra_action | R1 | empty refund logged at the start of the chat |
+| 10473 | bad_price_competitor | extra_action | N | refund action logged with no amount before any lookup; never mentioned in the chat, likely a stray click (author review: noise) |
 | 2522 | jacket (FAQ) | missing_required | R2 | FAQ answer not selected |
 | 851 | return_size | extra_action | B | policy looked up in the FAQ; refusal correct |
 | 1443 | missing | missing_required | R1 | 5 day wait (policy: reship after 7) but order upgraded anyway; wait not recorded |
@@ -85,7 +87,7 @@ No rule was changed after reading this sample.
 | 2480 | shirt (FAQ) | missing_required | R2 | FAQ answer not selected |
 | 384 | status_due_amount | missing_required | R2 | balance disclosed without verifying identity |
 | 4567 | status_mystery_fee | extra_action | R1 | Bronze member refunded after the agent said only Gold and Silver qualify |
-| 8349 | status_due_amount | missing_required | R2 | account link not sent; bill paid in the same chat |
+| 8349 | status_due_amount | missing_required | W | identity verified; customer then asked to pay and the agent ran the bill-payment workflow instead of sending the link (author review: workflow switch) |
 | 4548 | status_service_removed | missing_required | S | customer had no account id |
 | 2789 | refund_initiate | missing_required | R1 | refund with no account pull-up, purchase validation or reason |
 | 1539 | search_results | extra_action | N | customer actually asked about shipping |
@@ -94,8 +96,8 @@ No rule was changed after reading this sample.
 
 ## Held-out summary (first pass)
 
-- 16 of 30 flags (53%) are real deviations; 8 of them changed an order, account or money (R1).
-- Missing-step flags (19): 13 real deviations (68%), 4 unlogged steps, 1 workflow switch, 1 legitimate stop. 17 of 19 (89%) mean the log does not show a step the procedure requires.
-- Extra-action flags (11): 3 real deviations; the rest are benign extra lookups or label noise. Extra actions should be reported as a low-severity signal.
-- "Acted despite gap" among missing-step flags: 8 flags, 6 of them R1.
+- 15 of 30 flags (50%) are real deviations; 7 of them changed an order, account or money (R1).
+- Missing-step flags (19): 13 real deviations (68%), 3 unlogged steps, 2 workflow switches, 1 legitimate stop. 16 of 19 (84%) mean the log does not show a step the procedure requires.
+- Extra-action flags (11): 2 real deviations; the rest are benign extra lookups or label noise. Extra actions should be reported as a low-severity signal.
+- "Acted despite gap" among missing-step flags: 9 flags, 6 of them R1.
 - No extraction errors (G) in the held-out sample.
