@@ -1,8 +1,6 @@
-[audit_v1.md](https://github.com/user-attachments/files/36945023/audit_v1.md)
+# Manual audit of flagged ABCD conversations
 
-# Manual audit of flagged ABCD conversations (first pass)
-
-First-pass labels were written by the AI assistant from the logged dialogue and the guideline text. They must be checked by the author (and ideally a second annotator, with agreement reported) before the paper reports them. Labels refer to conversation ids in ABCD v1.1.
+The initial labels were generated with Claude from the logged dialogue and the guideline text. The author independently checked all 30 held-out labels against the corresponding dialogues and changed 3 labels. No rule was changed after the held-out sample was reviewed. The labels and summaries in this file are the checked audit results used in the manuscript. Labels refer to conversation ids in ABCD v1.1.
 
 ## Categories
 
@@ -94,7 +92,7 @@ No rule was changed after reading this sample.
 | 2660 | manage_change_phone | missing_required | R1 | phone changed without recording the current number |
 | 128 | manage_pay_bill | missing_required | L | all actions logged in a batch after the chat ended |
 
-## Held-out summary (first pass)
+## Held-out summary
 
 - 15 of 30 flags (50%) are real deviations; 7 of them changed an order, account or money (R1).
 - Missing-step flags (19): 13 real deviations (68%), 3 unlogged steps, 2 workflow switches, 1 legitimate stop. 16 of 19 (84%) mean the log does not show a step the procedure requires.
