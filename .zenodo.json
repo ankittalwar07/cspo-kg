@@ -1,7 +1,7 @@
 {
   "title": "CSPO-KG: a knowledge graph of customer-service procedures and their executions",
   "upload_type": "software",
-  "version": "0.2.2",
+  "version": "0.2.3",
   "creators": [
     {
       "name": "Talwar, Ankit",

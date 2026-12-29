@@ -1,6 +1,6 @@
 # Manual audit of flagged ABCD conversations
 
-The initial labels were generated with Claude from the logged dialogue and the guideline text. The author independently checked all 30 held-out labels against the corresponding dialogues and changed 3 labels. No rule was changed after the held-out sample was reviewed. The labels and summaries in this file are the checked audit results used in the manuscript. Labels refer to conversation ids in ABCD v1.1.
+The first-pass labels for all 66 flags were generated with Claude from the logged dialogue and the guideline text. The author independently checked the 30 held-out labels against the corresponding dialogues and changed 3 labels. The 36 development labels were used only to find extraction gaps before the rules were frozen and were not separately checked by the author. No rule was changed after the held-out sample was reviewed. The held-out labels and summary in this file are the checked audit results used in the manuscript. Labels refer to conversation ids in ABCD v1.1.
 
 ## Categories
 

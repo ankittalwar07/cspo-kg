@@ -68,10 +68,11 @@ below into `data/`, which is not tracked. What a clean run does and does not cov
 
 ## Manual audit
 
-`results/audit/audit_v1.md` contains the checked labels for the manual audit of flagged
-conversations. First-pass labels were generated with Claude and independently reviewed by the
-author against each dialogue. The author changed 3 of the 30 held-out labels. The checked labels
-and summaries in this file are the results used in the manuscript.
+`results/audit/audit_v1.md` contains the labels for the manual audit of flagged conversations.
+First-pass labels for all 66 flags were generated with Claude. The author independently checked
+the 30 held-out labels against each dialogue and changed 3 of them; these checked labels and their
+summary are the results used in the manuscript. The 36 development labels were used only to find
+extraction gaps before the rules were frozen and were not separately checked by the author.
 
 ## Maintenance
 
